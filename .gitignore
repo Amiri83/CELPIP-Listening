@@ -4,3 +4,4 @@ __pycache__/
 *.apk
 l[0-9_]*
 shots/
+dist/

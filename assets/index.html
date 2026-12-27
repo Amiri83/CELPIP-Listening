@@ -48,6 +48,11 @@ summary{min-height:48px;padding:12px 0;font-weight:700}
 <script src="data.js"></script>
 <script>
 {
+const N=window.Native;let BOOK=BUNDLED;
+const load=()=>{try{const d=N&&JSON.parse(N.data()||'null');if(d&&d.v>BOOK.v&&d.sets&&d.packs)BOOK=d}catch(e){}DATA=BOOK.sets};let DATA;load();
+const MEDIA=N?N.media():'../audio/';let have=new Set();const scan=()=>{have=new Set(N?N.installed().split(','):BOOK.packs.map(p=>p.f))};scan();
+const packOf=s=>BOOK.packs.find(p=>p.ids.includes(s.id)),ready=s=>{const p=packOf(s);return!!p&&have.has(p.f)},mb=n=>Math.max(1,Math.round(n/1e6))+' MB';
+let queue=[],got=0,fail='',msg='';
 const app=document.getElementById('app'),au=new Audio(),KEY='lt1';
 const T={1:{n:'Listening to Problem Solving',d:'3 recordings, 8 questions, about 8 minutes',i:['You will hear a conversation in 3 sections. Each section plays once.','After each section, you will hear 2 or 3 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
 2:{n:'Listening to a Daily Life Conversation',d:'1 recording, 5 questions, about 5 minutes',i:['You will hear one conversation. It plays once.','Then you will hear 5 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
@@ -61,29 +66,41 @@ const $=i=>document.getElementById(i),mmss=t=>Math.floor(t/60)+':'+String(Math.f
 const task=s=>s.task||1,qsOf=s=>s.secs.flatMap(x=>x.qs),hist=id=>db.hist[id]||[],last=id=>hist(id)[hist(id).length-1];
 let run=null,back=null,tick=null,left=0,paused=false,speed=1;
 function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=au.onloadedmetadata=null;clearInterval(tick);tick=null}
-function show(html,b){back=b||null;app.innerHTML=html;scrollTo(0,0)}
+function show(html,b){screenDl=false;back=b||null;app.innerHTML=html;scrollTo(0,0)}
 function play(n,end,prog){au.onerror=()=>{const e=$('err');if(e)e.textContent='This recording could not be played.'};
-  au.src='audio/'+n+'.mp3';au.playbackRate=1;au.onended=end;au.ontimeupdate=prog||null;au.play().catch(()=>{})}
+  au.src=MEDIA+n+'.mp3';au.playbackRate=1;au.onended=end;au.ontimeupdate=prog||null;au.play().catch(()=>{})}
 const on=(sel,f)=>app.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));
 /* menus */
 function home(){quiet();run=null;const n=t=>DATA.filter(s=>task(s)==t).length;
-  show(`<main class="menu"><h1>Listening</h1><p class="mut" style="margin:0 0 20px">${DATA.length} tests for Tasks 1 to 3</p>
+  show(`<main class="menu"><h1>Listening</h1><p class="mut" style="margin:0 0 20px">${DATA.length} tests</p>
   <button class="big next" id="pr">Practice<small>Choose a task, then choose a test</small></button>
   <button class="big" id="ex">Exam<small>Tasks 1, 2 and 3 in a row, chosen for you. 19 questions, about 20 minutes</small></button>
-  <h2 style="margin-top:26px">Tasks</h2>${taskCards()}</main>`);
-  $('pr').onclick=tasks;$('ex').onclick=exam;on('[data-t]',b=>list(+b.dataset.t))}
+  <button class="card" id="dl"><span><b>Audio on this phone</b><small>${need().length?`${have2()} of ${BOOK.packs.length} packs. Download the rest to practise offline.`:'All downloaded. Works offline.'}</small></span></button><h2 style="margin-top:26px">Tasks</h2>${taskCards()}</main>`);
+  $('pr').onclick=tasks;$('ex').onclick=exam;$('dl').onclick=downloads;on('[data-t]',b=>list(+b.dataset.t))}
+const need=()=>BOOK.packs.filter(p=>!have.has(p.f)),have2=()=>BOOK.packs.length-need().length;
+function downloads(){quiet();run=null;const n=need();
+  show(`<div class="top"><b>Audio on this phone</b><button id="hm">Menu</button></div><main class="menu"><p style="margin:0 0 14px">Download on Wi-Fi once. After that, the tests work without internet.</p>
+  ${n.length?`<button class="next" id="all" style="width:100%;min-height:56px;margin-bottom:10px">Download all, ${mb(n.reduce((a,p)=>a+p.size,0))}</button>`:''}<button id="chk" style="width:100%;margin-bottom:6px">Check for new tests</button><p class="warn" id="dm" style="margin:0 0 10px">${esc(fail)}</p><p class="mut" id="di" style="margin:0 0 10px">${esc(msg)}</p>
+  ${BOOK.packs.map((p,i)=>{const h=have.has(p.f),q=queue.includes(p.f);return`<div class="card" style="border:1px solid var(--line);border-radius:4px;background:var(--bg)"><span><b>Task ${p.task}, tests ${p.a} to ${p.b}</b><small id="p${i}">${h?'On this phone':q?(queue[0]==p.f?'Downloading':'Waiting'):mb(p.size)}</small></span>${q?'':`<button data-p="${i}">${h?'Delete':'Download'}</button>`}</div>`}).join('')}</main>`,()=>home());
+  screenDl=true;$('hm').onclick=home;if($('all'))$('all').onclick=()=>get(need());$('chk').onclick=()=>{fail='';msg='Checking…';$('di').textContent=msg;N?N.refresh():onNative('data','done','')};
+  on('[data-p]',b=>{const p=BOOK.packs[+b.dataset.p];if(have.has(p.f)){if(N)N.remove(p.f,p.ids.join());scan();downloads()}else get([p])})}
+let screenDl=false;
+function get(ps){fail='';msg='';ps.forEach(p=>{if(!queue.includes(p.f)){queue.push(p.f);if(N)N.install(p.f,p.sha)}});downloads()}
+window.onNative=(job,state,val)=>{
+  if(job=='data'){if(state=='done'){const n=DATA.length;load();scan();msg=DATA.length>n?`New tests added: ${DATA.length-n}. Download their audio below.`:'You have the newest tests.'}else{msg='';fail='Could not check. Is the phone online?'}if(screenDl)downloads();return}
+  if(state=='at'){const i=BOOK.packs.findIndex(p=>p.f==job),e=$('p'+i);if(e&&screenDl)e.textContent=`Downloading, ${Math.floor(100*val/BOOK.packs[i].size)}%`;return}
+  queue=queue.filter(f=>f!=job);scan();if(state=='failed')fail='A download did not finish. Check the internet and try again.';if(screenDl)downloads()};
 const taskCards=()=>[1,2,3,4,5,6].map(t=>{const a=DATA.filter(s=>task(s)==t),d=a.filter(s=>last(s.id)).length;return`<button class="card" data-t="${t}" ${a.length?'':'disabled'}><span><b>Task ${t}: ${T[t].n}</b><small>${a.length?`${a.length} tests, ${d} done`:'Not added yet'}</small></span></button>`}).join('');
 function tasks(){quiet();show(`<div class="top"><b>Which task do you want to practise?</b><button id="hm">Menu</button></div><main class="menu">${taskCards()}</main>`,home);
   $('hm').onclick=home;on('[data-t]',b=>list(+b.dataset.t))}
-function list(t){quiet();run=null;const a=DATA.filter(s=>task(s)==t),row=(s,i)=>{const l=last(s.id),h=hist(s.id),m=qsOf(s).length;return`<button class="card" data-s="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${l?`Best ${Math.max(...h.map(x=>x.s))} of ${m}, tried ${h.length} ${h.length>1?'times':'time'}`:'Not tried yet'}</small></span>${l?`<b class="sc" style="flex:none">${l.s}/${m}</b>`:''}</button>`};
-  const hard=a.filter(s=>s.hard),easy=a.filter(s=>!s.hard);
+function list(t){quiet();run=null;const a=DATA.filter(s=>task(s)==t),row=(s,i)=>{const l=last(s.id),h=hist(s.id),m=qsOf(s).length;return`<button class="card" data-s="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${l?`Best ${Math.max(...h.map(x=>x.s))} of ${m}, tried ${h.length} ${h.length>1?'times':'time'}`:'Not tried yet'}${ready(s)?'':', audio not downloaded'}</small></span>${l?`<b class="sc" style="flex:none">${l.s}/${m}</b>`:''}</button>`};
   show(`<div class="top"><b>Task ${t}: ${T[t].n}</b><button id="hm">Tasks</button></div><main class="menu"><p style="margin:0 0 16px">${T[t].d}. Which one do you want to practise?</p>
-  ${hard.length?`<h2>Exam level</h2>${hard.map(row).join('')}`:''}${easy.length?`<h2 style="margin-top:24px">Easier, for warming up</h2>${easy.map(row).join('')}`:''}</main>`,tasks);
+  ${a.map(row).join('')}</main>`,tasks);
   $('hm').onclick=tasks;on('[data-s]',b=>begin([DATA.find(s=>s.id==b.dataset.s)],false))}
-function exam(){const pick=t=>{const a=DATA.filter(s=>task(s)==t&&s.hard),lo=Math.min(...a.map(s=>hist(s.id).length)),c=a.filter(s=>hist(s.id).length==lo);return c[Math.floor(Math.random()*c.length)]};
+function exam(){if([1,2,3].some(t=>!DATA.some(s=>task(s)==t&&ready(s)))){fail='';msg='An exam needs at least one pack from each task.';return downloads()}const pick=t=>{const a=DATA.filter(s=>task(s)==t&&s.hard&&ready(s)),lo=Math.min(...a.map(s=>hist(s.id).length)),c=a.filter(s=>hist(s.id).length==lo);return c[Math.floor(Math.random()*c.length)]};
   begin([1,2,3].map(pick).filter(Boolean),true)}
 /* test */
-function begin(sets,isExam){run={sets,isExam,k:0,ans:sets.map(s=>qsOf(s).map(()=>null)),was:false};paused=false;instr()}
+function begin(sets,isExam){if(!sets.every(ready)){fail='';msg='Download the audio for this test first.';return downloads()}run={sets,isExam,k:0,ans:sets.map(s=>qsOf(s).map(()=>null)),was:false};paused=false;instr()}
 const S=()=>run.sets[run.k];
 const top=(r='Next')=>`<div class="top"><b>Task ${task(S())}: ${T[task(S())].n}</b>${r?`<button class="next" id="nx">${r}</button>`:''}<button id="quit">Exit</button></div>`;
 const screen=(h)=>{show(h,leave);$('quit').onclick=leave};
@@ -120,10 +137,10 @@ function result(s,ans,bk,label){quiet();let n=0;const m=s.secs.length;
   $('hm').onclick=bk;$('ag').onclick=()=>begin([s],false);const sp=()=>$('sp').textContent='Speed '+speed+'×';sp();
   $('sp').onclick=()=>{speed=speed==1?.8:speed==.8?1.2:1;au.playbackRate=speed;sp()};$('st').onclick=()=>au.pause();
   let cur=-1,stopAt=1e9;
-  const from=(i,a,b)=>{const L=s.secs[i].lines,src='audio/'+s.id+'_'+i+'.mp3',t0=Math.max(0,L[a][2]-.05);stopAt=b==null?1e9:L[b][3]+.1;
+  const from=(i,a,b)=>{const L=s.secs[i].lines,src=MEDIA+s.id+'_'+i+'.mp3',t0=Math.max(0,L[a][2]-.05);stopAt=b==null?1e9:L[b][3]+.1;
     const st=()=>{au.currentTime=t0;au.playbackRate=speed;au.play().catch(()=>{})};au.pause();au.onended=null;
     au.ontimeupdate=()=>{if(au.currentTime>=stopAt){au.pause();return}app.querySelectorAll('.ln.on').forEach(e=>e.classList.remove('on'));const z=L.findIndex(l=>au.currentTime<l[3]);if(z>=0)$('l'+i+'_'+z).classList.add('on')};
-    if(cur!==i||!au.src.endsWith(src)){cur=i;au.src=src;au.onloadedmetadata=()=>{au.onloadedmetadata=null;st()};au.load()}else st()};
+    if(cur!==i||!au.src.endsWith(s.id+'_'+i+'.mp3')){cur=i;au.src=src;au.onloadedmetadata=()=>{au.onloadedmetadata=null;st()};au.load()}else st()};
   on('[data-e]',b=>{const[i,e]=b.dataset.e.split(',').map(Number);app.querySelectorAll('.ev').forEach(x=>x.classList.remove('ev'));$('l'+i+'_'+e).classList.add('ev');from(i,Math.max(0,e-1),e)});
   on('[data-l]',b=>{const[i,z]=b.dataset.l.split(',').map(Number);from(i,z,null)})}
 window.appPause=()=>{if(run){if(!$('dlg'))leave()}else au.pause()};

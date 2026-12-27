@@ -1,10 +1,10 @@
 import sys,json,subprocess,random,os
 sys.path.insert(0,'.')
 import importlib
-MOD=sys.argv[2] if len(sys.argv)>2 else 'content'
+MOD=sys.argv[2] if len(sys.argv)>2 else 'content_hard1'
 M=importlib.import_module(MOD); SETS=M.SETS; TASK=getattr(M,'TASK',1)
 import numpy as np, soundfile as sf
-R=os.environ.get('KOKORO','../tts')+'/'; os.makedirs('assets/audio',exist_ok=True); os.makedirs('wav',exist_ok=True)
+R=os.environ.get('KOKORO','../tts')+'/'; os.makedirs('audio',exist_ok=True); os.makedirs('wav',exist_ok=True)
 part=int(sys.argv[1]) if len(sys.argv)>1 else -1
 def parse(s):
     out=[]
@@ -33,7 +33,7 @@ def say(t,v,sp=.9):
     a,_=k.create(t,voice=v,speed=sp); return a*(0.09/max(1e-6,np.sqrt(np.mean(a[abs(a)>.01]**2))))
 def enc(a,n):
     sf.write(f'wav/{n}.wav',np.clip(a,-.98,.98),24000)
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'wav/{n}.wav','-ac','1','-b:a','40k',f'assets/audio/{n}.mp3'],check=True); os.remove(f'wav/{n}.wav')
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'wav/{n}.wav','-ac','1','-b:a','40k',f'audio/{n}.mp3'],check=True); os.remove(f'wav/{n}.wav')
 sil=lambda s:np.zeros(int(s*24000),'float32')
 for i,(s,p) in enumerate(P):
     if i%2!=part: continue
