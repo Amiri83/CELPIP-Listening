@@ -33,7 +33,7 @@ def say(t,v,sp=.9):
     a,_=k.create(t,voice=v,speed=sp); return a*(0.09/max(1e-6,np.sqrt(np.mean(a[abs(a)>.01]**2))))
 def enc(a,n):
     sf.write(f'wav/{n}.wav',np.clip(a,-.98,.98),24000)
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'wav/{n}.wav','-ac','1','-b:a','56k',f'assets/audio/{n}.mp3'],check=True); os.remove(f'wav/{n}.wav')
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'wav/{n}.wav','-ac','1','-b:a','40k',f'assets/audio/{n}.mp3'],check=True); os.remove(f'wav/{n}.wav')
 sil=lambda s:np.zeros(int(s*24000),'float32')
 for i,(s,p) in enumerate(P):
     if i%2!=part: continue

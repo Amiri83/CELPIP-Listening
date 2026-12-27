@@ -1,6 +1,6 @@
 # CELPIP-Listening
 
-Offline Android app for practising CELPIP Listening Tasks 1 to 3. 60 original tests: 30 at exam level (10 per task) and 30 easier Task 1 tests for warming up.
+Offline Android app for practising CELPIP Listening Tasks 1 to 3. 90 original tests: 60 at exam level (20 per task) and 30 easier Task 1 tests for warming up.
 Not affiliated with CELPIP or Prometric. No official test material, name or logo is used in the app.
 
 ## Test format
@@ -17,7 +17,7 @@ In exam-level tests every wrong option reuses something said in the recording, a
 Voices are synthetic North American English (Kokoro-82M). Picture-choice questions are not included.
 
 ## Layout
-- `content_hard*.py`, `content_t2.py`, `content_t3.py`: exam-level tests. `content*.py` with a number: easier Task 1 tests
+- `content_hard*.py`, `content_t2*.py`, `content_t3*.py`: exam-level tests. `content*.py` with a number: easier Task 1 tests
 - `tts.py`: checks the content and renders the audio
 - `pack.py`: writes `assets/data.js`
 - `assets/`: the app itself (one HTML page, data, mp3)
