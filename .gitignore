@@ -1,0 +1,6 @@
+build/
+__pycache__/
+*.jks
+*.apk
+l[0-9_]*
+shots/
