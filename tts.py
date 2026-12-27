@@ -2,9 +2,9 @@ import sys,json,subprocess,random,os
 sys.path.insert(0,'.')
 import importlib
 MOD=sys.argv[2] if len(sys.argv)>2 else 'content'
-SETS=importlib.import_module(MOD).SETS
+M=importlib.import_module(MOD); SETS=M.SETS; TASK=getattr(M,'TASK',1)
 import numpy as np, soundfile as sf
-R='../tts/'; os.makedirs('assets/audio',exist_ok=True); os.makedirs('wav',exist_ok=True)
+R=os.environ.get('KOKORO','../tts')+'/'; os.makedirs('assets/audio',exist_ok=True); os.makedirs('wav',exist_ok=True)
 part=int(sys.argv[1]) if len(sys.argv)>1 else -1
 def parse(s):
     out=[]
@@ -14,9 +14,13 @@ def parse(s):
         for qi,q in enumerate(qs):
             f=q.split('|'); assert len(f)==7,q
             ev=[i for i,l in enumerate(L) if f[5].lower() in l[1].lower()]; assert len(ev)>=1,(s['id'],f[5]); assert len(set(f[1:5]))==4,q
-            Q.append((f,ev[0]))
+            f=[x.strip() for x in f]
+            why={}
+            for z in(2,3,4):
+                if ' ~ ' in f[z]: f[z],w=[x.strip() for x in f[z].split(' ~ ')]; why[f[z]]=w
+            Q.append((f,ev[0],why))
         out.append((L,Q))
-    assert sum(len(q) for _,q in out)==8
+    assert sum(len(q) for _,q in out)=={1:8,2:5,3:6}[TASK]
     return out
 P=[(s,parse(s)) for s in SETS]
 if part==-1:
@@ -35,19 +39,19 @@ for i,(s,p) in enumerate(P):
     if i%2!=part: continue
     nar='af_bella' if s['A'][1]=='f' and s['id']!='s2' else 'am_michael'
     if nar in(s['A'],s['B']): nar='am_adam'
-    rnd=random.Random(s['id']); o=dict(id=s['id'],title=s['title'],intro=s['intro'],names=[s['an'],s['bn']],secs=[])
+    rnd=random.Random(s['id']); HARD=s['id'][0]!='s'; o=dict(id=s['id'],task=TASK,hard=int(HARD),title=s['title'],intro=s['intro'],names=[s['an'],s['bn']],secs=[])
     enc(say(s['intro'],nar,.9),s['id']+'_i'); n=0
     # balanced answer positions: two of each letter
     pos=[0,1,2,3]*2; rnd.shuffle(pos)
     for si,(L,Q) in enumerate(p):
         buf=[sil(.4)];t=.4;lines=[]
         for sp,tx in L:
-            a=say(tx,s[sp]); d=len(a)/24000
-            lines.append([0 if sp=='A' else 1,tx,round(t,2),round(t+d,2)]); g=rnd.uniform(.15,.45); buf+=[a,sil(g)]; t+=d+g
+            a=say(tx,s[sp],1.0 if HARD else .9); d=len(a)/24000
+            lines.append([0 if sp=='A' else 1,tx,round(t,2),round(t+d,2)]); g=rnd.uniform(.05,.3) if HARD else rnd.uniform(.15,.45); buf+=[a,sil(g)]; t+=d+g
         enc(np.concatenate(buf),f"{s['id']}_{si}"); qs=[]
-        for f,ev in Q:
+        for f,ev,why in Q:
             enc(say(f[0].replace('NOT','not'),nar,.9),f"{s['id']}_q{n}")
             w=f[2:5]; rnd.shuffle(w); w.insert(pos[n],f[1])
-            qs.append(dict(q=f[0],o=w,a=pos[n],e=ev,x=f[6])); n+=1
+            qs.append(dict(q=f[0],o=w,a=pos[n],e=ev,x=f[6],**({'w':[why.get(z,'') for z in w]} if why else {}))); n+=1
         o['secs'].append(dict(dur=round(t,1),lines=lines,qs=qs))
     json.dump(o,open(f"wav/{s['id']}.json",'w'),ensure_ascii=False); print(s['id'],[x['dur'] for x in o['secs']],flush=True)

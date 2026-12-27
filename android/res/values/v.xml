@@ -1,3 +1,3 @@
 <resources><string name="app">Listening Trainer</string>
-<style name="T" parent="@android:style/Theme.Material.NoActionBar"><item name="android:statusBarColor">#12324a</item><item name="android:navigationBarColor">#12324a</item><item name="android:windowBackground">@color/bg</item></style>
-<color name="bg">#12324a</color></resources>
+<style name="T" parent="@android:style/Theme.Material.NoActionBar"><item name="android:statusBarColor">#22313d</item><item name="android:navigationBarColor">#22313d</item><item name="android:windowBackground">@color/bg</item></style>
+<color name="bg">#22313d</color></resources>

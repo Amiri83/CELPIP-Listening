@@ -18,7 +18,7 @@ public class Main extends Activity {
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         web = new WebView(this);
-        web.setBackgroundColor(0xff12324a);
+        web.setBackgroundColor(0xffdfe6ec);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);

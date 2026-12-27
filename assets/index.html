@@ -2,115 +2,132 @@
 <html lang="en"><head><meta charset="utf-8"><title>Listening Trainer</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{--deep:#12324a;--bg:#fff;--ink:#14222d;--soft:#e9f0f4;--mut:#51636f;--line:#c9d6de;--ok:#0b7550;--okb:#dcf3e8;--no:#b3261e;--nob:#fbe4e2;--act:#ffcf3f}
-*{box-sizing:border-box;min-width:0}
+:root{--top:#dfe6ec;--topink:#22313d;--blue:#1f5fa8;--bg:#fff;--page:#f3f5f7;--ink:#1c2731;--mut:#566571;--line:#c3ccd4;--sel:#e4eefa;--ok:#0b7550;--okb:#dff3e9;--no:#b3261e;--nob:#fbe6e4;--trap:#fff3d1}
+*,*::before{box-sizing:border-box}*{min-width:0}
 html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.5 Roboto,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:var(--page);color:var(--ink);font:17px/1.5 Arial,Roboto,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 #app{min-height:100%;display:flex;flex-direction:column}
-header{background:var(--deep);color:#fff;padding:16px 18px}
-header h1{font-size:26px;line-height:1.15;margin:0}header p{margin:6px 0 0;color:#c9dbe6;font-size:15px}
-.bar{display:flex;align-items:center;gap:12px;padding:8px 10px 8px 18px}.bar b{flex:1;font-size:17px}
-.bar button{background:none;color:#fff;border:1px solid #6f8ca0;padding:0 14px}
-main{flex:1;padding:18px;max-width:640px;width:100%;margin:0 auto}
-button{font:inherit;color:inherit;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer}
-button:focus-visible{outline:3px solid #2b86c5}
-.go{background:var(--act);border-color:var(--act);color:#14222d;font-weight:700;width:100%;min-height:56px;font-size:18px}
-.set{display:flex;width:100%;text-align:left;align-items:center;gap:14px;padding:14px;margin-bottom:10px}
-.set span{flex:1}.set small,.mut{color:var(--mut);font-size:14px;display:block}
-.sc{font-weight:700;font-size:20px;white-space:nowrap}
-.seg{display:flex;gap:8px;margin:0 0 16px}.seg button{flex:1}.seg .on{background:var(--deep);color:#fff;border-color:var(--deep)}
-.mid{text-align:center;padding-top:9vh}.mid h2{font-size:28px;line-height:1.2;margin:0 0 10px}
-.track{height:12px;border-radius:6px;background:var(--soft);overflow:hidden;margin:28px 0 12px}.track i{display:block;height:100%;width:0;background:#2b86c5}
-.opt{display:block;width:100%;text-align:left;padding:14px 16px;margin:0 0 10px;font-size:18px}
-.opt.on{background:var(--deep);color:#fff;border-color:var(--deep)}
-.tm{font-variant-numeric:tabular-nums;font-weight:700;font-size:20px}
+button{font:inherit;color:inherit;min-height:48px;border:1px solid var(--line);border-radius:4px;background:var(--bg);cursor:pointer;padding:0 14px}
+button:focus-visible{outline:3px solid #7fb2ea}
+.top{background:var(--top);color:var(--topink);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:12px}
+.top b{flex:1;font-size:16px;line-height:1.3}
+.next{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700;flex:none}
+.time{background:var(--bg);border-bottom:1px solid var(--line);padding:9px 14px;display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mut)}
+.time strong{color:var(--ink)}.time .low{color:var(--no)}
+main{flex:1;background:var(--bg);padding:20px 16px;width:100%;max-width:680px;margin:0 auto}
+main.menu{background:none}
+h1{font-size:28px;line-height:1.15;margin:0 0 6px}h2{font-size:21px;line-height:1.25;margin:0 0 12px}
+.mut,small{color:var(--mut);font-size:14px}
+.inst{padding-left:22px;margin:0}.inst li{margin-bottom:10px}
+.play{border:1px solid var(--line);background:var(--page);padding:22px 16px;margin:18px 0;text-align:center}
+.track{height:10px;background:var(--line);margin:14px 0 8px;overflow:hidden}.track i{display:block;height:100%;width:0;background:var(--blue)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:13px 14px;margin:0 0 8px;min-height:56px;line-height:1.35}
+.opt::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--mut);background:var(--bg)}
+.opt.on{background:var(--sel);border-color:var(--blue)}.opt.on::before{border:6px solid var(--blue)}
+.card{display:flex;width:100%;text-align:left;align-items:center;gap:14px;padding:14px;margin-bottom:10px}
+.card>span{flex:1}.card small{display:block}.card b.sc{font-size:19px;white-space:nowrap}
+.card[disabled]{opacity:.55;cursor:default}
+.big{display:block;width:100%;text-align:left;padding:18px;margin-bottom:12px;font-size:20px;font-weight:700}
+.big small{display:block;font-weight:400;margin-top:4px}.big.next small{color:#dbe8f6}
+.warn{color:var(--no);font-weight:700;min-height:26px;margin:10px 0 0}
 .q{border-top:1px solid var(--line);padding:18px 0}.q h3{margin:0 0 10px;font-size:18px;line-height:1.35}
-.a{padding:9px 12px;border-radius:8px;margin:0 0 6px;border:1px solid var(--line)}.a.r{background:var(--okb);border-color:var(--ok)}.a.w{background:var(--nob);border-color:var(--no)}
+.a{padding:9px 12px;border-radius:4px;margin:0 0 6px;border:1px solid var(--line)}.a.r{background:var(--okb);border-color:var(--ok)}.a.w{background:var(--nob);border-color:var(--no)}
 .a em{font-style:normal;font-weight:700;font-size:14px;float:right;margin-left:8px}.r em{color:var(--ok)}.w em{color:var(--no)}
-.fa{direction:rtl;text-align:right;background:var(--soft);padding:12px 14px;border-radius:8px;margin:10px 0;font-size:16px;line-height:1.8}
-.row{display:flex;gap:8px;flex-wrap:wrap}.row button{flex:1;padding:0 12px}
-.ln{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:10px 12px;margin:0 0 4px;min-height:0}.ln.on{background:#d5e8f5}.ln.ev{box-shadow:inset 0 0 0 2px var(--act)}
+.fa{direction:rtl;text-align:right;background:var(--page);padding:11px 13px;border-radius:4px;margin:8px 0;font-size:16px;line-height:1.8}
+.fa.trap{background:var(--trap)}
+.fa bdi{direction:ltr}
+.ln{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;margin:0 0 4px;min-height:0}.ln.on{background:#cfe2f8}.ln.ev{box-shadow:inset 0 0 0 2px #e0a800}
 .ln b{display:block;font-size:14px;color:var(--mut)}
-.big{font-size:60px;line-height:1;font-weight:700}
+summary{min-height:48px;padding:12px 0;font-weight:700}
+.score{font-size:56px;line-height:1;font-weight:700;margin:0 0 6px}
+.row{display:flex;gap:8px}.row button{flex:1}
 .stick{position:sticky;bottom:0;background:var(--bg);padding:12px 0;border-top:1px solid var(--line);margin-top:16px}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1b25;--ink:#eaf1f5;--soft:#1b2e3b;--mut:#a5b8c4;--line:#38505f;--ok:#5fd6a6;--okb:#12382c;--no:#ff9b92;--nob:#46201e}
-button{background:#152733}.go{background:var(--act)}.opt.on,.seg .on{background:#2b6d9c;border-color:#2b6d9c}.ln{background:none}.ln.on{background:#24506d}}
+#dlg{position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:20px;z-index:9}#dlg>div{background:var(--bg);padding:20px;border-radius:6px;width:100%;max-width:360px}
+@media(prefers-color-scheme:dark){:root{--top:#22303b;--topink:#eaf0f5;--bg:#141c23;--page:#0d1419;--ink:#e8eef3;--mut:#a3b2bf;--line:#3a4853;--sel:#1b3a5c;--ok:#5fd6a6;--okb:#12382c;--no:#ff9b92;--nob:#46201e;--trap:#40350f;--blue:#2f78c8}.ln.on{background:#23496f}}
 </style></head><body><div id="app"></div>
 <script src="data.js"></script>
 <script>
 {
 const app=document.getElementById('app'),au=new Audio(),KEY='lt1';
-let db={hist:{},mode:'exam'};try{Object.assign(db,JSON.parse(localStorage[KEY]||'{}'))}catch(e){}
+const T={1:{n:'Listening to Problem Solving',d:'3 recordings, 8 questions, about 8 minutes',i:['You will hear a conversation in 3 sections. Each section plays once.','After each section, you will hear 2 or 3 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
+2:{n:'Listening to a Daily Life Conversation',d:'1 recording, 5 questions, about 5 minutes',i:['You will hear one conversation. It plays once.','Then you will hear 5 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
+3:{n:'Listening for Information',d:'1 recording, 6 questions, about 6 minutes',i:['You will hear one conversation. It plays once.','Then you will hear 6 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
+4:{n:'Listening to a News Item'},5:{n:'Listening to a Discussion'},6:{n:'Listening for Viewpoints'}};
+let db={hist:{}};try{Object.assign(db,JSON.parse(localStorage[KEY]||'{}'))}catch(e){}
 const save=()=>{try{localStorage[KEY]=JSON.stringify(db)}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fa=s=>esc(s).replace(/«([^«»]*[A-Za-z][^«»]*)»/g,'«<bdi dir="ltr">$1</bdi>»');
 const $=i=>document.getElementById(i),mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
-let run=null,view='home',tick=null,left=0,paused=false,stopAt=null,speed=1,note='';
-const total=8;
-function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=null;clearInterval(tick);tick=null;stopAt=null}
-function show(html,v){view=v;app.innerHTML=html;scrollTo(0,0)}
+const task=s=>s.task||1,qsOf=s=>s.secs.flatMap(x=>x.qs),hist=id=>db.hist[id]||[],last=id=>hist(id)[hist(id).length-1];
+let run=null,back=null,tick=null,left=0,paused=false,speed=1;
+function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=au.onloadedmetadata=null;clearInterval(tick);tick=null}
+function show(html,b){back=b||null;app.innerHTML=html;scrollTo(0,0)}
 function play(n,end,prog){au.onerror=()=>{const e=$('err');if(e)e.textContent='This recording could not be played.'};
   au.src='audio/'+n+'.mp3';au.playbackRate=1;au.onended=end;au.ontimeupdate=prog||null;au.play().catch(()=>{})}
-function home(){quiet();run=null;
-  const last=id=>db.hist[id]&&db.hist[id][db.hist[id].length-1];
-  const next=DATA.find(s=>!last(s.id))||DATA.slice().sort((a,b)=>last(a.id).s-last(b.id).s)[0];
-  show(`<header><h1>Task 1: Problem solving</h1><p>3 recordings, 8 questions, about 8 minutes</p></header><main>
-  <div class="seg"><button data-m="exam" class="${db.mode=='exam'?'on':''}">Exam mode</button><button data-m="prac" class="${db.mode=='prac'?'on':''}">Practice mode</button></div>
-  <p class="mut" style="margin:-6px 0 16px">${db.mode=='exam'?'Each recording and question plays once. 30 seconds per question.':'Replay anything, no time limit, see each question in writing.'}</p>
-  <button class="go" data-s="${next.id}" style="margin-bottom:18px">Start: ${esc(next.title)}</button>
-  ${DATA.map((s,i)=>{const h=db.hist[s.id]||[],l=last(s.id);return`<button class="set" data-s="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${l?`Best ${Math.max(...h.map(x=>x.s))} of 8, tried ${h.length} ${h.length>1?'times':'time'}`:'Not tried yet'}</small></span>${l?`<span class="sc" style="flex:none">${l.s}/8</span>`:''}</button>`}).join('')}
-  </main>`,'home');
-  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{db.mode=b.dataset.m;save();home()});
-  app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>intro(DATA.find(s=>s.id==b.dataset.s)))}
-const bar=(t,r='')=>`<header class="bar"><b>${t}</b>${r}<button id="quit">Exit</button></header>`;
-function wireQuit(){$('quit').onclick=leave}
-function leave(){if(view=='ask')return;pauseRun();const d=document.createElement('div');d.id='dlg';
-  d.style.cssText='position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:20px;z-index:9';
-  d.innerHTML='<div style="background:var(--bg);padding:20px;border-radius:12px;width:100%;max-width:360px"><p style="margin:0 0 16px">Leave this test? Your answers will be lost.</p><div class="row"><button id="stay">Keep going</button><button id="out">Leave</button></div></div>';
-  document.body.append(d);$('stay').onclick=()=>{d.remove();resumeRun()};$('out').onclick=()=>{d.remove();home()}}
-function pauseRun(){if(!run)return;paused=true;run.was=run.was||(!au.paused&&!au.ended);au.pause()}
-function resumeRun(){paused=false;if(run&&run.was)au.play().catch(()=>{});if(run)run.was=false}
-function intro(s){quiet();paused=false;run={s,ans:Array(8).fill(null),mode:db.mode,sec:0,q:0,was:false};
-  show(bar('Task 1')+`<main class="mid"><h2>${esc(s.title)}</h2><p>${esc(s.intro)}</p><p class="mut">You will hear the conversation in three parts, with questions after each part.</p><p id="err"></p><button class="go" id="g">Begin</button></main>`,'run');
-  wireQuit();play(s.id+'_i',null);$('g').onclick=()=>section(0)}
-function section(i){quiet();run.sec=i;const S=run.s.secs[i],p=run.mode=='prac';
-  show(bar(`Recording ${i+1} of 3`)+`<main class="mid"><h2>Listen to the conversation</h2><p class="mut">${p?'You can replay it before the questions.':'It plays only once. Take notes if you like.'}</p><div class="track"><i id="pg"></i></div><p id="tm" class="tm">0:00 / ${mmss(S.dur)}</p><p id="err"></p>${p?'<div class="row"><button id="pp">Pause</button><button id="bk">Back 5 s</button><button id="rs">Restart</button></div><button class="go" id="nx" style="margin-top:12px">Go to questions</button>':''}</main>`,'run');
-  wireQuit();const go=()=>question(i,0);
-  play(run.s.id+'_'+i,p?()=>{$('pp').textContent='Play'}:go,()=>{const d=au.duration||S.dur;if($('pg')){$('pg').style.width=100*au.currentTime/d+'%';$('tm').textContent=mmss(au.currentTime)+' / '+mmss(d)}});
-  if(p){$('pp').onclick=()=>{au.paused?au.play():au.pause();$('pp').textContent=au.paused?'Play':'Pause'};
-    $('bk').onclick=()=>{au.currentTime=Math.max(0,au.currentTime-5);au.play();$('pp').textContent='Pause'};
-    $('rs').onclick=()=>{au.currentTime=0;au.play();$('pp').textContent='Pause'};$('nx').onclick=go}}
-function base(i){let n=0;for(let k=0;k<i;k++)n+=run.s.secs[k].qs.length;return n}
-function question(i,j){quiet();const Q=run.s.secs[i].qs[j],n=base(i)+j,p=run.mode=='prac';run.q=n;
-  show(bar(`Question ${n+1} of ${total}`,p?'':'<span class="tm" id="tl">0:30</span>')+`<main><p style="margin:0 0 14px">${p?`<b>${esc(Q.q)}</b>`:'Listen to the question, then choose the best answer.'}</p><p id="err"></p>${Q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}
-  ${p?'<div class="row" style="margin-bottom:10px"><button id="rq">Play question</button><button id="rr">Back to recording</button></div>':''}<button class="go" id="nx">Next</button></main>`,'run');
-  wireQuit();play(`${run.s.id}_q${n}`,null);
-  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{run.ans[n]=+b.dataset.k;app.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x==b))});
-  if(run.ans[n]!=null)app.querySelectorAll('.opt')[run.ans[n]].classList.add('on');
-  const nx=()=>{if(j+1<run.s.secs[i].qs.length)question(i,j+1);else if(i<2)section(i+1);else finish()};
-  $('nx').onclick=nx;
-  if(p){$('rq').onclick=()=>{au.currentTime=0;au.play()};$('rr').onclick=()=>section(i)}
-  else{left=30;tick=setInterval(()=>{if(paused)return;left--;$('tl').textContent='0:'+String(left).padStart(2,'0');if(left<=0)nx()},1000)}}
-function finish(){quiet();const all=run.s.secs.flatMap(x=>x.qs),sc=all.filter((q,k)=>run.ans[k]===q.a).length;
-  (db.hist[run.s.id]=db.hist[run.s.id]||[]).push({t:Date.now(),s:sc,m:run.mode,a:run.ans});save();result(sc)}
-function result(sc){const s=run.s,ans=run.ans;run=null;paused=false;let n=0;
-  show(`<header class="bar"><b>${esc(s.title)}</b><button id="hm">All tests</button></header><main>
-  <p class="big" style="margin:6px 0">${sc}/8</p><p class="mut" style="margin:0 0 14px">Tap any line in the conversation to hear it again.</p><p id="err"></p>
-  ${s.secs.map((S,i)=>`<h2 style="font-size:22px;margin:22px 0 6px">Recording ${i+1}</h2>${S.qs.map((q,j)=>{const k=n++;return`<div class="q"><h3>${k+1}. ${esc(q.q)}</h3>${q.o.map((o,z)=>z==q.a||z===ans[k]?`<div class="a ${z==q.a?'r':'w'}"><em>${z==q.a?(z===ans[k]?'Your answer, correct':'Correct'):'Your answer'}</em>${esc(o)}</div>`:'').join('')}${ans[k]==null?'<p class="mut">You did not answer this one.</p>':''}<div class="fa">${esc(q.x)}</div><div class="row"><button data-e="${i},${q.e}">Hear where the answer is</button></div></div>`}).join('')}
-  <details><summary style="min-height:48px;padding:12px 0;font-weight:700">Conversation text</summary>${S.lines.map((l,z)=>`<button class="ln" id="l${i}_${z}" data-l="${i},${z}"><b>${esc(s.names[l[0]])}</b>${esc(l[1])}</button>`).join('')}</details>`).join('')}
-  <div class="stick row"><button id="sp">Speed 1×</button><button id="st">Stop</button><button id="ag">Try again</button></div></main>`,'result');
-  $('hm').onclick=home;$('ag').onclick=()=>intro(s);
-  $('sp').onclick=()=>{speed=speed==1?.8:speed==.8?1.2:1;au.playbackRate=speed;$('sp').textContent='Speed '+speed+'×'};$('sp').textContent='Speed '+speed+'×';
-  $('st').onclick=()=>au.pause();
-  let cur=-1;
+const on=(sel,f)=>app.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));
+/* menus */
+function home(){quiet();run=null;const n=t=>DATA.filter(s=>task(s)==t).length;
+  show(`<main class="menu"><h1>Listening</h1><p class="mut" style="margin:0 0 20px">${DATA.length} tests for Tasks 1 to 3</p>
+  <button class="big next" id="pr">Practice<small>Choose a task, then choose a test</small></button>
+  <button class="big" id="ex">Exam<small>Tasks 1, 2 and 3 in a row, chosen for you. 19 questions, about 20 minutes</small></button>
+  <h2 style="margin-top:26px">Tasks</h2>${taskCards()}</main>`);
+  $('pr').onclick=tasks;$('ex').onclick=exam;on('[data-t]',b=>list(+b.dataset.t))}
+const taskCards=()=>[1,2,3,4,5,6].map(t=>{const a=DATA.filter(s=>task(s)==t),d=a.filter(s=>last(s.id)).length;return`<button class="card" data-t="${t}" ${a.length?'':'disabled'}><span><b>Task ${t}: ${T[t].n}</b><small>${a.length?`${a.length} tests, ${d} done`:'Not added yet'}</small></span></button>`}).join('');
+function tasks(){quiet();show(`<div class="top"><b>Which task do you want to practise?</b><button id="hm">Menu</button></div><main class="menu">${taskCards()}</main>`,home);
+  $('hm').onclick=home;on('[data-t]',b=>list(+b.dataset.t))}
+function list(t){quiet();run=null;const a=DATA.filter(s=>task(s)==t),row=(s,i)=>{const l=last(s.id),h=hist(s.id),m=qsOf(s).length;return`<button class="card" data-s="${s.id}"><span><b>${i+1}. ${esc(s.title)}</b><small>${l?`Best ${Math.max(...h.map(x=>x.s))} of ${m}, tried ${h.length} ${h.length>1?'times':'time'}`:'Not tried yet'}</small></span>${l?`<b class="sc" style="flex:none">${l.s}/${m}</b>`:''}</button>`};
+  const hard=a.filter(s=>s.hard),easy=a.filter(s=>!s.hard);
+  show(`<div class="top"><b>Task ${t}: ${T[t].n}</b><button id="hm">Tasks</button></div><main class="menu"><p style="margin:0 0 16px">${T[t].d}. Which one do you want to practise?</p>
+  ${hard.length?`<h2>Exam level</h2>${hard.map(row).join('')}`:''}${easy.length?`<h2 style="margin-top:24px">Easier, for warming up</h2>${easy.map(row).join('')}`:''}</main>`,tasks);
+  $('hm').onclick=tasks;on('[data-s]',b=>begin([DATA.find(s=>s.id==b.dataset.s)],false))}
+function exam(){const pick=t=>{const a=DATA.filter(s=>task(s)==t&&s.hard),lo=Math.min(...a.map(s=>hist(s.id).length)),c=a.filter(s=>hist(s.id).length==lo);return c[Math.floor(Math.random()*c.length)]};
+  begin([1,2,3].map(pick).filter(Boolean),true)}
+/* test */
+function begin(sets,isExam){run={sets,isExam,k:0,ans:sets.map(s=>qsOf(s).map(()=>null)),was:false};paused=false;instr()}
+const S=()=>run.sets[run.k];
+const top=(r='Next')=>`<div class="top"><b>Task ${task(S())}: ${T[task(S())].n}</b>${r?`<button class="next" id="nx">${r}</button>`:''}<button id="quit">Exit</button></div>`;
+const screen=(h)=>{show(h,leave);$('quit').onclick=leave};
+function instr(){quiet();const t=task(S());screen(top()+`<main><h2>Instructions</h2><ol class="inst">${T[t].i.map(x=>`<li>${x}</li>`).join('')}</ol></main>`);$('nx').onclick=scene}
+function scene(){quiet();screen(top()+`<main><h2>${esc(S().title)}</h2><p>${esc(S().intro)}</p><p id="err" class="warn"></p></main>`);
+  play(S().id+'_i',null);$('nx').onclick=()=>section(0)}
+function section(i){quiet();const s=S(),c=s.secs[i],m=s.secs.length;
+  screen(top('')+`<main><h2>${m>1?`Section ${i+1} of ${m}`:'Conversation'}</h2><p>Listen to the conversation. You will hear it only once.</p><div class="play"><b>Playing</b><div class="track"><i id="pg"></i></div><span id="tm" class="mut">0:00 / ${mmss(c.dur)}</span></div><p id="err" class="warn"></p></main>`);
+  play(s.id+'_'+i,()=>question(i,0),()=>{const d=au.duration||c.dur;if($('pg')){$('pg').style.width=100*au.currentTime/d+'%';$('tm').textContent=mmss(au.currentTime)+' / '+mmss(d)}})}
+function question(i,j){quiet();const s=S(),Q=s.secs[i].qs[j],A=run.ans[run.k];let n=j;for(let k=0;k<i;k++)n+=s.secs[k].qs.length;
+  screen(top()+`<div class="time"><span>Question ${n+1} of ${A.length}</span><span id="tw">Time remaining: <strong id="tl">30 seconds</strong></span></div><main><p style="margin:0 0 14px">Listen to the question, then choose the best answer.</p>${Q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<p id="err" class="warn"></p></main>`);
+  play(`${s.id}_q${n}`,null);let asked=false;
+  on('.opt',b=>{A[n]=+b.dataset.k;$('err').textContent='';app.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x==b))});
+  const go=()=>{if(j+1<s.secs[i].qs.length)question(i,j+1);else if(i+1<s.secs.length)section(i+1);else if(run.k+1<run.sets.length){run.k++;instr()}else finish()};
+  $('nx').onclick=()=>{if(A[n]==null&&!asked){asked=true;$('err').textContent='No answer selected. Tap Next again to skip.';return}go()};
+  left=30;tick=setInterval(()=>{if(paused)return;left--;$('tl').textContent=left+(left==1?' second':' seconds');if(left<=5)$('tl').className='low';if(left<=0)go()},1000)}
+function leave(){if($('dlg')){$('stay').click();return}paused=true;run.was=!au.paused&&!au.ended;au.pause();const d=document.createElement('div');d.id='dlg';
+  d.innerHTML='<div><p style="margin:0 0 16px">Leave this test? Your answers will be lost.</p><div class="row"><button id="stay">Keep going</button><button id="out">Leave</button></div></div>';
+  document.body.append(d);$('stay').onclick=()=>{d.remove();paused=false;if(run&&run.was)au.play().catch(()=>{})};$('out').onclick=()=>{const r=run;d.remove();paused=false;r.isExam?home():list(task(r.sets[0]))}}
+/* results */
+const right=(s,a)=>qsOf(s).filter((q,k)=>a[k]===q.a).length;
+function finish(){quiet();const r=run;run=null;r.sets.forEach((s,k)=>{(db.hist[s.id]=db.hist[s.id]||[]).push({t:Date.now(),s:right(s,r.ans[k]),m:r.isExam?'exam':'prac',a:r.ans[k]})});save();
+  r.isExam?summary(r):result(r.sets[0],r.ans[0],()=>list(task(r.sets[0])),'All tests')}
+function summary(r){quiet();const g=r.sets.map((s,k)=>right(s,r.ans[k])),m=r.sets.map(s=>qsOf(s).length),sum=a=>a.reduce((x,y)=>x+y,0);
+  show(`<div class="top"><b>Exam result</b><button id="hm">Menu</button></div><main><p class="score">${sum(g)}/${sum(m)}</p><p class="mut" style="margin:0 0 18px">Open a task to see your answers and the traps.</p>${r.sets.map((s,k)=>`<button class="card" data-k="${k}"><span><b>Task ${task(s)}: ${esc(s.title)}</b><small>${T[task(s)].n}</small></span><b class="sc" style="flex:none">${g[k]}/${m[k]}</b></button>`).join('')}</main>`,home);
+  $('hm').onclick=home;on('[data-k]',b=>result(r.sets[+b.dataset.k],r.ans[+b.dataset.k],()=>summary(r),'Exam result'))}
+function result(s,ans,bk,label){quiet();let n=0;const m=s.secs.length;
+  show(`<div class="top"><b>${esc(s.title)}</b><button id="hm">${label}</button></div><main><p class="score">${right(s,ans)}/${ans.length}</p><p class="mut" style="margin:0 0 14px">Tap any line in the conversation to hear it again.</p><p id="err"></p>
+  ${s.secs.map((c,i)=>`${m>1?`<h2 style="margin:22px 0 8px">Section ${i+1}</h2>`:''}${c.qs.map(q=>{const k=n++,y=ans[k],bad=y!=null&&y!==q.a,w=q.w||[];
+    const others=q.o.map((o,z)=>z!=q.a&&z!==y&&w[z]?`<div class="a">${esc(o)}<div class="fa trap">${fa(w[z])}</div></div>`:'').join('');
+    return`<div class="q"><h3>${k+1}. ${esc(q.q)}</h3>${bad?`<div class="a w"><em>Your answer</em>${esc(q.o[y])}</div>${w[y]?`<div class="fa trap"><b>تله:</b> ${fa(w[y])}</div>`:''}`:''}<div class="a r"><em>${y===q.a?'Your answer, correct':'Correct'}</em>${esc(q.o[q.a])}</div>${y==null?'<p class="mut">You did not answer this one.</p>':''}<div class="fa">${fa(q.x)}</div>${others?`<details><summary>Why the other options are wrong</summary>${others}</details>`:''}<button data-e="${i},${q.e}" style="width:100%">Hear where the answer is</button></div>`}).join('')}
+  <details><summary>Conversation text</summary>${c.lines.map((l,z)=>`<button class="ln" id="l${i}_${z}" data-l="${i},${z}"><b>${esc(s.names[l[0]])}</b>${esc(l[1])}</button>`).join('')}</details>`).join('')}
+  <div class="stick row"><button id="sp"></button><button id="st">Stop</button><button id="ag">Try again</button></div></main>`,bk);
+  $('hm').onclick=bk;$('ag').onclick=()=>begin([s],false);const sp=()=>$('sp').textContent='Speed '+speed+'×';sp();
+  $('sp').onclick=()=>{speed=speed==1?.8:speed==.8?1.2:1;au.playbackRate=speed;sp()};$('st').onclick=()=>au.pause();
+  let cur=-1,stopAt=1e9;
   const from=(i,a,b)=>{const L=s.secs[i].lines,src='audio/'+s.id+'_'+i+'.mp3',t0=Math.max(0,L[a][2]-.05);stopAt=b==null?1e9:L[b][3]+.1;
-    const st=()=>{au.currentTime=t0;au.playbackRate=speed;au.play().catch(()=>{})};
-    au.pause();au.onended=null;
+    const st=()=>{au.currentTime=t0;au.playbackRate=speed;au.play().catch(()=>{})};au.pause();au.onended=null;
     au.ontimeupdate=()=>{if(au.currentTime>=stopAt){au.pause();return}app.querySelectorAll('.ln.on').forEach(e=>e.classList.remove('on'));const z=L.findIndex(l=>au.currentTime<l[3]);if(z>=0)$('l'+i+'_'+z).classList.add('on')};
     if(cur!==i||!au.src.endsWith(src)){cur=i;au.src=src;au.onloadedmetadata=()=>{au.onloadedmetadata=null;st()};au.load()}else st()};
-  app.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{const[i,e]=b.dataset.e.split(',').map(Number);app.querySelectorAll('.ev').forEach(x=>x.classList.remove('ev'));$('l'+i+'_'+e).classList.add('ev');from(i,Math.max(0,e-1),e)});
-  app.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{const[i,z]=b.dataset.l.split(',').map(Number);from(i,z,null)})}
+  on('[data-e]',b=>{const[i,e]=b.dataset.e.split(',').map(Number);app.querySelectorAll('.ev').forEach(x=>x.classList.remove('ev'));$('l'+i+'_'+e).classList.add('ev');from(i,Math.max(0,e-1),e)});
+  on('[data-l]',b=>{const[i,z]=b.dataset.l.split(',').map(Number);from(i,z,null)})}
 window.appPause=()=>{if(run){if(!$('dlg'))leave()}else au.pause()};
-window.appBack=()=>{if($('dlg')){$('stay').click();return true}if(run){leave();return true}if(view!='home'){home();return true}return false};
+window.appBack=()=>{if($('dlg')){$('stay').click();return true}if(back){back();return true}return false};
 home();
 }
 </script></body></html>
