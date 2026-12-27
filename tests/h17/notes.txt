@@ -1,0 +1,19 @@
+M brother rm 426
+W 426 = east side #1
+W 4th fl: staff door ✗
+W cross on 6 ★ not 2 (X-ray stops you) #2
+M sent to basement: heard 46 #3
+--
+W elevator: past café, silver, R #4
+W 6 → left → 2 doors
+W 2nd door: push button #5
+W green → grey floor
+W down 2 → 3rd on left #6
+W (stairs = right)
+W sign at desk
+--
+W no visits 2–3:30
+M eat first ★ #7
+W Greek place, out + right
+W parking stamp
+W back by 4 → I take you #8

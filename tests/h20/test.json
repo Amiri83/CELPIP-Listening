@@ -1,0 +1,440 @@
+{
+ "id": "h20",
+ "task": 1,
+ "hard": 1,
+ "title": "A complaint about a tour",
+ "intro": "You will hear a conversation between a woman and a man at a tour company. The man went on a tour the day before.",
+ "names": [
+  "Supervisor",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 66.1,
+   "lines": [
+    [
+     0,
+     "Mr. Lindqvist? I'm Paula. My colleague said you wanted to speak to someone about yesterday's whale tour.",
+     0.4,
+     6.71
+    ],
+    [
+     1,
+     "I did. And before you say it, I know that you can't promise whales. I read the small print.",
+     6.86,
+     12.0
+    ],
+    [
+     0,
+     "Well, that's usually where these conversations start.",
+     12.19,
+     14.83
+    ],
+    [
+     1,
+     "Not this one. I've been on six of these, all over the world, and I've seen a whale on two of them. I don't mind that. I mind being told that we saw one.",
+     15.12,
+     23.68
+    ],
+    [
+     0,
+     "I'm not sure I follow you.",
+     23.94,
+     25.44
+    ],
+    [
+     1,
+     "About an hour in, the guide pointed, and everyone rushed to one side. I've got good binoculars. It was a log. And when I said so, very quietly, he winked at me, and he told the whole boat that it was a humpback.",
+     25.62,
+     37.95
+    ],
+    [
+     0,
+     "Oh, dear.",
+     38.07,
+     38.88
+    ],
+    [
+     1,
+     "There was a little girl beside me who'd saved up for it. She cried, she was so happy. I couldn't say a word.",
+     39.0,
+     45.02
+    ],
+    [
+     0,
+     "No. No, of course not. I'm really sorry. Who was the guide, do you remember?",
+     45.09,
+     49.15
+    ],
+    [
+     1,
+     "He said to call him Captain Rick. Though he wasn't driving.",
+     49.31,
+     52.34
+    ],
+    [
+     0,
+     "He isn't a captain, either. He's a summer student. He's very popular.",
+     52.4,
+     56.32
+    ],
+    [
+     1,
+     "I'm sure he is. He was funny. He was good with the kids. It was just that one thing.",
+     56.58,
+     61.17
+    ],
+    [
+     0,
+     "It's not a small thing, though. We've got a rule here. If you don't know, you say that you don't know.",
+     61.24,
+     65.96
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the man complaining about?",
+     "o": [
+      "The guide failed to find any whales",
+      "The boat was too crowded",
+      "The guide was rude to a child",
+      "The guide was not honest."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "مشکلش ندیدن نهنگ نیست، دروغ گفتنه.",
+     "w": [
+      "گفت این برام مهم نیست",
+      "همه رفتن یه طرف، ولی شکایت نبود",
+      "برعکس، با بچه‌ها خوب بود",
+      ""
+     ]
+    },
+    {
+     "q": "Why didn't the man speak up on the boat?",
+     "o": [
+      "He was afraid of the guide",
+      "He had not read the small print",
+      "He did not want to upset a child.",
+      "He was not sure what he had seen"
+     ],
+     "a": 2,
+     "e": 7,
+     "x": "دختر کوچولو از خوشحالی گریه می‌کرد و دلش نیومد.",
+     "w": [
+      "گفته نشد",
+      "خونده بود",
+      "",
+      "با دوربین دید که تنه درخته"
+     ]
+    },
+    {
+     "q": "What does the man say in the guide's favour?",
+     "o": [
+      "He was an excellent captain",
+      "He was entertaining.",
+      "He apologized afterwards",
+      "He knew a lot about whales"
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "انصاف داد: بامزه بود و با بچه‌ها خوب.",
+     "w": [
+      "اصلاً کاپیتان نیست",
+      "",
+      "چشمک زد",
+      "تنه درخت رو نهنگ معرفی کرد"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 66.9,
+   "lines": [
+    [
+     0,
+     "What would you like us to do, Mr. Lindqvist? I could refund your ticket.",
+     0.4,
+     4.5
+    ],
+    [
+     1,
+     "I don't want the money. I had a nice boat ride. I'd just like somebody to have a word with him.",
+     4.77,
+     10.13
+    ],
+    [
+     0,
+     "I'll do that today. He's out until four. But could I ask you something? Would you be willing to write down what you've told me?",
+     10.4,
+     17.23
+    ],
+    [
+     1,
+     "I don't want to get the boy fired.",
+     17.34,
+     19.07
+    ],
+    [
+     0,
+     "You won't. If I go in there and say that somebody complained, he'll think it was about the whales, like you said. If he reads it in your words, he'll understand.",
+     19.16,
+     27.75
+    ],
+    [
+     1,
+     "Hm. That's a fair point. All right. But I'd like to put in the good part, too.",
+     27.95,
+     32.37
+    ],
+    [
+     0,
+     "Please do. I wish everyone would.",
+     32.64,
+     34.52
+    ],
+    [
+     1,
+     "And what about the others? There were thirty people on that boat. They've all gone home and told their families.",
+     34.58,
+     40.04
+    ],
+    [
+     0,
+     "I've been thinking about that while you were talking. I can't very well email them, and say, it was a log.",
+     40.18,
+     45.92
+    ],
+    [
+     1,
+     "No. You'd break that little girl's heart.",
+     46.18,
+     48.1
+    ],
+    [
+     0,
+     "What we do have is a rule that if there's no whale, you can come again for free. They'd all have had that, if Rick had told the truth. So I could send everybody a pass, and just say, with our compliments.",
+     48.33,
+     59.13
+    ],
+    [
+     1,
+     "And say nothing about why?",
+     59.26,
+     60.64
+    ],
+    [
+     0,
+     "Do you think that's wrong?",
+     60.73,
+     61.97
+    ],
+    [
+     1,
+     "I think it's kind. It isn't completely honest, but it's kind. I'd go that far.",
+     62.06,
+     66.8
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the woman want a written statement?",
+     "o": [
+      "It would help the guide understand the problem.",
+      "It would allow her to dismiss the guide",
+      "It must be sent to the other passengers",
+      "It is needed before she can give a refund"
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "اگه با کلمات خود مرد بخونه، متوجه اصل قضیه میشه.",
+     "w": [
+      "",
+      "گفت «You won't»",
+      "به بقیه فقط بلیت میده",
+      "مرد پول نمی‌خواد"
+     ]
+    },
+    {
+     "q": "What does the company normally do when no whales are seen?",
+     "o": [
+      "It returns the price of the ticket",
+      "It extends the trip by an hour",
+      "It sends an email to apologize",
+      "It offers a second trip at no charge."
+     ],
+     "a": 3,
+     "e": 10,
+     "x": "اگه نهنگ نبینی، دوباره مجانی میای.",
+     "w": [
+      "پیشنهاد جداگانه برای همین مرد بود",
+      "گفته نشد",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "What does the man think of the woman's plan for the other passengers?",
+     "o": [
+      "He thinks it is completely honest",
+      "He thinks it is too expensive",
+      "He accepts it, with some doubt.",
+      "He wants her to explain the reason"
+     ],
+     "a": 2,
+     "e": 13,
+     "x": "هر دو طرف رو گفت: مهربانانه‌ست، ولی نه صد در صد صادقانه.",
+     "w": [
+      "گفت کاملاً صادقانه نیست",
+      "گفته نشد",
+      "",
+      "سؤال کرد، ولی قبول کرد"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 71.7,
+   "lines": [
+    [
+     0,
+     "And you'll get a pass as well, of course. How long are you in town?",
+     0.4,
+     3.71
+    ],
+    [
+     1,
+     "Until Sunday morning. My sister lives here. She's the one who bought me the ticket, so I haven't told her yet.",
+     3.93,
+     10.11
+    ],
+    [
+     0,
+     "Well, we've got a boat on Saturday at nine, and another at one. If it were me, I'd take the morning. The water's calmer, and they've been feeding by the north point all week.",
+     10.29,
+     19.55
+    ],
+    [
+     1,
+     "The whales have, or the logs?",
+     19.77,
+     21.25
+    ],
+    [
+     0,
+     "Ha! The whales. I saw them with my own eyes on Thursday. Two of them, a mother and a calf.",
+     21.52,
+     26.57
+    ],
+    [
+     1,
+     "Now you've got my attention. But Saturday morning, I've promised my nephew that I'd go to his swim meet.",
+     26.71,
+     32.96
+    ],
+    [
+     0,
+     "How old is he?",
+     33.2,
+     34.27
+    ],
+    [
+     1,
+     "He's eight. He's in one race. It takes about forty seconds, and we'll be there for four hours.",
+     34.5,
+     39.7
+    ],
+    [
+     0,
+     "Then come at one, and bring him along. I'll make it two passes. How about your sister?",
+     39.83,
+     44.24
+    ],
+    [
+     1,
+     "She gets seasick in the bathtub. Two would be wonderful. Who's the guide on that one?",
+     44.34,
+     48.87
+    ],
+    [
+     0,
+     "On Saturday, it's me. I do the weekends in the summer, when we're short.",
+     49.0,
+     52.82
+    ],
+    [
+     1,
+     "And if we don't see anything?",
+     53.0,
+     54.43
+    ],
+    [
+     0,
+     "Then I'll say so, loud and clear. And you'll get another pass.",
+     54.67,
+     58.17
+    ],
+    [
+     1,
+     "At this rate, I'll be coming here for the rest of my life.",
+     58.33,
+     61.33
+    ],
+    [
+     0,
+     "I've heard worse complaints. If you could be at the dock by twelve thirty, I'll save you a place on the left side. And bring those binoculars.",
+     61.58,
+     69.3
+    ],
+    [
+     1,
+     "Oh, I will. I'm going to be watching you.",
+     69.44,
+     71.51
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why can't the man take the morning tour?",
+     "o": [
+      "The water is not calm at that time",
+      "He has agreed to watch a child compete.",
+      "He is leaving town in the morning",
+      "His sister does not feel well on boats"
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "مسابقه شنای خواهرزاده هشت ساله‌ش.",
+     "w": [
+      "برعکس، صبح آروم‌تره",
+      "",
+      "یکشنبه صبح میره، نه شنبه",
+      "دلیل نیومدن خواهره"
+     ]
+    },
+    {
+     "q": "Who will go on the tour on Saturday afternoon?",
+     "o": [
+      "The man and his nephew",
+      "The man, his sister and his nephew",
+      "The man and Captain Rick",
+      "The man and his sister"
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "دو تا: خودش و پسر هشت ساله.",
+     "w": [
+      "",
+      "فقط دو تا بلیت",
+      "شنبه خود زن راهنماست",
+      "خواهرش دریازده میشه"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

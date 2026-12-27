@@ -1,0 +1,446 @@
+{
+ "id": "h16",
+ "task": 1,
+ "hard": 1,
+ "title": "Directions from a bus driver",
+ "intro": "You will hear a conversation between a woman and a man on a city bus. The woman is a passenger, and the man is the driver.",
+ "names": [
+  "Passenger",
+  "Driver"
+ ],
+ "secs": [
+  {
+   "dur": 69.0,
+   "lines": [
+    [
+     0,
+     "Excuse me. Does this bus go to the Riverside Medical Centre?",
+     0.4,
+     4.09
+    ],
+    [
+     1,
+     "Riverside? Not any more, ma'am. It did until September. Now we turn off at Fourteenth, and go up the hill to the college.",
+     4.25,
+     11.1
+    ],
+    [
+     0,
+     "Oh, no. The lady at the information desk said to take the number nine.",
+     11.3,
+     15.31
+    ],
+    [
+     1,
+     "She wasn't wrong. There's a nine, and there's a nine A. You're on the A. They look exactly the same from the back.",
+     15.59,
+     21.56
+    ],
+    [
+     0,
+     "I didn't see any letter. I just saw a nine, and I ran.",
+     21.77,
+     24.82
+    ],
+    [
+     1,
+     "Everybody does. What time do you have to be there?",
+     24.95,
+     28.07
+    ],
+    [
+     0,
+     "Twenty past two. It's an eye appointment, and I waited three months for it.",
+     28.33,
+     32.51
+    ],
+    [
+     1,
+     "It's five to two now. You're all right. You've got a couple of choices. You could ride with me to Fourteenth, and walk down from there. It's about six blocks.",
+     32.74,
+     40.88
+    ],
+    [
+     0,
+     "I've got a bad hip. Six blocks is a lot for me.",
+     41.16,
+     44.14
+    ],
+    [
+     1,
+     "Then don't do that. It's downhill, but it's steep. What I'd do is get off at Baker Street. That's not this stop, and not the next one, but the one after.",
+     44.26,
+     52.17
+    ],
+    [
+     0,
+     "The third one.",
+     52.23,
+     53.19
+    ],
+    [
+     1,
+     "If you count this one, yes. We haven't left yet. Then you cross the road, and you wait on the other side.",
+     53.48,
+     59.07
+    ],
+    [
+     0,
+     "The other side? But that's going back the way I came.",
+     59.36,
+     62.31
+    ],
+    [
+     1,
+     "I know it sounds strange. But the regular nine makes a loop there, so for one block, it's going the opposite way.",
+     62.43,
+     68.89
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why did the woman get on the wrong bus?",
+     "o": [
+      "She got on at the back of the bus",
+      "She did not notice a small difference.",
+      "She was told that the route had changed",
+      "She was given the wrong number"
+     ],
+     "a": 1,
+     "e": 4,
+     "x": "۹ و ۹A شبیه همن و حرف A رو ندید.",
+     "w": [
+      "«from the back» یعنی از پشت شبیه همن",
+      "",
+      "تازه الان از راننده فهمید",
+      "راننده گفت «She wasn't wrong»"
+     ]
+    },
+    {
+     "q": "Why does the woman not want to walk from Fourteenth?",
+     "o": [
+      "It would be hard on her body.",
+      "It would make her late",
+      "It would be easy to get lost",
+      "It would take her uphill"
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "لگنش درد می‌کنه و شیب تنده.",
+     "w": [
+      "",
+      "راننده گفت وقت هست",
+      "گفته نشد",
+      "سرازیریه، نه سربالایی"
+     ]
+    },
+    {
+     "q": "Where should the woman wait for the other bus?",
+     "o": [
+      "At the same stop where she gets off",
+      "At the corner of Fourteenth",
+      "At the next stop from here",
+      "Across the road from where she gets off"
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "Baker پیاده میشه و میره اون طرف خیابون، با اینکه برعکس به نظر میاد.",
+     "w": [
+      "باید از خیابون رد بشه",
+      "اونجا اتوبوس به سمت کالج می‌پیچه",
+      "گفت نه این، نه بعدی، بعدیش",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 69.0,
+   "lines": [
+    [
+     0,
+     "All right. So I take the nine, with no letter, from across the road. And how many stops is it?",
+     0.4,
+     5.63
+    ],
+    [
+     1,
+     "Five, I think. No, I tell a lie. They closed the one by the fire hall. Four. You'll go over a bridge, and then you'll see a big green water tower on your right. When you see the tower, ring the bell. It's the next one after that.",
+     5.85,
+     17.17
+    ],
+    [
+     0,
+     "So I don't get off at the tower.",
+     17.45,
+     19.01
+    ],
+    [
+     1,
+     "No. If you get off at the tower, you're on the wrong side of the highway, and there's no way across. I've seen people standing there, looking at the hospital, and waving at it.",
+     19.19,
+     28.34
+    ],
+    [
+     0,
+     "Goodness. Tower, ring the bell, next stop.",
+     28.45,
+     30.71
+    ],
+    [
+     1,
+     "That's it. Now, when you get off, you'll be facing the old building. That's the one that says Riverside over the door. Don't go in there.",
+     30.97,
+     37.8
+    ],
+    [
+     0,
+     "But that's what I'm looking for!",
+     38.09,
+     39.61
+    ],
+    [
+     1,
+     "It's all offices now. The clinics moved into the new part, behind it. You go around to the left, past the parking lot, and there's a glass door.",
+     39.75,
+     47.62
+    ],
+    [
+     0,
+     "To the left. And if I go to the right?",
+     47.89,
+     49.92
+    ],
+    [
+     1,
+     "You'll end up at the laundry.",
+     50.2,
+     52.33
+    ],
+    [
+     0,
+     "How do you know all this?",
+     52.61,
+     53.87
+    ],
+    [
+     1,
+     "My wife's a nurse there. I've brought her lunch more times than I can count. What kind of appointment did you say? Eyes?",
+     54.1,
+     60.54
+    ],
+    [
+     0,
+     "Eyes, yes.",
+     60.61,
+     61.72
+    ],
+    [
+     1,
+     "That's the second floor. But there's a machine by the glass door, and you need to take a number first, or they won't know that you've come.",
+     61.89,
+     68.78
+    ]
+   ],
+   "qs": [
+    {
+     "q": "How many stops will the woman travel on the second bus?",
+     "o": [
+      "Four",
+      "Three",
+      "Two",
+      "Five"
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "«I tell a lie» یعنی اشتباه گفتم. یه ایستگاه بسته شده، پس چهار.",
+     "w": [
+      "",
+      "سه مال اتوبوس اوله تا Baker",
+      "گفته نشد",
+      "اول گفت پنج، بعد تصحیح کرد"
+     ]
+    },
+    {
+     "q": "When should the woman get off?",
+     "o": [
+      "Just before the bus goes over the bridge",
+      "As soon as she sees the water tower",
+      "At the stop beside the fire hall",
+      "At the stop following the water tower"
+     ],
+     "a": 3,
+     "e": 1,
+     "x": "برج رو دید زنگ بزنه، ایستگاه بعدیش پیاده بشه.",
+     "w": [
+      "پل قبل از برجه",
+      "اونجا فقط زنگ رو بزنه",
+      "اون ایستگاه بسته شده",
+      ""
+     ]
+    },
+    {
+     "q": "What should the woman do when she arrives?",
+     "o": [
+      "Go in under the Riverside sign",
+      "Walk around the building on the left side",
+      "Ask for a nurse at the parking lot",
+      "Go around to the right, past the laundry"
+     ],
+     "a": 1,
+     "e": 7,
+     "x": "از چپ، کنار پارکینگ، تا در شیشه‌ای.",
+     "w": [
+      "گفت اونجا نرو، فقط دفتره",
+      "",
+      "پرستار همسر راننده‌ست",
+      "راست به رختشوی‌خونه میره"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 73.7,
+   "lines": [
+    [
+     0,
+     "I'm going to forget all of this the minute I stand up. Would you mind if I wrote it down?",
+     0.4,
+     5.03
+    ],
+    [
+     1,
+     "Go ahead. We've got a red light, and it's a long one.",
+     5.1,
+     8.42
+    ],
+    [
+     0,
+     "Okay. Get off at Baker. Cross over. Take the plain nine. Four stops, bridge, tower, bell.",
+     8.54,
+     14.51
+    ],
+    [
+     1,
+     "Good. And have your ticket ready. It's good for ninety minutes, so you don't have to pay again. When did you get on the first one?",
+     14.59,
+     21.2
+    ],
+    [
+     0,
+     "The first one? Oh, there was another bus before this. I got on that at one o'clock.",
+     21.42,
+     26.09
+    ],
+    [
+     1,
+     "Then you've got until half past two. You'll be fine going, but you'll need a new one coming back.",
+     26.18,
+     31.34
+    ],
+    [
+     0,
+     "And how do I get back? Do I just do it all in reverse?",
+     31.49,
+     34.43
+    ],
+    [
+     1,
+     "No, no, it's much easier. Coming home, the nine A stops right behind the clinic. You'll see the shelter from the glass door.",
+     34.56,
+     41.77
+    ],
+    [
+     0,
+     "Then why couldn't I go in that way?",
+     42.0,
+     43.72
+    ],
+    [
+     1,
+     "It only runs one direction on that street. Don't ask me why. I just drive the thing.",
+     43.88,
+     48.98
+    ],
+    [
+     0,
+     "Ha! All right. And that goes where?",
+     49.21,
+     51.15
+    ],
+    [
+     1,
+     "Straight to the station. Every fifteen minutes until six. After that, it's every half-hour.",
+     51.23,
+     56.63
+    ],
+    [
+     0,
+     "I should be out by four. My daughter was going to pick me up, but she's stuck at work.",
+     56.71,
+     60.98
+    ],
+    [
+     1,
+     "Then you're all set. Here's Baker now. Watch your step, there's ice on the curb. And ma'am? It's that shelter over there, with the blue roof. Not the red one.",
+     61.17,
+     69.26
+    ],
+    [
+     0,
+     "The blue. What's the red one?",
+     69.41,
+     70.99
+    ],
+    [
+     1,
+     "That one will take you to the airport.",
+     71.08,
+     73.6
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the driver say about the woman's ticket?",
+     "o": [
+      "It must be bought again for the next bus",
+      "It has already run out",
+      "It will not be good for the return trip.",
+      "It is good for ninety minutes from now"
+     ],
+     "a": 2,
+     "e": 5,
+     "x": "از یک تا دو و نیم معتبره، پس برگشت بلیت نو می‌خواد.",
+     "w": [
+      "برای رفتن کافیه",
+      "تا ۲:۳۰ وقت داره",
+      "",
+      "از ساعت یک حساب میشه، نه از الان"
+     ]
+    },
+    {
+     "q": "What is different about the woman's trip home?",
+     "o": [
+      "She has to take the plain number nine",
+      "She has to walk to the station",
+      "She can go without changing direction.",
+      "She will be driven by her daughter"
+     ],
+     "a": 2,
+     "e": 7,
+     "x": "برگشت با ۹A که پشت کلینیک می‌ایسته و مستقیم میره ایستگاه.",
+     "w": [
+      "برگشت با ۹A هست",
+      "اتوبوس مستقیم میره ایستگاه",
+      "",
+      "دخترش سر کار گیر کرده"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

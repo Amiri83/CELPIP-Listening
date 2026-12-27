@@ -1,0 +1,19 @@
+W Loon Lake, cabin
+W directions start from hwy #1
+M schoolhouse burned #2
+M Miller Rd 9 km, gravel ✗
+M long way 22 km, paved ★ #3
+--
+M out → right
+M 4 km church = just check #4
+M bridge → split → left (Harper's Mill)
+M Lake Rd = wrong lake #5
+M 12 km trees
+M mailboxes R → turn L
+M blue silo = too far #6
+--
+M gate: lift + push
+M store closes 6
+W candles ✗ flashlight ★ #7
+M coins for phone at dock #8
+M sister: white house, green truck

@@ -1,0 +1,440 @@
+{
+ "id": "h10",
+ "task": 1,
+ "hard": 1,
+ "title": "A banner for the festival",
+ "intro": "You will hear a conversation between a man and a woman in a print shop. The woman needs something for an event.",
+ "names": [
+  "Printer",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 72.4,
+   "lines": [
+    [
+     0,
+     "Hi. What can we make for you?",
+     0.4,
+     1.94
+    ],
+    [
+     1,
+     "Remake, actually. I picked up a banner here yesterday. It's for the Harvest Festival. And it's gorgeous. The colours are better than I'd hoped.",
+     1.99,
+     10.52
+    ],
+    [
+     0,
+     "I'm waiting for the but.",
+     10.6,
+     11.78
+    ],
+    [
+     1,
+     "But it says Saturday, October the third. The third's a Sunday.",
+     11.93,
+     15.75
+    ],
+    [
+     0,
+     "Oh, no. Let me look up the file. Okay, this is the one you sent us. It says Saturday, October the third.",
+     15.82,
+     22.3
+    ],
+    [
+     1,
+     "I know. I checked before I came. It's entirely my fault. I copied it from last year, and I changed the number and not the day. Four people on the committee looked at it, and nobody saw it.",
+     22.59,
+     34.34
+    ],
+    [
+     0,
+     "Nobody ever does. We had a school that spelled its own name wrong, and it hung over the door for a month. So, is the festival on the Saturday, or on the third?",
+     34.53,
+     43.88
+    ],
+    [
+     1,
+     "On the Saturday. The second. The farmers wouldn't come on a Sunday.",
+     44.0,
+     47.71
+    ],
+    [
+     0,
+     "So it's the number that's wrong, not the day.",
+     47.79,
+     49.86
+    ],
+    [
+     1,
+     "Right. I'd been going around telling everybody it was the other way. You see what I mean? I'm not cut out for this. I only joined because they needed someone to bring sandwiches.",
+     50.04,
+     60.99
+    ],
+    [
+     0,
+     "And when does it have to go up?",
+     61.06,
+     62.49
+    ],
+    [
+     1,
+     "The city's hanging it over Main Street on Thursday morning. They bring in a special truck. If I miss that, there isn't another one until the week after.",
+     62.6,
+     72.18
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is wrong with the banner?",
+     "o": [
+      "The day of the week is incorrect",
+      "The colours are not what she wanted",
+      "The name of the festival is misspelled",
+      "The date is incorrect."
+     ],
+     "a": 3,
+     "e": 8,
+     "x": "جشن شنبه دومه. پس «third» غلطه، نه «Saturday». اول مکالمه عمداً گولت می‌زنه.",
+     "w": [
+      "اول این‌طور به نظر میاد، ولی شنبه درسته و عدد غلطه",
+      "گفت از انتظارش هم بهتره",
+      "غلط املایی مال یه مدرسه بود",
+      ""
+     ]
+    },
+    {
+     "q": "How did the mistake happen?",
+     "o": [
+      "The printer misread her file",
+      "The committee gave her the wrong date",
+      "The city changed the day of the event",
+      "The woman reused an old design."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "از طرح پارسال کپی کرده و کامل عوضش نکرده.",
+     "w": [
+      "فایل خودش همین بود",
+      "کمیته فقط متوجه نشد",
+      "شهرداری فقط نصبش می‌کنه",
+      ""
+     ]
+    },
+    {
+     "q": "What does the woman say about her role on the committee?",
+     "o": [
+      "She does not feel suited to it.",
+      "She was hoping to be in charge of it",
+      "She is responsible only for the food",
+      "She has done it for several years"
+     ],
+     "a": 0,
+     "e": 9,
+     "x": "«not cut out for» یعنی به درد این کار نمی‌خورم.",
+     "w": [
+      "",
+      "فقط برای ساندویچ اومده بود",
+      "به این خاطر وارد شد، ولی الان بنر هم گردنشه",
+      "گفته نشد"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 71.8,
+   "lines": [
+    [
+     0,
+     "So we've got today and tomorrow. A new one takes a day to print, and it has to dry overnight before I can put the metal rings in. If I started this minute, you'd have it on Thursday at noon.",
+     0.4,
+     11.69
+    ],
+    [
+     1,
+     "That's three hours too late.",
+     11.84,
+     13.35
+    ],
+    [
+     0,
+     "Then I don't think we should print a new one. It'd be another two hundred and sixty dollars, too. What if we fix the one you've got?",
+     13.47,
+     20.69
+    ],
+    [
+     1,
+     "Can you do that? I thought about paint, but I was afraid I'd make it worse.",
+     20.98,
+     25.02
+    ],
+    [
+     0,
+     "Please, no paint. I'd print a patch. Just the number, on the same material, with the same orange behind it, and I'd stick it on. From the street, you'd never know.",
+     25.2,
+     34.69
+    ],
+    [
+     1,
+     "What about the rain? They're calling for rain on Friday.",
+     34.77,
+     37.86
+    ],
+    [
+     0,
+     "It's outdoor glue. We use it on trucks. It'll outlive the banner.",
+     37.96,
+     41.37
+    ],
+    [
+     1,
+     "And up close?",
+     41.45,
+     42.37
+    ],
+    [
+     0,
+     "Up close, you'd see the edge, if you were looking for it. But it's going to be six metres in the air.",
+     42.64,
+     47.97
+    ],
+    [
+     1,
+     "That's true. Unless you're a pigeon. What would that cost?",
+     48.25,
+     51.03
+    ],
+    [
+     0,
+     "Forty dollars. I'd do it for less, but the glue comes in one size.",
+     51.13,
+     54.97
+    ],
+    [
+     1,
+     "Forty dollars is a bargain. I was going to pay for the whole thing out of my own pocket, so nobody would find out.",
+     55.14,
+     62.22
+    ],
+    [
+     0,
+     "I'd tell them. It'll be the best story of the festival. Now, have you got the banner with you?",
+     62.45,
+     67.46
+    ],
+    [
+     1,
+     "It's folded up in the back of my car.",
+     67.68,
+     69.71
+    ],
+    [
+     0,
+     "Folded? Oh. I wish you'd rolled it.",
+     69.96,
+     71.75
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why don't the speakers choose to print a new banner?",
+     "o": [
+      "It would not be finished in time.",
+      "It would be too heavy for the truck",
+      "It would need a different colour",
+      "It would not survive the rain"
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "پنجشنبه ظهر آماده میشه، ولی نصب صبحه.",
+     "w": [
+      "",
+      "کامیون فقط برای نصبه",
+      "رنگ مشکلی نداره",
+      "بارون درباره چسب وصله مطرح شد"
+     ]
+    },
+    {
+     "q": "What does the man say about the patch?",
+     "o": [
+      "It will look the same up close",
+      "It will last only until Friday",
+      "It will hardly be noticeable.",
+      "It will have to be painted"
+     ],
+     "a": 2,
+     "e": 4,
+     "x": "از خیابون معلوم نیست، فقط از خیلی نزدیک.",
+     "w": [
+      "از نزدیک لبه‌ش معلومه",
+      "چسبش از خود بنر هم بیشتر دووم میاره",
+      "",
+      "گفت «Please, no paint»"
+     ]
+    },
+    {
+     "q": "What had the woman planned to do?",
+     "o": [
+      "Ask the committee for more money",
+      "Keep the mistake a secret",
+      "Fix the banner with paint herself",
+      "Tell everyone a funny story about it"
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "می‌خواست خودش پول بده که کسی نفهمه.",
+     "w": [
+      "می‌خواست از جیب خودش بده",
+      "",
+      "بهش فکر کرد، ولی ترسید",
+      "این پیشنهاد مرد بود"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 71.2,
+   "lines": [
+    [
+     0,
+     "Okay, it's not too bad. There's a crease right through the pumpkin, but that'll come out if it hangs overnight.",
+     0.4,
+     6.48
+    ],
+    [
+     1,
+     "Thank goodness. So when should I come back?",
+     6.67,
+     8.87
+    ],
+    [
+     0,
+     "I'll do the patch this afternoon, and let it set. Come in tomorrow, any time after ten.",
+     9.02,
+     14.33
+    ],
+    [
+     1,
+     "Tomorrow I'm in Whistler until the evening. What time do you close?",
+     14.63,
+     18.75
+    ],
+    [
+     0,
+     "Five thirty. But I'm usually here until seven, doing the accounts. Knock on the side door.",
+     19.03,
+     24.52
+    ],
+    [
+     1,
+     "You're a lifesaver. Could I ask you for one more thing? We've got two hundred posters, and I'm now terrified to look at them.",
+     24.57,
+     31.91
+    ],
+    [
+     0,
+     "Did we print those?",
+     32.05,
+     33.2
+    ],
+    [
+     1,
+     "No, my nephew did them, at his school. He used my text.",
+     33.46,
+     37.03
+    ],
+    [
+     0,
+     "Then I think you already know the answer.",
+     37.08,
+     39.02
+    ],
+    [
+     1,
+     "Oh, I feel sick. They're all over town. In every shop window.",
+     39.3,
+     43.01
+    ],
+    [
+     0,
+     "Are they paper? Then it's easy. I can run off a sheet of little stickers that say, Saturday the second. You go around and stick them on. It'd take you an hour.",
+     43.23,
+     52.74
+    ],
+    [
+     1,
+     "Two hundred stickers.",
+     52.87,
+     54.17
+    ],
+    [
+     0,
+     "Get the committee to help. All four of them looked at it, didn't they?",
+     54.32,
+     57.58
+    ],
+    [
+     1,
+     "They did! You're absolutely right. That's exactly what I'm going to say.",
+     57.82,
+     61.83
+    ],
+    [
+     0,
+     "The stickers I'll throw in. They'll be ready in ten minutes, if you want to wait.",
+     61.92,
+     66.05
+    ],
+    [
+     1,
+     "I'll wait. And before you print them, could you please read them out loud to me? Twice.",
+     66.15,
+     71.1
+    ]
+   ],
+   "qs": [
+    {
+     "q": "When will the woman probably pick up the banner?",
+     "o": [
+      "Tomorrow, just after ten",
+      "Tomorrow, at five thirty",
+      "Tomorrow, after the shop has closed",
+      "This afternoon, when the patch is dry"
+     ],
+     "a": 2,
+     "e": 4,
+     "x": "تا عصر Whistler هست، پس بعد از بسته شدن از در کناری میاد.",
+     "w": [
+      "از ده آماده‌ست، ولی اون تا شب Whistler هست",
+      "این ساعت بستنه و اون هنوز نرسیده",
+      "",
+      "بعدازظهر وصله رو می‌زنه و باید بمونه"
+     ]
+    },
+    {
+     "q": "What does the man imply about the posters?",
+     "o": [
+      "They should be taken down",
+      "They contain the same error.",
+      "They were badly printed by the school",
+      "They cost more than the banner"
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "از همون متن استفاده شده، پس همون اشتباه رو دارن.",
+     "w": [
+      "گفت برچسب بزنن، نه جمعشون کنن",
+      "",
+      "کیفیت چاپ مطرح نبود",
+      "حرف قیمت نشد"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

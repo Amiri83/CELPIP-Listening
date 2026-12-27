@@ -1,0 +1,9 @@
+W change at Dunmore, 9 min
+W car 2 → 7, near elevator #1
+W up, bridge
+W platf 4 ★ screen 3 ✗, front half #2
+W bicycle = back = Granby #3
+W tell conductor #4
+W next: bus 6:40 ✗
+W check bag $12 → tmrw a.m. #5
+M suit tonight → take it out #6

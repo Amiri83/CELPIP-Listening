@@ -1,0 +1,18 @@
+M car dead, jump OK
+M engine still on: afraid #1
+M battery < 2 yrs
+M home all week, car sits #2
+W test first, free
+W maybe no battery needed #3
+--
+W battery OK, just low #4
+W hwy 1 hr or charger
+W $70 charger, all week
+M no outlet ✗ #5
+W drive 2x/wk 30 min
+M mother-in-law... not happy #6
+--
+M dentist 11, 20 min
+W may not start after → booster #7
+W $95 → $60, returned, no box #8
+W charge it 1st of month

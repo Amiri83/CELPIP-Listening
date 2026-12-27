@@ -1,0 +1,416 @@
+{
+ "id": "h18",
+ "task": 1,
+ "hard": 1,
+ "title": "The road to the cabin",
+ "intro": "You will hear a conversation between a woman and a man at a country gas station. The woman is trying to find a place.",
+ "names": [
+  "Attendant",
+  "Driver"
+ ],
+ "secs": [
+  {
+   "dur": 72.5,
+   "lines": [
+    [
+     0,
+     "That's forty-two on pump three. Anything else?",
+     0.4,
+     2.92
+    ],
+    [
+     1,
+     "Yes. Could you tell me how to get to Loon Lake? My phone says that I'm in the middle of it.",
+     3.12,
+     9.76
+    ],
+    [
+     0,
+     "Ha! You wouldn't be the first. There's no signal past here, so it just guesses. Where on the lake?",
+     9.92,
+     14.51
+    ],
+    [
+     1,
+     "We've rented a cabin. It's called the Birches. The owner sent me directions, but they start from the other end, from the highway. I came through the valley.",
+     14.79,
+     28.23
+    ],
+    [
+     0,
+     "Can I see? Oh, this is Gary's place. Gary's directions. No wonder. He's got a turn here at the old schoolhouse, and the schoolhouse burned down when I was twelve.",
+     28.36,
+     36.02
+    ],
+    [
+     1,
+     "I drove up and down for half an hour, looking for a schoolhouse!",
+     36.24,
+     41.27
+    ],
+    [
+     0,
+     "I'm sure you did. All right. Forget the paper. You've got two ways to go. The short one is up Miller Road. It's nine kilometres, but the last three are gravel, and it rained last night.",
+     41.56,
+     50.2
+    ],
+    [
+     1,
+     "I've got a small car, and it's full of children.",
+     50.43,
+     54.3
+    ],
+    [
+     0,
+     "How many?",
+     54.41,
+     55.28
+    ],
+    [
+     1,
+     "It feels like nine. It's three.",
+     55.55,
+     58.47
+    ],
+    [
+     0,
+     "Then I wouldn't. You'd make it up there, but I'd worry about you coming down. The long way is about twenty-two kilometres, and it's paved right to the gate. It'll take you ten minutes more, that's all.",
+     58.67,
+     68.05
+    ],
+    [
+     1,
+     "I'll go the long way. I've had enough excitement.",
+     68.25,
+     72.31
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why are the owner's directions no use to the woman?",
+     "o": [
+      "They are for another cabin",
+      "They begin at a different place.",
+      "They describe a gravel road",
+      "They are written by hand"
+     ],
+     "a": 1,
+     "e": 3,
+     "x": "از سمت بزرگراه نوشته شده، ولی اون از دره اومده. مدرسه هم دیگه نیست.",
+     "w": [
+      "همون کلبه Gary هست",
+      "",
+      "جاده خاکی رو کارمند گفت",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "What does the man say about the schoolhouse?",
+     "o": [
+      "It is hard to see from the road",
+      "It is where he went as a child",
+      "It is on Miller Road",
+      "It no longer exists."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "سال‌ها پیش سوخته، ولی هنوز تو آدرس هست.",
+     "w": [
+      "اصلاً نیست که دیده بشه",
+      "وقتی دوازده سالش بود سوخت",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "Why does the woman choose the longer way?",
+     "o": [
+      "It has a phone signal",
+      "It passes fewer farms",
+      "The surface of the road is better.",
+      "It takes less time than the other"
+     ],
+     "a": 2,
+     "e": 10,
+     "x": "تا دم در آسفالته و ماشینش کوچیکه با سه تا بچه.",
+     "w": [
+      "از اینجا به بعد آنتن نیست",
+      "گفته نشد",
+      "",
+      "ده دقیقه بیشتره"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 60.9,
+   "lines": [
+    [
+     0,
+     "Good. So, when you pull out of here, turn right. Not left. Left is where you came from. You go about four kilometres, until you come to a church with a red door.",
+     0.4,
+     7.8
+    ],
+    [
+     1,
+     "And I turn there?",
+     7.92,
+     9.03
+    ],
+    [
+     0,
+     "No, that's just so you know you're on the right road. Keep going. After the church, there's a bridge, and right after the bridge, the road splits. You want the left-hand one.",
+     9.19,
+     16.96
+    ],
+    [
+     1,
+     "Left at the split. Is there a sign?",
+     17.08,
+     20.11
+    ],
+    [
+     0,
+     "There's a sign, but it says Harper's Mill. It doesn't say anything about the lake. The one on the right says Lake Road, and everybody takes it.",
+     20.27,
+     27.23
+    ],
+    [
+     1,
+     "And where does that go?",
+     27.53,
+     28.92
+    ],
+    [
+     0,
+     "To a different lake.",
+     28.97,
+     30.23
+    ],
+    [
+     1,
+     "Oh, for heaven's sake.",
+     30.48,
+     31.99
+    ],
+    [
+     0,
+     "I know. We've written to them. So, left, toward Harper's Mill. Then it's about twelve kilometres, and you won't see a thing but trees. You'll think that you've gone wrong. You haven't.",
+     32.19,
+     39.79
+    ],
+    [
+     1,
+     "Twelve kilometres of trees. Okay.",
+     39.86,
+     43.34
+    ],
+    [
+     0,
+     "Then you'll see a row of mailboxes on your right-hand side. There used to be nine, and I think there's seven now. The road to the cabin is straight across from them. So it's on your left.",
+     43.41,
+     52.03
+    ],
+    [
+     1,
+     "Mailboxes on the right, turn left.",
+     52.16,
+     55.13
+    ],
+    [
+     0,
+     "You've got it. Go slowly there, because it comes up fast. If you reach a farm with a blue silo, you've missed it.",
+     55.2,
+     60.68
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the purpose of mentioning the church?",
+     "o": [
+      "To let her know she is going the right way",
+      "To show her where the bridge begins",
+      "To suggest a good place to stop and rest",
+      "To tell her where to turn"
+     ],
+     "a": 0,
+     "e": 2,
+     "x": "کلیسا فقط نشونه‌ست، نه محل پیچیدن.",
+     "w": [
+      "",
+      "پل بعدشه، ولی دلیل گفتنش این نبود",
+      "گفته نشد",
+      "گفت «No»، ازش رد شو"
+     ]
+    },
+    {
+     "q": "Why is the road called Lake Road a problem?",
+     "o": [
+      "It goes back to the gas station",
+      "It leads people to the wrong lake.",
+      "It is closed after heavy rain",
+      "It has no sign on it"
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "اسمش Lake Road هست، ولی به یه دریاچه دیگه میره.",
+     "w": [
+      "گفته نشد",
+      "",
+      "بارون مال جاده Miller بود",
+      "تابلو داره، مشکل همینه"
+     ]
+    },
+    {
+     "q": "How will the woman know that she has gone too far?",
+     "o": [
+      "She will come to a farm.",
+      "She will see nothing but trees",
+      "She will cross a second bridge",
+      "She will see a row of mailboxes"
+     ],
+     "a": 0,
+     "e": 12,
+     "x": "مزرعه با سیلوی آبی یعنی رد کردی.",
+     "w": [
+      "",
+      "این طبیعیه: «You haven't»",
+      "فقط یه پل گفته شد",
+      "اونجا باید بپیچه"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 89.3,
+   "lines": [
+    [
+     1,
+     "Let me say it back to you. Right out of here, past the church, over the bridge, left at the split, and then left again at the mailboxes.",
+     0.4,
+     12.56
+    ],
+    [
+     0,
+     "That's better than Gary could do it. Now, there's a gate at the end. It looks locked, but it isn't. You lift it, and push.",
+     12.69,
+     17.98
+    ],
+    [
+     1,
+     "He did mention that. He said to kick it.",
+     18.05,
+     21.44
+    ],
+    [
+     0,
+     "That works, too. When did he tell you to come?",
+     21.74,
+     24.06
+    ],
+    [
+     1,
+     "Any time after three. But it's nearly five, and I was hoping to get there before dark.",
+     24.32,
+     31.79
+    ],
+    [
+     0,
+     "You'll have light until about six thirty. You'll be fine. Have you got food?",
+     31.95,
+     35.41
+    ],
+    [
+     1,
+     "Some. I thought we'd find a store on the way.",
+     35.65,
+     38.39
+    ],
+    [
+     0,
+     "You're standing in it. There's nothing after this. And I close at six, so if you've forgotten something, now's the time.",
+     38.5,
+     44.24
+    ],
+    [
+     1,
+     "Oh! Then I'd better have some milk, and bread. And candles? He said that the power goes out sometimes.",
+     44.41,
+     53.35
+    ],
+    [
+     0,
+     "Take the flashlight instead. With three kids in a wooden cabin, I wouldn't go near a candle.",
+     53.45,
+     57.97
+    ],
+    [
+     1,
+     "You're right. The flashlight. And is there anybody around, in case something goes wrong? I can't call from up there, can I?",
+     58.14,
+     68.89
+    ],
+    [
+     0,
+     "There's a phone at the main dock. It only takes coins. Hold on, I'll give you some quarters for that five. And my sister lives in the last house before the mailboxes. White, with a green truck. If you get stuck, knock.",
+     69.04,
+     79.48
+    ],
+    [
+     1,
+     "That's so kind of you. I'm Rachel, by the way.",
+     79.53,
+     83.45
+    ],
+    [
+     0,
+     "Doug. If you see Gary, tell him that I'm going to write his directions for him. And I'm going to charge him.",
+     83.72,
+     89.12
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the man advise the woman to buy?",
+     "o": [
+      "Some candles",
+      "A new lock for the gate",
+      "A flashlight",
+      "A map of the lake"
+     ],
+     "a": 2,
+     "e": 9,
+     "x": "«instead» یعنی به جای شمع.",
+     "w": [
+      "گفت با سه تا بچه تو کلبه چوبی نه",
+      "در اصلاً قفل نیست",
+      "",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "Why does the man give the woman coins?",
+     "o": [
+      "So that she can pay for the milk",
+      "So that she can park at the dock",
+      "So that she can pay his sister",
+      "So that she can make a phone call"
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "تلفن اسکله فقط سکه می‌خوره. پنج دلاریش رو خرد کرد.",
+     "w": [
+      "پول شیر جداست",
+      "تلفن اونجاست، نه پارکومتر",
+      "خواهرش فقط برای کمک مجانیه",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

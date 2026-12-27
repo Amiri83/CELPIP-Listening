@@ -1,0 +1,16 @@
+M booked $84, asked $196 ✗ #1
+M 8 days not 7, OK pay 1
+W green = economy, blue = daily #2
+M man w/ vest waved me in
+W not the first #3
+--
+W daily = other company #4
+W now $112, then claim
+W claim: all OK so far #6
+W only pay extra day $12 #5
+W ~10 days (max 30)
+--
+W reply in 14 days
+M wife's email (4000 unread) #7
+W not machine ✗
+W paper pass → far gate, left #8

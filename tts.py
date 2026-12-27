@@ -4,7 +4,7 @@ import importlib
 MOD=sys.argv[2] if len(sys.argv)>2 else 'content_hard1'
 M=importlib.import_module(MOD); SETS=M.SETS; TASK=getattr(M,'TASK',1)
 import numpy as np, soundfile as sf
-R=os.environ.get('KOKORO','../tts')+'/'; os.makedirs('audio',exist_ok=True); os.makedirs('wav',exist_ok=True)
+R=os.environ.get('KOKORO','../tts')+'/'; TMP=os.environ.get('TMPDIR','/tmp')
 part=int(sys.argv[1]) if len(sys.argv)>1 else -1
 def parse(s):
     out=[]
@@ -32,14 +32,14 @@ k=Kokoro.from_session(rt.InferenceSession(R+'k32.onnx',o,providers=['CPUExecutio
 def say(t,v,sp=.9):
     a,_=k.create(t,voice=v,speed=sp); return a*(0.09/max(1e-6,np.sqrt(np.mean(a[abs(a)>.01]**2))))
 def enc(a,n):
-    sf.write(f'wav/{n}.wav',np.clip(a,-.98,.98),24000)
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'wav/{n}.wav','-ac','1','-b:a','40k',f'audio/{n}.mp3'],check=True); os.remove(f'wav/{n}.wav')
+    t=n.split('_')[0]; os.makedirs('tests/'+t,exist_ok=True); sf.write(f'{TMP}/{n}.wav',np.clip(a,-.98,.98),24000)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'{TMP}/{n}.wav','-ac','1','-b:a','40k',f'tests/{t}/{n}.mp3'],check=True); os.remove(f'{TMP}/{n}.wav')
 sil=lambda s:np.zeros(int(s*24000),'float32')
 for i,(s,p) in enumerate(P):
     if i%2!=part: continue
     nar='af_bella' if s['A'][1]=='f' and s['id']!='s2' else 'am_michael'
     if nar in(s['A'],s['B']): nar='am_adam'
-    rnd=random.Random(s['id']); HARD=s['id'][0]!='s'; o=dict(id=s['id'],task=TASK,hard=int(HARD),title=s['title'],intro=s['intro'],names=[s['an'],s['bn']],secs=[])
+    rnd=random.Random(s['id']); HARD=s['id'][0]!='s'; o=dict(id=s['id'],task=TASK,hard=int(HARD),title=s['title'],intro=s['intro'],who=['M' if s[k][1]=='m' else 'W' for k in 'AB'],names=[s['an'],s['bn']],secs=[])
     enc(say(s['intro'],nar,.9),s['id']+'_i'); n=0
     # balanced answer positions: two of each letter
     pos=[0,1,2,3]*2; rnd.shuffle(pos)
@@ -54,4 +54,4 @@ for i,(s,p) in enumerate(P):
             w=f[2:5]; rnd.shuffle(w); w.insert(pos[n],f[1])
             qs.append(dict(q=f[0],o=w,a=pos[n],e=ev,x=f[6],**({'w':[why.get(z,'') for z in w]} if why else {}))); n+=1
         o['secs'].append(dict(dur=round(t,1),lines=lines,qs=qs))
-    json.dump(o,open(f"wav/{s['id']}.json",'w'),ensure_ascii=False); print(s['id'],[x['dur'] for x in o['secs']],flush=True)
+    json.dump(o,open(f"tests/{s['id']}/test.json",'w'),ensure_ascii=False,indent=1); print(s['id'],[x['dur'] for x in o['secs']],flush=True)

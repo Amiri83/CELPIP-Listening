@@ -1,0 +1,228 @@
+{
+ "id": "b5",
+ "task": 2,
+ "hard": 1,
+ "title": "A shared garden",
+ "intro": "You will hear a conversation between two neighbours, a woman and a man.",
+ "names": [
+  "Judith",
+  "Omar"
+ ],
+ "secs": [
+  {
+   "dur": 94.9,
+   "lines": [
+    [
+     0,
+     "Omar! I was hoping I'd run into you. Have you noticed anything funny about the tomatoes?",
+     0.4,
+     6.07
+    ],
+    [
+     1,
+     "Besides the fact that there aren't any?",
+     6.36,
+     8.06
+    ],
+    [
+     0,
+     "So it isn't just me. There were nine red ones on Thursday. I was going to pick them for the weekend, and on Friday morning, they were gone. Every last one.",
+     8.18,
+     17.63
+    ],
+    [
+     1,
+     "I thought you'd taken them!",
+     17.9,
+     19.09
+    ],
+    [
+     0,
+     "I thought you had. I was being very grown-up about it.",
+     19.32,
+     22.43
+    ],
+    [
+     1,
+     "Ha! No, I was in Seattle until last night. Raccoons?",
+     22.49,
+     25.42
+    ],
+    [
+     0,
+     "That's what I assumed, but raccoons make a mess. They take one bite, and throw it over their shoulder. This was neat. Whoever it was even closed the gate.",
+     25.6,
+     34.96
+    ],
+    [
+     1,
+     "Then it's somebody with thumbs. You don't think it's the new people at number six?",
+     35.01,
+     39.15
+    ],
+    [
+     0,
+     "I don't want to go accusing anyone. They've got three little ones, and she's been so friendly. She brought me soup when I had the flu.",
+     39.45,
+     47.02
+    ],
+    [
+     1,
+     "What was in the soup?",
+     47.32,
+     48.3
+    ],
+    [
+     0,
+     "Omar!",
+     48.41,
+     49.07
+    ],
+    [
+     1,
+     "I'm only asking. Look, did we ever tell them that it's ours? There's no sign. From their side, it just looks like it belongs to the building.",
+     49.23,
+     56.65
+    ],
+    [
+     0,
+     "Oh. I hadn't thought of that. When we moved in, old Mr. Petrov told us to help ourselves.",
+     56.71,
+     62.62
+    ],
+    [
+     1,
+     "Exactly. And we did. Maybe somebody told them the same.",
+     62.75,
+     66.08
+    ],
+    [
+     0,
+     "Now I feel terrible. I've been giving that poor woman funny looks since Friday.",
+     66.31,
+     71.21
+    ],
+    [
+     1,
+     "So let's put it right. There's a whole row at the back that we never use. We could offer it to them. The kids could grow pumpkins.",
+     71.49,
+     78.44
+    ],
+    [
+     0,
+     "I'd like that. And it'd be a nicer way to bring it up than a lock on the gate, which is what I was about to go and buy.",
+     78.58,
+     85.47
+    ],
+    [
+     1,
+     "Do you want to come with me? I'm heading over there now, to return their ladder.",
+     85.7,
+     89.67
+    ],
+    [
+     0,
+     "Give me five minutes. I'll bring them some basil. It's the only thing we've got left.",
+     89.73,
+     94.81
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What are the speakers mainly discussing?",
+     "o": [
+      "Some food that made the woman ill",
+      "A gate that was left open",
+      "Some animals that damaged the garden",
+      "Some vegetables that have disappeared"
+     ],
+     "a": 3,
+     "e": 2,
+     "x": "گوجه‌ها غیب شدن.",
+     "w": [
+      "سوپ وقتی اومد که قبلاً آنفولانزا داشت",
+      "برعکس، در رو هم بسته بودن",
+      "راکون فقط یه حدس بود و رد شد",
+      ""
+     ]
+    },
+    {
+     "q": "Why does the woman think an animal was not responsible?",
+     "o": [
+      "Animals do not eat red tomatoes",
+      "She saw a person near the gate",
+      "There was no damage left behind.",
+      "The garden is protected by a lock"
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "راکون‌ها همه جا رو به هم می‌ریزن، ولی اینجا مرتب بوده.",
+     "w": [
+      "گفته نشد",
+      "کسی رو ندیده",
+      "",
+      "قفلی نیست، می‌خواست بخره"
+     ]
+    },
+    {
+     "q": "What does the man say in defence of the new neighbours?",
+     "o": [
+      "They were away in Seattle at the time",
+      "They already have a garden of their own",
+      "They may not know who owns the garden.",
+      "They have been kind to the woman"
+     ],
+     "a": 2,
+     "e": 11,
+     "x": "شاید فکر کردن مال کل ساختمونه، چون تابلویی نیست.",
+     "w": [
+      "خود مرد سیاتل بود",
+      "گفته نشد",
+      "",
+      "این رو خود زن گفت"
+     ]
+    },
+    {
+     "q": "How has the woman been behaving toward her new neighbour?",
+     "o": [
+      "She has been helping with her children",
+      "She has been acting suspicious of her.",
+      "She has been avoiding her completely",
+      "She has been bringing her soup"
+     ],
+     "a": 1,
+     "e": 14,
+     "x": "«funny looks» یعنی نگاه مشکوک، نه خنده‌دار.",
+     "w": [
+      "فقط گفت سه تا بچه دارن",
+      "",
+      "گفت نگاه‌های عجیب می‌کنم، نه فرار",
+      "همسایه برای اون سوپ آورده بود"
+     ]
+    },
+    {
+     "q": "What do the speakers decide to do?",
+     "o": [
+      "Put a lock on the gate",
+      "Ask for their tomatoes back",
+      "Put up a sign with their names",
+      "Share part of the garden"
+     ],
+     "a": 3,
+     "e": 15,
+     "x": "یه ردیف خالی رو به همسایه‌های جدید میدن.",
+     "w": [
+      "فکر قبلی زن بود که کنار گذاشت",
+      "نمی‌خوان متهم کنن",
+      "فقط گفتن تابلو نیست",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

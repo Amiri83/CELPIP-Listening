@@ -1,0 +1,270 @@
+{
+ "id": "c8",
+ "task": 3,
+ "hard": 1,
+ "title": "Joining a car-share",
+ "intro": "You will hear a conversation between a woman who works for a car-sharing service and a man who is thinking of joining.",
+ "names": [
+  "Representative",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 157.8,
+   "lines": [
+    [
+     0,
+     "Hi! Have you used a car-share before?",
+     0.4,
+     2.6
+    ],
+    [
+     1,
+     "No, but I'm about to sell my car. Or rather, my mechanic's about to buy it from me for parts. So I'm looking at my options.",
+     2.75,
+     10.45
+    ],
+    [
+     0,
+     "Well, you've come at a good time. How often do you drive?",
+     10.53,
+     13.58
+    ],
+    [
+     1,
+     "To be honest, hardly ever. Groceries on the weekend, and I take my dad to his appointments every second Wednesday. I take the train to work.",
+     13.72,
+     22.51
+    ],
+    [
+     0,
+     "Then you're just the person we had in mind. There are two kinds of cars, and it's worth knowing the difference. The blue ones, you pick up and leave anywhere in the zone. You pay by the minute. The white ones have a home. You book them by the hour, and you bring them back to the same spot.",
+     22.79,
+     38.53
+    ],
+    [
+     1,
+     "So blue for one way, and white for there and back.",
+     38.7,
+     41.3
+    ],
+    [
+     0,
+     "Pretty much. For your dad's appointments, I'd take a white one. If you leave a blue one outside the clinic, somebody else can drive off in it.",
+     41.42,
+     49.4
+    ],
+    [
+     1,
+     "And then I'm standing there with my father. Right. And what does it cost to join?",
+     49.61,
+     53.89
+    ],
+    [
+     0,
+     "It's a one-time fee of thirty-five dollars. There's no monthly charge, unless you drive more than about ten hours a month. Then there's a plan that saves you money. You wouldn't need it.",
+     54.11,
+     65.33
+    ],
+    [
+     1,
+     "What about gas?",
+     65.47,
+     66.47
+    ],
+    [
+     0,
+     "It's included. There's a card in the glove box. If it gets below a quarter of a tank, we ask you to fill it up, and we give you twenty minutes free for your trouble.",
+     66.59,
+     75.64
+    ],
+    [
+     1,
+     "And insurance?",
+     75.79,
+     76.78
+    ],
+    [
+     0,
+     "Also included, but there's a thousand dollars that you'd be responsible for if there's an accident. You can bring that down to zero for a dollar a trip. I always tell people to do it. I backed into a pole in my first week.",
+     76.89,
+     90.22
+    ],
+    [
+     1,
+     "You did?",
+     90.27,
+     90.93
+    ],
+    [
+     0,
+     "In the company parking lot. In front of my boss. Anyway, the thing that catches people out isn't accidents. It's being late. If you've booked a white one until three, and you turn up at three twenty, there might be someone standing there in the rain. So it's a fifty-dollar charge, and that goes to the person who was waiting.",
+     91.03,
+     109.85
+    ],
+    [
+     1,
+     "That seems fair, actually. Can you extend it, if you're stuck?",
+     109.93,
+     113.25
+    ],
+    [
+     0,
+     "In the app, up until the last minute, as long as nobody's booked it after you. With a doctor, I'd just add an extra hour at the beginning. If you bring it back early, you only pay for half of what's left.",
+     113.51,
+     125.39
+    ],
+    [
+     1,
+     "That's good to know. They're never on time. Now, my dad uses a walker. Would that fit?",
+     125.57,
+     130.37
+    ],
+    [
+     0,
+     "In the white ones, easily. In the blue ones, you'd have to put a seat down. And if he ever needs a wheelchair, there are two vans, but you have to ask for those three days ahead.",
+     130.42,
+     140.45
+    ],
+    [
+     1,
+     "Okay, I'm convinced. What do you need from me?",
+     140.7,
+     143.22
+    ],
+    [
+     0,
+     "Your licence, and permission to look at your driving record. If there's nothing serious on it for the last two years, you'd be approved by tomorrow.",
+     143.39,
+     151.8
+    ],
+    [
+     1,
+     "I got a parking ticket in the spring.",
+     151.95,
+     153.89
+    ],
+    [
+     0,
+     "Parking doesn't count. If it did, I'd have to fire myself.",
+     154.0,
+     157.69
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the man interested in car-sharing?",
+     "o": [
+      "He will soon be without a car.",
+      "He drives to work every day",
+      "He wants to earn money from his car",
+      "His mechanic recommended it"
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "ماشینش اوراقی شده و داره می‌فروشدش.",
+     "w": [
+      "",
+      "با قطار میره",
+      "گفته نشد",
+      "مکانیک ماشینش رو برای قطعات می‌خره"
+     ]
+    },
+    {
+     "q": "Why does the woman recommend a white car for the appointments?",
+     "o": [
+      "It will still be there when he returns.",
+      "It is cheaper than a blue one",
+      "It can be left anywhere in the zone",
+      "It is the only kind that has insurance"
+     ],
+     "a": 0,
+     "e": 6,
+     "x": "ماشین آبی رو اگه ول کنی، یکی دیگه می‌بردش.",
+     "w": [
+      "",
+      "مقایسه قیمت نکرد",
+      "این ویژگی آبی‌هاست",
+      "بیمه برای هر دو هست"
+     ]
+    },
+    {
+     "q": "What does the man have to pay to become a member?",
+     "o": [
+      "A dollar for every trip",
+      "A payment of $35 every month",
+      "A single payment of $35",
+      "A deposit of a thousand dollars"
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "یک بار ۳۵ دلار. «single payment» یعنی «one-time».",
+     "w": [
+      "برای کم کردن مسئولیت بیمه‌ست، اختیاری",
+      "گفت یک‌باره و ماهانه نداره",
+      "",
+      "سقف مسئولیت تصادفه، نه بیعانه"
+     ]
+    },
+    {
+     "q": "According to the woman, what causes trouble for most members?",
+     "o": [
+      "Backing into poles",
+      "Forgetting to buy gas",
+      "Having an accident",
+      "Returning a car late"
+     ],
+     "a": 3,
+     "e": 14,
+     "x": "«the thing that catches people out isn't accidents. It's being late». جمله منفی تله‌ست.",
+     "w": [
+      "داستان خودش بود",
+      "بنزین فقط زیر یک چهارم، تشویقی هم داره",
+      "گفت مشکل اصلی تصادف نیست",
+      ""
+     ]
+    },
+    {
+     "q": "What does the woman suggest for medical appointments?",
+     "o": [
+      "Leaving an hour earlier than usual",
+      "Asking for a van three days ahead",
+      "Booking more time than he expects to need",
+      "Extending the booking at the last minute"
+     ],
+     "a": 2,
+     "e": 16,
+     "x": "از اول یک ساعت بیشتر رزرو کنه. اگه زود برگردونه، نصف باقی‌مونده رو میده.",
+     "w": [
+      "«extra hour» به رزرو اضافه میشه، نه زودتر رفتن",
+      "فقط برای ویلچر",
+      "",
+      "ممکنه، ولی نه اگه کسی بعدش رزرو کرده باشه"
+     ]
+    },
+    {
+     "q": "What does the woman imply at the end?",
+     "o": [
+      "She checks people's parking records",
+      "She has had many parking tickets.",
+      "She might lose her job",
+      "She thinks the man will not be approved"
+     ],
+     "a": 1,
+     "e": 22,
+     "x": "یعنی خودش کلی جریمه پارک داره.",
+     "w": [
+      "گفت پارکینگ حساب نمیشه",
+      "",
+      "شوخیه",
+      "برعکس"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

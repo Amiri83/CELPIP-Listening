@@ -1,0 +1,19 @@
+W booked 20 ft
+M it says 15 #1
+W called back to change time #2
+M 20 all gone
+W 2 movers paid by hour #3
+W out by 4, last box 2
+--
+M 15 = 2 trips ✗ 1 hr each way #4
+M 26 ft, automatic
+W scared #5
+M mover drives, 25+, licence
+M Burnaby ✗ lose 1 hr
+M I bring 26 to you ★ same $ #6
+--
+M diesel!
+M return same level, ~half #7
+M leave in Squamish by 6, free
+M late → keep, tmrw by 10 #8
+M tape, boxes = buy

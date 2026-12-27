@@ -1,0 +1,403 @@
+{
+ "id": "h4",
+ "hard": 1,
+ "title": "The dry cleaner",
+ "intro": "You will hear a conversation between a woman and a man at a dry cleaner's. The man has come to collect a suit.",
+ "names": [
+  "Owner",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 66.7,
+   "lines": [
+    [
+     0,
+     "Hello again. It's Mr. Farrell, isn't it? You were in on Monday.",
+     0.4,
+     4.3
+    ],
+    [
+     1,
+     "That's right. I dropped off a suit, and I got a text this morning saying it was ready. I rushed over on my lunch break.",
+     4.46,
+     11.01
+    ],
+    [
+     0,
+     "One navy suit. Here you are.",
+     11.26,
+     13.14
+    ],
+    [
+     1,
+     "Thanks. Um. This isn't mine.",
+     13.39,
+     14.87
+    ],
+    [
+     0,
+     "No? It's got your ticket on it. Six oh eight.",
+     15.0,
+     17.58
+    ],
+    [
+     1,
+     "I can see that. But mine's navy with a very thin stripe, and this one's plain. And I'd love to think I could still get into these trousers, but those days are gone.",
+     17.7,
+     27.13
+    ],
+    [
+     0,
+     "Oh, dear. Let me see the label. No, you're right. This is a thirty-two. What size are you?",
+     27.27,
+     32.33
+    ],
+    [
+     1,
+     "On a good day, thirty-six.",
+     32.55,
+     33.89
+    ],
+    [
+     0,
+     "So the tickets have been switched. It must have happened at the plant. We don't do the cleaning here, you see. Everything goes out in the evening, and comes back two days later.",
+     34.1,
+     43.49
+    ],
+    [
+     1,
+     "So somebody else has my suit.",
+     43.68,
+     45.26
+    ],
+    [
+     0,
+     "Either that, or it's still on the rack in the back under his number. That's what I'm hoping. Is there any rush on it?",
+     45.34,
+     51.55
+    ],
+    [
+     1,
+     "Well, I'm giving a speech at my brother's wedding on Saturday. I'm not wearing it to the wedding itself, I've rented something for that. But there's a dinner the night before, and my mother picked out that suit.",
+     51.64,
+     62.81
+    ],
+    [
+     0,
+     "Friday, then. And today's Wednesday. All right. Don't panic.",
+     62.93,
+     66.39
+    ]
+   ],
+   "qs": [
+    {
+     "q": "How does the man know the suit is not his?",
+     "o": [
+      "By its pattern and its size",
+      "By its colour",
+      "By the number on the ticket",
+      "By the label with another name"
+     ],
+     "a": 0,
+     "e": 5,
+     "x": "کت خودش راه‌راه نازک داره و شلوار هم کوچیکه. رنگ یکیه، پس «colour» تله‌ست.",
+     "w": [
+      "",
+      "هر دو سرمه‌ای‌ان",
+      "شماره بلیت درست بود، مشکل همینه",
+      "برچسب سایز رو نشون می‌داد، نه اسم"
+     ]
+    },
+    {
+     "q": "What does the woman think has happened?",
+     "o": [
+      "She gave him the wrong ticket on Monday",
+      "The suit has not been cleaned yet",
+      "Two orders were mixed up elsewhere.",
+      "Another customer ruined his suit"
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "بلیت‌ها تو کارگاه جابه‌جا شدن. «elsewhere» همون «at the plant» هست.",
+     "w": [
+      "گفت «at the plant»، نه تو مغازه",
+      "پیامک آماده شدن اومده",
+      "",
+      "حرفی از خراب شدن نبود"
+     ]
+    },
+    {
+     "q": "When does the man need the suit?",
+     "o": [
+      "On Wednesday, at lunch",
+      "On Friday evening",
+      "On Saturday, for his speech",
+      "On Saturday, for the wedding"
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "شام شب قبل از شنبه، یعنی جمعه. باید خودت حساب کنی.",
+     "w": [
+      "امروز چهارشنبه‌ست",
+      "",
+      "سخنرانی روز عروسیه و اونجا لباس اجاره‌ای می‌پوشه",
+      "برای خود عروسی لباس اجاره کرده"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 68.4,
+   "lines": [
+    [
+     0,
+     "Well, it isn't on the rack. But I've found the other ticket. Six eighty. Six oh eight, six eighty. You can see how somebody did it.",
+     0.4,
+     8.21
+    ],
+    [
+     1,
+     "I can, but that doesn't get me my suit back. Who's six eighty?",
+     8.42,
+     11.9
+    ],
+    [
+     0,
+     "I can't give you his name, but he's a regular. He comes in every other week. And according to this, he collected his order yesterday, at closing time. My son was at the counter.",
+     11.98,
+     22.61
+    ],
+    [
+     1,
+     "And he didn't notice that he had the wrong suit?",
+     22.75,
+     24.89
+    ],
+    [
+     0,
+     "People don't look. They hang it up in the bag, and they find out three weeks later, on the way to a funeral.",
+     25.1,
+     31.12
+    ],
+    [
+     1,
+     "That's reassuring.",
+     31.19,
+     32.19
+    ],
+    [
+     0,
+     "Sorry. I'll call him now. No answer. I'll leave a message. Hello, this is Irene, at Bright's. Could you please check your blue suit, and give me a call as soon as you get this? It's rather urgent.",
+     32.41,
+     44.27
+    ],
+    [
+     1,
+     "What if he's away on a trip, and he's packed it?",
+     44.51,
+     46.68
+    ],
+    [
+     0,
+     "Then he'll have a surprise, won't he? The trousers would fall right off him. No, I don't think so. He told me he works from home. I'd say we'll hear from him by tonight.",
+     46.88,
+     56.61
+    ],
+    [
+     1,
+     "I wish I had your confidence.",
+     56.81,
+     58.26
+    ],
+    [
+     0,
+     "I've been doing this for thirty years, Mr. Farrell. I've lost gloves, and I once lost a wedding dress for a whole afternoon. But I've never not found something.",
+     58.55,
+     68.23
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What explains the mistake?",
+     "o": [
+      "The woman's son misread a name",
+      "A regular customer came too early",
+      "Two customers have the same suit",
+      "Two numbers looked alike."
+     ],
+     "a": 3,
+     "e": 0,
+     "x": "۶۰۸ و ۶۸۰ شبیه همن. دقیقاً از اون تله‌های شنیداری عددی.",
+     "w": [
+      "پسرش پشت پیشخون بود، ولی اشتباه از شماره‌ها بود",
+      "مشتری دائمی دیروز آخر وقت اومد",
+      "یکی راه‌راه بود، یکی ساده",
+      ""
+     ]
+    },
+    {
+     "q": "How does the man feel when he says \"That's reassuring\"?",
+     "o": [
+      "Grateful",
+      "Comforted",
+      "Amused",
+      "Worried"
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "کنایه‌ست (sarcasm): خانم گفت مردم سه هفته بعد می‌فهمن، پس خیالش اصلاً راحت نشد.",
+     "w": [
+      "کمکی نگرفته که قدردان باشه",
+      "معنی ظاهری کلمه همینه، ولی با کنایه گفت",
+      "شوخی نمی‌کنه، نگرانه",
+      ""
+     ]
+    },
+    {
+     "q": "Why does the woman doubt that the other customer is travelling?",
+     "o": [
+      "He was in the store this morning",
+      "He always answers his phone",
+      "He does his job at home.",
+      "He would have packed another suit"
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "از خونه کار می‌کنه، پس احتمالاً سفر نیست.",
+     "w": [
+      "دیروز آخر وقت اومده بود",
+      "الان جواب نداد",
+      "",
+      "حرف بسته‌بندی حدس مرد بود"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 75.5,
+   "lines": [
+    [
+     0,
+     "Now, let's have a plan in case I'm wrong. How would you feel about borrowing one? I've got a rack of suits that people never came back for. After a year, I'm allowed to give them away.",
+     0.4,
+     10.75
+    ],
+    [
+     1,
+     "That's very generous, but my mother would spot it from across the street. She's got a thing about that stripe.",
+     10.99,
+     16.71
+    ],
+    [
+     0,
+     "Mothers do. All right, then. If I haven't got it by noon tomorrow, I'll drive over to his house myself. It's only in Eastwood.",
+     16.84,
+     24.78
+    ],
+    [
+     1,
+     "You'd do that?",
+     25.05,
+     25.82
+    ],
+    [
+     0,
+     "It's my mistake, not yours. And I won't charge you for the cleaning, either way.",
+     25.93,
+     30.58
+    ],
+    [
+     1,
+     "That's good of you. But I can't get away again tomorrow. I've already used up my lunch hour, and I've got clients all day.",
+     30.83,
+     37.29
+    ],
+    [
+     0,
+     "Where's your office?",
+     37.34,
+     38.28
+    ],
+    [
+     1,
+     "On Granger Street, above the bank. But I'm out of there by four thirty, and you're open until six, so I could swing by on my way home.",
+     38.54,
+     46.8
+    ],
+    [
+     0,
+     "Do that. Then if there's still a problem, we've got all of Friday. And leave me your cell number. The one on the ticket is a land line.",
+     46.95,
+     54.52
+    ],
+    [
+     1,
+     "That's my parents' place. I really should change that. If you'd called it, you'd have got my mother.",
+     54.65,
+     59.71
+    ],
+    [
+     0,
+     "Then it's a good thing I sent a text to... Hang on. If that's a land line, how did you get a text?",
+     59.98,
+     65.4
+    ],
+    [
+     1,
+     "It must have come from the first time I was here. You've got two of me in your computer.",
+     65.53,
+     70.09
+    ],
+    [
+     0,
+     "Well, that's one more mystery solved. At this rate, I'll find your suit before dinner.",
+     70.34,
+     75.31
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the man refuse the woman's first offer?",
+     "o": [
+      "The suits have not been cleaned for a year",
+      "His mother would notice the difference.",
+      "He has already rented one",
+      "He does not want an old suit"
+     ],
+     "a": 1,
+     "e": 1,
+     "x": "«spot» یعنی متوجه شدن. مادرش روی اون راه‌راه حساسه.",
+     "w": [
+      "گفته شد کسی دنبالشون نیومده",
+      "",
+      "برای عروسی اجاره کرده، ولی این دلیل رو نگفت",
+      "مدل قدیمی بودن رو بهانه نکرد"
+     ]
+    },
+    {
+     "q": "What will the man do tomorrow?",
+     "o": [
+      "Stop by the shop after work",
+      "Meet the woman during his lunch hour",
+      "Wait for a call at his parents' house",
+      "Drive with her to Eastwood"
+     ],
+     "a": 0,
+     "e": 7,
+     "x": "«swing by» یعنی سر زدن. چهار و نیم تعطیل میشه و مغازه تا شش بازه.",
+     "w": [
+      "",
+      "ناهارش رو امروز استفاده کرد، فردا وقت نداره",
+      "شماره خونه پدر و مادرش اشتباهی ثبت شده بود",
+      "خودش تنها میره، اون هم فقط اگه لازم بشه"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

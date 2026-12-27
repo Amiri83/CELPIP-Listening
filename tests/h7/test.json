@@ -1,0 +1,422 @@
+{
+ "id": "h7",
+ "task": 1,
+ "hard": 1,
+ "title": "The moving truck",
+ "intro": "You will hear a conversation between a woman and a man at a truck rental company. The woman is moving to a new home.",
+ "names": [
+  "Clerk",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 64.2,
+   "lines": [
+    [
+     0,
+     "Morning. Picking up?",
+     0.4,
+     1.57
+    ],
+    [
+     1,
+     "Yes. It's under Kowalski. A twenty-foot truck, for the day.",
+     1.65,
+     4.73
+    ],
+    [
+     0,
+     "Kowalski. I've got you. Except that it says here a fifteen-foot.",
+     4.8,
+     8.43
+    ],
+    [
+     1,
+     "No, that can't be right. I talked to somebody on the phone, and we went through it room by room. He said a fifteen would never hold a three-bedroom house.",
+     8.63,
+     17.12
+    ],
+    [
+     0,
+     "He's right about that. When was this?",
+     17.33,
+     19.23
+    ],
+    [
+     1,
+     "Two weeks ago. And then I called back a few days later to change the time, because I'd put down nine, and the movers could only come at eight.",
+     19.41,
+     27.15
+    ],
+    [
+     0,
+     "That might be where it went wrong. If they cancelled the first one and made a new one, somebody could have clicked on the wrong size. I'm not saying that's an excuse.",
+     27.44,
+     35.48
+    ],
+    [
+     1,
+     "So do you have a twenty?",
+     35.62,
+     36.93
+    ],
+    [
+     0,
+     "I did. It drove off about fifteen minutes ago. It's the last weekend of the month, so everything's spoken for.",
+     37.09,
+     43.0
+    ],
+    [
+     1,
+     "Oh, this is a nightmare. I've got two men sitting in my driveway, and they charge by the hour, whether they're lifting anything or not.",
+     43.29,
+     50.78
+    ],
+    [
+     0,
+     "I understand. Let me see what I've got out in the yard. When do you have to be out of the house?",
+     51.0,
+     55.75
+    ],
+    [
+     1,
+     "The new owners get their keys at four. But I promised I'd have the floors washed before that, so I really want the last box gone by two.",
+     55.96,
+     63.9
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the problem with the woman's reservation?",
+     "o": [
+      "It is under a different name",
+      "It is for the wrong time",
+      "It was cancelled two weeks ago",
+      "It is for a smaller vehicle."
+     ],
+     "a": 3,
+     "e": 2,
+     "x": "بیست فوتی خواسته بود، پانزده فوتی ثبت شده.",
+     "w": [
+      "اسمش پیدا شد: Kowalski",
+      "ساعت رو خودش عوض کرد و درست ثبت شده",
+      "دو هفته پیش تلفنی رزرو کرد",
+      ""
+     ]
+    },
+    {
+     "q": "When did the error most likely happen?",
+     "o": [
+      "When she arrived this morning",
+      "When another customer took her truck",
+      "When she phoned to make a change",
+      "When she described the size of her house"
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "موقع عوض کردن ساعت، رزرو جدید با اندازه اشتباه ثبت شده.",
+     "w": [
+      "امروز فقط اشتباه معلوم شد",
+      "کامیون پانزده دقیقه پیش رفت، ولی اشتباه قبل‌تر بود",
+      "",
+      "اون بار طرف درست راهنماییش کرد"
+     ]
+    },
+    {
+     "q": "Why is the delay costing the woman money?",
+     "o": [
+      "She has to pay people who are waiting.",
+      "She must pay the new owners after four",
+      "She has to rent the truck by the hour",
+      "She has hired someone to wash the floors"
+     ],
+     "a": 0,
+     "e": 9,
+     "x": "کارگرها چه کار کنن چه نکنن ساعتی پول می‌گیرن.",
+     "w": [
+      "",
+      "چهار وقت تحویل کلیده، جریمه‌ای گفته نشد",
+      "کامیون روزانه‌ست، کارگرها ساعتی‌ان",
+      "خودش قول داده تمیز کنه"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 68.1,
+   "lines": [
+    [
+     0,
+     "Okay, here's where we are. I could give you the fifteen, and you'd do it in two trips. How far is it?",
+     0.4,
+     5.67
+    ],
+    [
+     1,
+     "It's in Squamish. About an hour each way.",
+     5.81,
+     8.1
+    ],
+    [
+     0,
+     "Then forget it. You'd be driving until midnight. The other thing I've got is a twenty-six.",
+     8.27,
+     13.05
+    ],
+    [
+     1,
+     "Feet? I've never driven anything bigger than a station wagon!",
+     13.31,
+     16.62
+    ],
+    [
+     0,
+     "It's an automatic, and you don't need a special licence. But I won't lie to you. It's a big truck, and that's a winding road.",
+     16.84,
+     23.2
+    ],
+    [
+     1,
+     "My stomach's turning just thinking about it. What if one of the movers drove it?",
+     23.35,
+     27.44
+    ],
+    [
+     0,
+     "He could, as long as he's over twenty-five, and I put him on the contract. I'd need to see his licence, though. The real one, not a photo.",
+     27.63,
+     35.03
+    ],
+    [
+     1,
+     "He's twenty minutes away. Is there no other branch that has a twenty?",
+     35.25,
+     39.01
+    ],
+    [
+     0,
+     "I just checked. There's one in Burnaby. They'd hold it for you, but in this traffic, you'd lose an hour getting there and back.",
+     39.12,
+     45.18
+    ],
+    [
+     1,
+     "And that's another hour of paying two men to drink my coffee.",
+     45.45,
+     48.63
+    ],
+    [
+     0,
+     "Right. Now, what if I drove the twenty-six over to your place? I'd get the fellow's licence there, he'd sign, and I'd get a ride back with our other driver.",
+     48.71,
+     56.92
+    ],
+    [
+     1,
+     "You could leave the counter?",
+     57.21,
+     58.56
+    ],
+    [
+     0,
+     "My partner's in at eight thirty. That's five minutes from now.",
+     58.63,
+     61.83
+    ],
+    [
+     1,
+     "I could kiss you. Is it a lot more expensive?",
+     61.92,
+     64.18
+    ],
+    [
+     0,
+     "It is, normally. You're getting it for what you were quoted. It was our slip.",
+     64.23,
+     67.97
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why do the speakers reject using the fifteen-foot truck?",
+     "o": [
+      "The road to Squamish is too winding",
+      "The movers refuse to drive it",
+      "The truck needs a special licence",
+      "The distance makes two trips impractical."
+     ],
+     "a": 3,
+     "e": 2,
+     "x": "دو بار رفت و برگشت، هر راه یک ساعت: تا نصف شب طول می‌کشه.",
+     "w": [
+      "جاده پیچ‌درپیچ ایراد کامیون بزرگ بود",
+      "درباره کارگرها همچین چیزی گفته نشد",
+      "گفت هیچ گواهی خاصی لازم نیست",
+      ""
+     ]
+    },
+    {
+     "q": "How does the woman feel about driving the larger truck?",
+     "o": [
+      "Excited",
+      "Insulted",
+      "Nervous",
+      "Confident"
+     ],
+     "a": 2,
+     "e": 5,
+     "x": "«My stomach's turning» یعنی از اضطراب حالم بد میشه.",
+     "w": [
+      "«kiss you» از خوشحالی کمک بود، نه رانندگی",
+      "ناراحتی از کسی نداشت",
+      "",
+      "هیچ وقت بزرگ‌تر از استیشن نرونده"
+     ]
+    },
+    {
+     "q": "What does the man offer to do?",
+     "o": [
+      "Pick up a truck from Burnaby",
+      "Bring the truck to her house",
+      "Drive the truck to Squamish for her",
+      "Give her a lower price than she was quoted"
+     ],
+     "a": 1,
+     "e": 10,
+     "x": "کامیون رو میاره دم خونه و همونجا گواهی‌نامه رو چک می‌کنه.",
+     "w": [
+      "بررسی کرد، ولی یک ساعت وقت می‌برد",
+      "",
+      "تا خونه‌ش میاره، بعد کارگر می‌رونه",
+      "همون قیمت اعلام‌شده، نه کمتر"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 68.2,
+   "lines": [
+    [
+     0,
+     "While we wait for my partner, let me go over a few things. It takes diesel, not regular gas. That's the mistake that ruins engines, so tell your driver twice.",
+     0.4,
+     9.34
+    ],
+    [
+     1,
+     "Diesel. Twice. And do I have to bring it back full?",
+     9.42,
+     12.0
+    ],
+    [
+     0,
+     "The same as when you got it, which is about half. If you fill it right up, that's a gift to us.",
+     12.2,
+     16.83
+    ],
+    [
+     1,
+     "Got it. Now, the plan was to return it here tonight. But by the time we've unloaded, it'll be late, and then he's got to drive all the way back.",
+     16.93,
+     25.19
+    ],
+    [
+     0,
+     "There's a dealer in Squamish, right off the highway. You could leave it there. We'd usually charge ninety dollars for that.",
+     25.45,
+     31.79
+    ],
+    [
+     1,
+     "And today?",
+     31.89,
+     32.66
+    ],
+    [
+     0,
+     "Today I'd have to think about it. All right, I've thought about it. No charge. But drop it off before six, because the lot gets locked.",
+     32.78,
+     40.08
+    ],
+    [
+     1,
+     "And if we're not finished by six?",
+     40.19,
+     41.79
+    ],
+    [
+     0,
+     "Then keep it overnight, and take it in tomorrow by ten. I'll make a note. Just don't leave it on the street with the keys in it. You'd be amazed.",
+     42.01,
+     49.69
+    ],
+    [
+     1,
+     "I don't think I'd be amazed by anything any more. What about blankets, for the furniture?",
+     49.81,
+     54.41
+    ],
+    [
+     0,
+     "There's a dozen in the back already. The boxes and tape you'd have to buy, but I'm guessing you're past that stage.",
+     54.52,
+     60.35
+    ],
+    [
+     1,
+     "I ran out of tape at two in the morning. I finished with ribbon.",
+     60.64,
+     63.78
+    ],
+    [
+     0,
+     "Ha! That'll be the prettiest load we've had all year. Here's my partner. Shall we?",
+     63.97,
+     67.98
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the man say about fuel?",
+     "o": [
+      "She has to return the truck full",
+      "She only needs to replace what is used.",
+      "She will be charged for half a tank",
+      "She should put in regular gas"
+     ],
+     "a": 1,
+     "e": 2,
+     "x": "همون‌قدر که تحویل گرفته، یعنی حدود نصف.",
+     "w": [
+      "گفت پر کردنش «a gift to us»، یعنی لازم نیست",
+      "",
+      "نصف باک مقدار تحویله، نه هزینه",
+      "دیزل، نه بنزین معمولی"
+     ]
+    },
+    {
+     "q": "What can the woman do if she finishes late?",
+     "o": [
+      "Return the truck the following morning",
+      "Bring the truck back to this office tonight",
+      "Leave the truck on the street",
+      "Pay ninety dollars for extra time"
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "شب نگهش داره و فردا تا ده تحویل بده.",
+     "w": [
+      "",
+      "برنامه اول بود، عوض شد",
+      "گفت این کار رو نکن",
+      "نود هزینه تحویل در شهر دیگه بود و بخشیده شد"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

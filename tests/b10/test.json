@@ -1,0 +1,234 @@
+{
+ "id": "b10",
+ "task": 2,
+ "hard": 1,
+ "title": "The retirement gift",
+ "intro": "You will hear a conversation between a man and a woman who are teachers at the same school.",
+ "names": [
+  "Neil",
+  "Yvonne"
+ ],
+ "secs": [
+  {
+   "dur": 100.1,
+   "lines": [
+    [
+     0,
+     "Yvonne, how are we doing with Mr. Abbott's present?",
+     0.4,
+     3.34
+    ],
+    [
+     1,
+     "We've got three hundred and ten dollars. And seven different opinions.",
+     3.43,
+     7.31
+    ],
+    [
+     0,
+     "That sounds about right for this staff room. What's in the lead?",
+     7.6,
+     10.91
+    ],
+    [
+     1,
+     "A watch.",
+     11.16,
+     11.82
+    ],
+    [
+     0,
+     "The man's retiring. The last thing he needs is to know what time it is.",
+     11.96,
+     16.06
+    ],
+    [
+     1,
+     "That's what I said! Then somebody suggested a weekend at a hotel. But his wife isn't well, and I don't think they travel much these days.",
+     16.3,
+     24.58
+    ],
+    [
+     0,
+     "No, you're right. I drove him home in the snow last month. He told me he hadn't been further than the grocery store since Thanksgiving.",
+     24.68,
+     32.32
+    ],
+    [
+     1,
+     "Poor man. So I'm stuck. I even thought of a chair.",
+     32.54,
+     35.42
+    ],
+    [
+     0,
+     "Hang on. You know what he talked about, the whole way? Birds. There's a feeder outside their kitchen, and he and his wife sit there and write them all down in a notebook.",
+     35.67,
+     45.06
+    ],
+    [
+     1,
+     "Birds. In twelve years, he's never said a word to me about birds.",
+     45.33,
+     49.26
+    ],
+    [
+     0,
+     "He's shy about it. He thinks the kids would laugh. What about binoculars? Really good ones.",
+     49.47,
+     54.49
+    ],
+    [
+     1,
+     "Oh, Neil, that's it. They could both use them, and they wouldn't have to go anywhere. How much is a decent pair?",
+     54.73,
+     60.9
+    ],
+    [
+     0,
+     "My father-in-law paid about two fifty. That leaves you sixty for a cake.",
+     61.11,
+     65.55
+    ],
+    [
+     1,
+     "The parents' group is doing the cake. I'd rather put it toward a book. One with pictures of all the birds around here. And we could get the kids to sign it.",
+     65.62,
+     74.2
+    ],
+    [
+     0,
+     "Then he'll know that we told them.",
+     74.3,
+     75.85
+    ],
+    [
+     1,
+     "Hm. That's true. The staff, then. Let's leave the kids out of it.",
+     75.93,
+     79.77
+    ],
+    [
+     0,
+     "When do you need them? I could go on Saturday. There's a shop on the island that my father-in-law swears by.",
+     79.87,
+     86.14
+    ],
+    [
+     1,
+     "The party's on the twenty-fourth, so Saturday's fine. But don't tell anybody. If the watch people find out, we'll have to have another meeting.",
+     86.42,
+     94.69
+    ],
+    [
+     0,
+     "I never saw you. We talked about the photocopier.",
+     94.86,
+     97.61
+    ],
+    [
+     1,
+     "Good. It's broken, by the way.",
+     97.88,
+     99.82
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What are the speakers trying to decide?",
+     "o": [
+      "Who will replace a teacher",
+      "How to raise more money",
+      "Where to hold a party",
+      "What to give a colleague"
+     ],
+     "a": 3,
+     "e": 0,
+     "x": "هدیه بازنشستگی همکارشون.",
+     "w": [
+      "گفته نشد",
+      "۳۱۰ دلار جمع شده و کافیه",
+      "درباره جا حرفی نشد",
+      ""
+     ]
+    },
+    {
+     "q": "Why does the man dislike the idea of a watch?",
+     "o": [
+      "It does not suit someone who has stopped working.",
+      "The other teachers would not agree to pay for it",
+      "It would be too expensive to buy",
+      "Mr. Abbott already owns one"
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "«The last thing he needs» یعنی اصلاً لازم نداره، چون بازنشسته میشه.",
+     "w": [
+      "",
+      "برعکس، ساعت بیشترین رأی رو داره",
+      "قیمتش مطرح نشد",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "How did the man learn about Mr. Abbott's hobby?",
+     "o": [
+      "During a drive home",
+      "From some of the students",
+      "From Mr. Abbott's wife",
+      "By reading his notebook"
+     ],
+     "a": 0,
+     "e": 6,
+     "x": "تو راه خونه، کل مسیر از پرنده‌ها حرف زده.",
+     "w": [
+      "",
+      "بچه‌ها خبر ندارن",
+      "با هم پرنده می‌بینن، ولی اون نگفت",
+      "فقط ازش شنیده"
+     ]
+    },
+    {
+     "q": "Why do the speakers decide not to involve the children?",
+     "o": [
+      "The book would have no space left",
+      "The children cannot keep a secret",
+      "Mr. Abbott wants to keep his hobby private.",
+      "The children do not know Mr. Abbott very well"
+     ],
+     "a": 2,
+     "e": 10,
+     "x": "خجالت می‌کشه و فکر می‌کنه بچه‌ها می‌خندن.",
+     "w": [
+      "گفته نشد",
+      "نگرانی لو رفتن مهمونی نبود",
+      "",
+      "معلمشونه"
+     ]
+    },
+    {
+     "q": "Why does the woman ask the man to keep quiet?",
+     "o": [
+      "To hide the fact that the photocopier is broken",
+      "To stop the parents from buying a cake",
+      "To avoid more arguments among the staff",
+      "To make sure Mr. Abbott is surprised"
+     ],
+     "a": 2,
+     "e": 17,
+     "x": "اگه طرفدارهای ساعت بفهمن، باز جلسه و بحث میشه.",
+     "w": [
+      "دستگاه کپی شوخی آخره",
+      "والدین کیک رو می‌خرن و مشکلی نیست",
+      "",
+      "منطقی به نظر میاد، ولی گفت «the watch people»"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

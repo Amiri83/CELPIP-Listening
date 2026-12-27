@@ -1,0 +1,9 @@
+M living rm hot, bedroom cold
+W dial 28 ✗ turn down #1
+W lever here half: closed → bang #2
+W bedroom open
+W wait 1 day #3
+W night noise = air, key #4
+W heat Oct 1–Apr 30
+W 1 electric heater only #5
+W plastic ✗ curtains ★ tonight #6

@@ -1,0 +1,234 @@
+{
+ "id": "b14",
+ "task": 2,
+ "hard": 1,
+ "title": "The new volunteer",
+ "intro": "You will hear a conversation between a man and a woman who volunteer at a food bank.",
+ "names": [
+  "Gord",
+  "Lena"
+ ],
+ "secs": [
+  {
+   "dur": 94.7,
+   "lines": [
+    [
+     0,
+     "Lena, have you got a minute? It's about the new fellow, Anthony.",
+     0.4,
+     4.15
+    ],
+    [
+     1,
+     "Uh-oh. What's he done?",
+     4.42,
+     5.51
+    ],
+    [
+     0,
+     "Nothing. That's the problem. I asked him to sort the cans on Tuesday, and he stood there for twenty minutes, reading the labels.",
+     5.63,
+     12.63
+    ],
+    [
+     1,
+     "He's checking the dates. I told him to.",
+     12.9,
+     14.95
+    ],
+    [
+     0,
+     "Every single can?",
+     15.01,
+     16.78
+    ],
+    [
+     1,
+     "I might have made it sound a bit serious. We'd just had that thing with the tuna.",
+     16.98,
+     21.12
+    ],
+    [
+     0,
+     "Well, he's taken it to heart. We had forty families waiting, and there wasn't a tin on the shelf.",
+     21.35,
+     26.96
+    ],
+    [
+     1,
+     "Oh, dear. That's my fault, then. I'll explain it to him. You only need to look at the ones with dents, and anything from somebody's basement.",
+     27.24,
+     34.97
+    ],
+    [
+     0,
+     "I'd be grateful. I don't want to scare him off. He's the only one of us who can lift the potatoes.",
+     35.22,
+     40.62
+    ],
+    [
+     1,
+     "You know, he was an accountant. He told me, forty years with the same company. I wonder if he's just in the wrong job.",
+     40.85,
+     47.61
+    ],
+    [
+     0,
+     "You mean, give him the books?",
+     47.76,
+     49.63
+    ],
+    [
+     1,
+     "You've been complaining about them since Easter.",
+     49.76,
+     51.89
+    ],
+    [
+     0,
+     "I have, haven't I? I spend every Sunday night on them, and it still never comes out right. There's eleven dollars that I can't find.",
+     52.02,
+     59.38
+    ],
+    [
+     1,
+     "He'd find it. He'd be up all night, and he'd love it.",
+     59.54,
+     61.97
+    ],
+    [
+     0,
+     "But then who'd carry the potatoes?",
+     62.26,
+     64.76
+    ],
+    [
+     1,
+     "He could do both. The books are only once a week. Ask him, Gord. I think he's lonely, to be honest. His wife passed away last winter. I'd say he wants to be useful more than he wants to be fast.",
+     64.97,
+     77.03
+    ],
+    [
+     0,
+     "I didn't know that. Now I feel bad for watching the clock.",
+     77.11,
+     80.76
+    ],
+    [
+     1,
+     "You weren't to know. He doesn't talk about it. He only told me because I asked about his mittens. She knitted them.",
+     80.98,
+     86.66
+    ],
+    [
+     0,
+     "Right. I'll take him for a coffee after the shift. And I'll bring the eleven dollars.",
+     86.88,
+     91.77
+    ],
+    [
+     1,
+     "Bring the books. He'll take care of the eleven dollars.",
+     91.96,
+     94.56
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the man concerned about?",
+     "o": [
+      "A volunteer cannot lift heavy things",
+      "A volunteer has stopped coming",
+      "A volunteer is working too slowly.",
+      "A volunteer is not reading the labels"
+     ],
+     "a": 2,
+     "e": 2,
+     "x": "«Nothing. That's the problem» یعنی کار جلو نمیره.",
+     "w": [
+      "تنها کسیه که می‌تونه",
+      "می‌ترسه بره، ولی هنوز هست",
+      "",
+      "برعکس، همه رو می‌خونه"
+     ]
+    },
+    {
+     "q": "Why does the woman feel responsible?",
+     "o": [
+      "She brought in some bad tuna",
+      "Her instructions were too strict.",
+      "She asked him to serve forty families",
+      "She forgot to train the volunteer"
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "جوری گفت که اون همه قوطی‌ها رو چک می‌کنه.",
+     "w": [
+      "«that thing with the tuna» یه اتفاق قبلیه",
+      "",
+      "خانواده‌ها منتظر بودن",
+      "آموزش داد، زیادی جدی"
+     ]
+    },
+    {
+     "q": "What does the woman suggest?",
+     "o": [
+      "Letting Anthony work on Sundays instead",
+      "Paying Anthony eleven dollars",
+      "Asking Anthony to stop carrying the heavy potatoes",
+      "Giving Anthony a task that suits his experience"
+     ],
+     "a": 3,
+     "e": 9,
+     "x": "حسابدار بوده، پس دفترها رو بده به اون.",
+     "w": [
+      "یکشنبه وقت حساب‌کتاب خود مرده",
+      "یازده دلار اختلاف حسابه",
+      "گفت می‌تونه هر دو رو انجام بده",
+      ""
+     ]
+    },
+    {
+     "q": "What do we learn about Anthony?",
+     "o": [
+      "He lost his wife not long ago.",
+      "He knits as a hobby",
+      "He was fired after forty years",
+      "He often talks about his family"
+     ],
+     "a": 0,
+     "e": 15,
+     "x": "زمستون پارسال زنش فوت کرده.",
+     "w": [
+      "",
+      "دستکش‌ها رو زنش بافته",
+      "چهل سال سابقه، اخراج گفته نشد",
+      "گفت درباره‌ش حرف نمی‌زنه"
+     ]
+    },
+    {
+     "q": "What will the man most likely do next?",
+     "o": [
+      "Buy Anthony a new pair of mittens",
+      "Speak to Anthony in a friendly way",
+      "Tell Anthony to work faster",
+      "Check the accounts on his own"
+     ],
+     "a": 1,
+     "e": 18,
+     "x": "بعد از شیفت با هم قهوه می‌خورن و پیشنهاد رو میده.",
+     "w": [
+      "گفته نشد",
+      "",
+      "از فشار آوردن پشیمون شد",
+      "می‌خواد بسپره به Anthony"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

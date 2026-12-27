@@ -1,0 +1,410 @@
+{
+ "id": "h17",
+ "task": 1,
+ "hard": 1,
+ "title": "Lost in the hospital",
+ "intro": "You will hear a conversation between a man and a woman in a hospital. The man is visiting someone.",
+ "names": [
+  "Volunteer",
+  "Visitor"
+ ],
+ "secs": [
+  {
+   "dur": 67.4,
+   "lines": [
+    [
+     0,
+     "You look a bit turned around. Can I point you somewhere?",
+     0.4,
+     3.3
+    ],
+    [
+     1,
+     "I hope so. I'm looking for my brother. They told me room four twenty-six, and I've been up to the fourth floor twice. The numbers stop at four nineteen.",
+     3.39,
+     13.08
+    ],
+    [
+     0,
+     "Which elevator did you take?",
+     13.34,
+     14.96
+    ],
+    [
+     1,
+     "The one by the gift shop.",
+     15.06,
+     16.64
+    ],
+    [
+     0,
+     "That's the west side. It's really two buildings, you see. They were joined together in the nineties, and the numbers were never fixed. Four twenty-six is on the east side.",
+     16.77,
+     26.73
+    ],
+    [
+     1,
+     "So I just walk across?",
+     26.97,
+     28.74
+    ],
+    [
+     0,
+     "On four, you can't. There's a door, but it's staff only. You can cross on two, or on six.",
+     28.9,
+     34.62
+    ],
+    [
+     1,
+     "Of course you can. Was the person who built this place angry at somebody?",
+     34.82,
+     39.3
+    ],
+    [
+     0,
+     "Ha! I've wondered. Now, the best way is to go up to six. Most people try two, because it sounds closer, but that corridor goes through the X-ray department, and they stop you if there's a patient on a bed.",
+     39.35,
+     52.11
+    ],
+    [
+     1,
+     "Up to go down. All right. I did ask somebody already, a young man in green, and he sent me to the basement.",
+     52.21,
+     59.42
+    ],
+    [
+     0,
+     "Oh dear. Did he say why?",
+     59.58,
+     61.1
+    ],
+    [
+     1,
+     "He heard forty-six, I think, not four twenty-six. I ended up with the vacuum cleaners.",
+     61.38,
+     67.2
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why can't the man find his brother's room?",
+     "o": [
+      "It is in the other part of the building.",
+      "It is on a different floor than he was told",
+      "The room number was written incorrectly",
+      "His brother has been moved to the basement"
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "ساختمون دو قسمته. طبقه درست، ولی سمت اشتباه.",
+     "w": [
+      "",
+      "همون طبقه چهاره",
+      "شماره درسته",
+      "زیرزمین رو اشتباهی رفته بود"
+     ]
+    },
+    {
+     "q": "Why does the woman suggest the sixth floor?",
+     "o": [
+      "He is less likely to be held up there.",
+      "It has a door that staff can open for him",
+      "It is the only floor with a way across",
+      "It is closer to his brother's room"
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "طبقه دو از رادیولوژی رد میشه و ممکنه نگهت دارن.",
+     "w": [
+      "",
+      "در کارکنان طبقه چهاره",
+      "طبقه دوم هم راه داره",
+      "دو اون‌قدر نزدیکه به نظر میاد، ولی گیر می‌کنی"
+     ]
+    },
+    {
+     "q": "What happened when the man asked for help earlier?",
+     "o": [
+      "He was told to take the wrong elevator",
+      "He was misunderstood.",
+      "He was ignored by a staff member",
+      "He was asked to wait in the basement"
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "۴۶ و ۴۲۶ شبیه هم شنیده شدن.",
+     "w": [
+      "آسانسور رو خودش انتخاب کرد",
+      "",
+      "جواب داد، ولی اشتباه",
+      "فقط اشتباه رفت اونجا"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 75.1,
+   "lines": [
+    [
+     1,
+     "So let me get this straight. The same elevator, up to six.",
+     0.4,
+     4.22
+    ],
+    [
+     0,
+     "No, not the same one. That one only goes to five. Go past the gift shop, and past the café, and there's a silver one on the right-hand side. It's for beds, but anybody can use it.",
+     4.38,
+     16.33
+    ],
+    [
+     1,
+     "Silver, on the right.",
+     16.42,
+     17.84
+    ],
+    [
+     0,
+     "When you come out on six, turn left. You'll go through two sets of doors. The first set opens by itself. The second, you have to push the button on the wall. People stand there for ages, waiting for it.",
+     17.93,
+     30.47
+    ],
+    [
+     1,
+     "Left, two doors, push the button.",
+     30.68,
+     32.78
+    ],
+    [
+     0,
+     "Then you're on the east side. You'll feel it, because the floor changes from green to grey. Right after that, there's a staircase, and an elevator across from it. Go down two floors, and when you come out, his room's the third on your left.",
+     33.04,
+     46.99
+    ],
+    [
+     1,
+     "If I take the stairs?",
+     47.12,
+     48.61
+    ],
+    [
+     0,
+     "If you take the stairs, you come out facing the other way, so it'd be on your right.",
+     48.69,
+     53.53
+    ],
+    [
+     1,
+     "I'll take the elevator. I'd only get it backwards.",
+     53.64,
+     56.95
+    ],
+    [
+     0,
+     "Good idea. Oh, and before you go in, there's a desk. You have to sign, and they'll give you a mask if he's got anything on his chest.",
+     57.19,
+     64.94
+    ],
+    [
+     1,
+     "It's his knee. He fell off a ladder, putting up lights for somebody else's party.",
+     65.08,
+     70.03
+    ],
+    [
+     0,
+     "Then you won't need one. But do sign. The nurse on that floor is very particular.",
+     70.29,
+     75.02
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Which elevator should the man take first?",
+     "o": [
+      "One across from a staircase",
+      "The one next to the gift shop",
+      "A silver one beyond the café",
+      "One that is only for staff"
+     ],
+     "a": 2,
+     "e": 1,
+     "x": "از مغازه و کافه رد شو، نقره‌ای سمت راست.",
+     "w": [
+      "اون تو قسمت شرقیه، مرحله بعد",
+      "اون فقط تا پنج میره",
+      "",
+      "برای تخته، ولی همه می‌تونن"
+     ]
+    },
+    {
+     "q": "What does the woman say about the second set of doors?",
+     "o": [
+      "They are usually locked in the evening",
+      "They lead to a green floor",
+      "They are reserved for people in beds",
+      "They do not open automatically."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "در اول خودش باز میشه، دومی دکمه می‌خواد.",
+     "w": [
+      "گفته نشد",
+      "از سبز به خاکستری میره",
+      "آسانسور مال تخته",
+      ""
+     ]
+    },
+    {
+     "q": "Where will the man find the room if he uses the elevator?",
+     "o": [
+      "On his left, after two sets of doors",
+      "On his left, the third one",
+      "On his right, the third one",
+      "On his right, beside the desk"
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "با آسانسور سمت چپ، با پله سمت راست.",
+     "w": [
+      "درها طبقه ششه",
+      "",
+      "این مال وقتیه که از پله بیاد",
+      "میز محل امضاست"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 78.4,
+   "lines": [
+    [
+     1,
+     "What time do they throw us out?",
+     0.4,
+     2.23
+    ],
+    [
+     0,
+     "Eight, officially. But it's quiet time from two until three thirty, and you can't go in then.",
+     2.37,
+     7.81
+    ],
+    [
+     1,
+     "It's ten to two now! I'll never make it.",
+     8.09,
+     10.71
+    ],
+    [
+     0,
+     "You might, if you go this minute. Although you'd only have about three minutes with him. Honestly, I'd wait. Have some lunch, and go up at half past three. He'll be asleep, anyway. They all are.",
+     10.91,
+     22.47
+    ],
+    [
+     1,
+     "I suppose I could. I drove straight from Kelowna, and I haven't eaten since six.",
+     22.74,
+     27.82
+    ],
+    [
+     0,
+     "Then you need it more than he needs you. The café's all right for coffee, but don't have the soup. If you go out of the main doors, and turn right, there's a little Greek place on the corner. All the doctors eat there.",
+     28.07,
+     40.52
+    ],
+    [
+     1,
+     "That's a good sign. Is it far?",
+     40.64,
+     42.81
+    ],
+    [
+     0,
+     "Two minutes. And if you spend ten dollars there, they'll stamp your parking ticket, and you'll save six.",
+     42.9,
+     48.34
+    ],
+    [
+     1,
+     "You should be running this place.",
+     48.56,
+     50.27
+    ],
+    [
+     0,
+     "I've been coming here on Tuesdays for eleven years. I know where everything is, except my own car. Now, if you'd like, I'm here until four. Come back and find me, and I'll walk you up there myself.",
+     50.55,
+     62.52
+    ],
+    [
+     1,
+     "Would you really? That would be a load off my mind.",
+     62.59,
+     65.7
+    ],
+    [
+     0,
+     "It's on my way. I bring the library cart around at that time.",
+     65.96,
+     69.74
+    ],
+    [
+     1,
+     "Then it's a date. And could you do me one favour? Have you got anything on that cart about ladders?",
+     69.88,
+     75.81
+    ],
+    [
+     0,
+     "For your brother? I'll see what I can do.",
+     76.0,
+     78.2
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the man decide to do now?",
+     "o": [
+      "Move his car to another place",
+      "Have soup in the café",
+      "Go up to see his brother",
+      "Go out and have a meal"
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "غذا می‌خوره، بعد سه و نیم میره بالا.",
+     "w": [
+      "فقط برگه پارکینگ مهر می‌خوره",
+      "گفت سوپش رو نخور",
+      "ده دقیقه مونده و توصیه شد صبر کنه",
+      ""
+     ]
+    },
+    {
+     "q": "How will the man get to the room later?",
+     "o": [
+      "He will meet the nurse at the main doors",
+      "A doctor from the restaurant will show him",
+      "The woman will take him there.",
+      "He will follow her written directions"
+     ],
+     "a": 2,
+     "e": 9,
+     "x": "زن گفت خودم می‌برمت، چون با چرخ کتاب میره همون سمت.",
+     "w": [
+      "پرستار تو طبقه‌ست",
+      "دکترها فقط اونجا غذا می‌خورن",
+      "",
+      "چیزی ننوشت"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

@@ -40,6 +40,10 @@ h1{font-size:28px;line-height:1.15;margin:0 0 6px}h2{font-size:21px;line-height:
 .ln b{display:block;font-size:14px;color:var(--mut)}
 summary{min-height:48px;padding:12px 0;font-weight:700}
 .score{font-size:56px;line-height:1;font-weight:700;margin:0 0 6px}
+.nh{display:flex;align-items:center;justify-content:space-between;margin:22px 0 8px}.nh h2{margin:0}
+.nt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line)}.nt>div+div{border-left:2px solid var(--mut)}.nt b{display:block;padding:6px 10px;border-bottom:1px solid var(--line)}.nt b small{font-weight:400;margin-left:8px}
+.nt p{margin:0;padding:6px 10px;line-height:1.35;overflow-wrap:anywhere}.nt .k{background:var(--trap)}.nt i{font-style:normal;font-size:13px;color:var(--mut);margin-left:6px}
+.sy div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 12px;padding:9px 0;border-top:1px solid var(--line)}.sy span{text-align:right}.sy em{grid-column:1/3;color:var(--mut);font-size:14px;font-style:normal}
 .row{display:flex;gap:8px}.row button{flex:1}
 .stick{position:sticky;bottom:0;background:var(--bg);padding:12px 0;border-top:1px solid var(--line);margin-top:16px}
 #dlg{position:fixed;inset:0;background:#000a;display:grid;place-items:center;padding:20px;z-index:9}#dlg>div{background:var(--bg);padding:20px;border-radius:6px;width:100%;max-width:360px}
@@ -50,9 +54,9 @@ summary{min-height:48px;padding:12px 0;font-weight:700}
 {
 const N=window.Native;let BOOK=BUNDLED;
 const load=()=>{try{const d=N&&JSON.parse(N.data()||'null');if(d&&d.v>BOOK.v&&d.sets&&d.packs)BOOK=d}catch(e){}DATA=BOOK.sets};let DATA;load();
-const MEDIA=N?N.media():'../audio/';let have=new Set();const scan=()=>{have=new Set(N?N.installed().split(','):BOOK.packs.map(p=>p.f))};scan();
+const MEDIA=N?N.media():null,src=f=>(MEDIA||'../tests/'+f.split('_')[0]+'/')+f+'.mp3';let have=new Set();const scan=()=>{have=new Set(N?N.installed().split(','):BOOK.packs.map(p=>p.f))};scan();
 const packOf=s=>BOOK.packs.find(p=>p.ids.includes(s.id)),ready=s=>{const p=packOf(s);return!!p&&have.has(p.f)},mb=n=>Math.max(1,Math.round(n/1e6))+' MB';
-let queue=[],got=0,fail='',msg='';
+let auto=false,queue=[],fail='',msg='';
 const app=document.getElementById('app'),au=new Audio(),KEY='lt1';
 const T={1:{n:'Listening to Problem Solving',d:'3 recordings, 8 questions, about 8 minutes',i:['You will hear a conversation in 3 sections. Each section plays once.','After each section, you will hear 2 or 3 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
 2:{n:'Listening to a Daily Life Conversation',d:'1 recording, 5 questions, about 5 minutes',i:['You will hear one conversation. It plays once.','Then you will hear 5 questions. Each question plays once and is not shown in writing.','You have 30 seconds to answer each question. Then the test moves on by itself.']},
@@ -68,15 +72,15 @@ let run=null,back=null,tick=null,left=0,paused=false,speed=1;
 function quiet(){au.pause();au.onended=au.ontimeupdate=au.onerror=au.onloadedmetadata=null;clearInterval(tick);tick=null}
 function show(html,b){screenDl=false;back=b||null;app.innerHTML=html;scrollTo(0,0)}
 function play(n,end,prog){au.onerror=()=>{const e=$('err');if(e)e.textContent='This recording could not be played.'};
-  au.src=MEDIA+n+'.mp3';au.playbackRate=1;au.onended=end;au.ontimeupdate=prog||null;au.play().catch(()=>{})}
+  au.src=src(n);au.playbackRate=1;au.onended=end;au.ontimeupdate=prog||null;au.play().catch(()=>{})}
 const on=(sel,f)=>app.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));
 /* menus */
 function home(){quiet();run=null;const n=t=>DATA.filter(s=>task(s)==t).length;
   show(`<main class="menu"><h1>Listening</h1><p class="mut" style="margin:0 0 20px">${DATA.length} tests</p>
   <button class="big next" id="pr">Practice<small>Choose a task, then choose a test</small></button>
   <button class="big" id="ex">Exam<small>Tasks 1, 2 and 3 in a row, chosen for you. 19 questions, about 20 minutes</small></button>
-  <button class="card" id="dl"><span><b>Audio on this phone</b><small>${need().length?`${have2()} of ${BOOK.packs.length} packs. Download the rest to practise offline.`:'All downloaded. Works offline.'}</small></span></button><h2 style="margin-top:26px">Tasks</h2>${taskCards()}</main>`);
-  $('pr').onclick=tasks;$('ex').onclick=exam;$('dl').onclick=downloads;on('[data-t]',b=>list(+b.dataset.t))}
+  <button class="card" id="dl"><span><b>Audio on this phone</b><small>${need().length?`${have2()} of ${BOOK.packs.length} packs. Download the rest to practise offline.`:'All downloaded. Works offline.'}</small></span></button><button class="card" id="ht"><span><b>How to take notes</b><small>Two columns, symbols and what to write</small></span></button><h2 style="margin-top:26px">Tasks</h2>${taskCards()}</main>`);
+  $('pr').onclick=tasks;$('ex').onclick=exam;$('dl').onclick=downloads;$('ht').onclick=()=>howto(home,'Menu');on('[data-t]',b=>list(+b.dataset.t))}
 const need=()=>BOOK.packs.filter(p=>!have.has(p.f)),have2=()=>BOOK.packs.length-need().length;
 function downloads(){quiet();run=null;const n=need();
   show(`<div class="top"><b>Audio on this phone</b><button id="hm">Menu</button></div><main class="menu"><p style="margin:0 0 14px">Download on Wi-Fi once. After that, the tests work without internet.</p>
@@ -87,7 +91,7 @@ function downloads(){quiet();run=null;const n=need();
 let screenDl=false;
 function get(ps){fail='';msg='';ps.forEach(p=>{if(!queue.includes(p.f)){queue.push(p.f);if(N)N.install(p.f,p.sha)}});downloads()}
 window.onNative=(job,state,val)=>{
-  if(job=='data'){if(state=='done'){const n=DATA.length;load();scan();msg=DATA.length>n?`New tests added: ${DATA.length-n}. Download their audio below.`:'You have the newest tests.'}else{msg='';fail='Could not check. Is the phone online?'}if(screenDl)downloads();return}
+  if(job=='data'){if(auto){auto=false;if(state=='done'&&!run&&app.querySelector('#pr')){load();scan();home()}return}if(state=='done'){const n=DATA.length;load();scan();msg=DATA.length>n?`New tests added: ${DATA.length-n}. Download their audio below.`:'You have the newest tests.'}else{msg='';fail='Could not check. Is the phone online?'}if(screenDl)downloads();return}
   if(state=='at'){const i=BOOK.packs.findIndex(p=>p.f==job),e=$('p'+i);if(e&&screenDl)e.textContent=`Downloading, ${Math.floor(100*val/BOOK.packs[i].size)}%`;return}
   queue=queue.filter(f=>f!=job);scan();if(state=='failed')fail='A download did not finish. Check the internet and try again.';if(screenDl)downloads()};
 const taskCards=()=>[1,2,3,4,5,6].map(t=>{const a=DATA.filter(s=>task(s)==t),d=a.filter(s=>last(s.id)).length;return`<button class="card" data-t="${t}" ${a.length?'':'disabled'}><span><b>Task ${t}: ${T[t].n}</b><small>${a.length?`${a.length} tests, ${d} done`:'Not added yet'}</small></span></button>`}).join('');
@@ -128,23 +132,39 @@ function summary(r){quiet();const g=r.sets.map((s,k)=>right(s,r.ans[k])),m=r.set
   show(`<div class="top"><b>Exam result</b><button id="hm">Menu</button></div><main><p class="score">${sum(g)}/${sum(m)}</p><p class="mut" style="margin:0 0 18px">Open a task to see your answers and the traps.</p>${r.sets.map((s,k)=>`<button class="card" data-k="${k}"><span><b>Task ${task(s)}: ${esc(s.title)}</b><small>${T[task(s)].n}</small></span><b class="sc" style="flex:none">${g[k]}/${m[k]}</b></button>`).join('')}</main>`,home);
   $('hm').onclick=home;on('[data-k]',b=>result(r.sets[+b.dataset.k],r.ans[+b.dataset.k],()=>summary(r),'Exam result'))}
 function result(s,ans,bk,label){quiet();let n=0;const m=s.secs.length;
-  show(`<div class="top"><b>${esc(s.title)}</b><button id="hm">${label}</button></div><main><p class="score">${right(s,ans)}/${ans.length}</p><p class="mut" style="margin:0 0 14px">Tap any line in the conversation to hear it again.</p><p id="err"></p>
+  show(`<div class="top"><b>${esc(s.title)}</b><button id="hm">${label}</button></div><main><p class="score">${right(s,ans)}/${ans.length}</p><div class="row" style="margin:12px 0 6px">${s.notes?'<button id="nt">Sample notes</button>':''}<button id="tx">Conversation text</button></div><p id="err" class="warn"></p>
   ${s.secs.map((c,i)=>`${m>1?`<h2 style="margin:22px 0 8px">Section ${i+1}</h2>`:''}${c.qs.map(q=>{const k=n++,y=ans[k],bad=y!=null&&y!==q.a,w=q.w||[];
     const others=q.o.map((o,z)=>z!=q.a&&z!==y&&w[z]?`<div class="a">${esc(o)}<div class="fa trap">${fa(w[z])}</div></div>`:'').join('');
     return`<div class="q"><h3>${k+1}. ${esc(q.q)}</h3>${bad?`<div class="a w"><em>Your answer</em>${esc(q.o[y])}</div>${w[y]?`<div class="fa trap"><b>تله:</b> ${fa(w[y])}</div>`:''}`:''}<div class="a r"><em>${y===q.a?'Your answer, correct':'Correct'}</em>${esc(q.o[q.a])}</div>${y==null?'<p class="mut">You did not answer this one.</p>':''}<div class="fa">${fa(q.x)}</div>${others?`<details><summary>Why the other options are wrong</summary>${others}</details>`:''}<button data-e="${i},${q.e}" style="width:100%">Hear where the answer is</button></div>`}).join('')}
-  <details><summary>Conversation text</summary>${c.lines.map((l,z)=>`<button class="ln" id="l${i}_${z}" data-l="${i},${z}"><b>${esc(s.names[l[0]])}</b>${esc(l[1])}</button>`).join('')}</details>`).join('')}
+  <details><summary>Conversation text</summary>${lines(s,c,i)}</details>`).join('')}
   <div class="stick row"><button id="sp"></button><button id="st">Stop</button><button id="ag">Try again</button></div></main>`,bk);
-  $('hm').onclick=bk;$('ag').onclick=()=>begin([s],false);const sp=()=>$('sp').textContent='Speed '+speed+'×';sp();
+  const re=()=>result(s,ans,bk,label);if($('nt'))$('nt').onclick=()=>notes(s,re);$('tx').onclick=()=>transcript(s,re);$('hm').onclick=bk;$('ag').onclick=()=>begin([s],false);const sp=()=>$('sp').textContent='Speed '+speed+'×';sp();
   $('sp').onclick=()=>{speed=speed==1?.8:speed==.8?1.2:1;au.playbackRate=speed;sp()};$('st').onclick=()=>au.pause();
-  let cur=-1,stopAt=1e9;
-  const from=(i,a,b)=>{const L=s.secs[i].lines,src=MEDIA+s.id+'_'+i+'.mp3',t0=Math.max(0,L[a][2]-.05);stopAt=b==null?1e9:L[b][3]+.1;
-    const st=()=>{au.currentTime=t0;au.playbackRate=speed;au.play().catch(()=>{})};au.pause();au.onended=null;
-    au.ontimeupdate=()=>{if(au.currentTime>=stopAt){au.pause();return}app.querySelectorAll('.ln.on').forEach(e=>e.classList.remove('on'));const z=L.findIndex(l=>au.currentTime<l[3]);if(z>=0)$('l'+i+'_'+z).classList.add('on')};
-    if(cur!==i||!au.src.endsWith(s.id+'_'+i+'.mp3')){cur=i;au.src=src;au.onloadedmetadata=()=>{au.onloadedmetadata=null;st()};au.load()}else st()};
+  const from=player(s);
   on('[data-e]',b=>{const[i,e]=b.dataset.e.split(',').map(Number);app.querySelectorAll('.ev').forEach(x=>x.classList.remove('ev'));$('l'+i+'_'+e).classList.add('ev');from(i,Math.max(0,e-1),e)});
   on('[data-l]',b=>{const[i,z]=b.dataset.l.split(',').map(Number);from(i,z,null)})}
+function player(s){let cur=-1,stopAt=1e9;return(i,a,b)=>{const L=s.secs[i].lines,f=s.id+'_'+i,t0=a==null?0:Math.max(0,L[a][2]-.05);stopAt=b==null?1e9:L[b][3]+.1;
+    const st=()=>{au.currentTime=t0;au.playbackRate=speed;au.play().catch(()=>{})};au.pause();au.onended=null;
+    au.onerror=()=>{const e=$('err');if(e)e.textContent='This recording could not be played.'};
+    au.ontimeupdate=()=>{if(au.currentTime>=stopAt){au.pause();return}app.querySelectorAll('.ln.on').forEach(e=>e.classList.remove('on'));const z=L.findIndex(l=>au.currentTime<l[3]),e=z>=0&&$('l'+i+'_'+z);if(e)e.classList.add('on')};
+    if(cur!==i||!au.src.endsWith(f+'.mp3')){cur=i;au.src=src(f);au.onloadedmetadata=()=>{au.onloadedmetadata=null;st()};au.load()}else st()}}
+const lines=(s,c,i)=>c.lines.map((l,z)=>`<button class="ln" id="l${i}_${z}" data-l="${i},${z}"><b>${esc(s.names[l[0]])}</b>${esc(l[1])}</button>`).join('');
+const part=(s,i)=>s.secs.length>1?`Section ${i+1}`:'Conversation';
+function transcript(s,bk){quiet();show(`<div class="top"><b>Conversation text</b><button id="hm">Result</button></div><main><h2>${esc(s.title)}</h2><p class="mut" style="margin:0">Tap a line to hear it from there.</p><p id="err" class="warn"></p>${s.secs.map((c,i)=>`<h2 style="margin:20px 0 8px">${part(s,i)}</h2>${lines(s,c,i)}`).join('')}<div class="stick row"><button id="st">Stop</button></div></main>`,bk);
+  const from=player(s);$('hm').onclick=bk;$('st').onclick=()=>au.pause();on('[data-l]',b=>{const[i,z]=b.dataset.l.split(',').map(Number);from(i,z,null)})}
+function notes(s,bk){quiet();const nm=w=>s.who?esc(s.names[s.who.indexOf(w)]):'';
+  show(`<div class="top"><b>Sample notes</b><button id="hm">Result</button></div><main><h2>${esc(s.title)}</h2><div class="fa" style="margin-top:0">خط‌های زرد جواب یکی از سؤال‌ها هستن. اول خودت با صدا نوت بردار، بعد با این مقایسه کن.</div><button id="how" style="width:100%">How to take notes</button><p id="err" class="warn"></p>
+  ${s.notes.map((n,i)=>`<div class="nh"><h2>${part(s,i)}</h2><button data-n="${i}">Play</button></div><div class="nt">${['M','W'].map(w=>`<div><b>${w}<small>${nm(w)}</small></b>${n.filter(x=>x[0]==w).map(x=>`<p${x[2]?' class="k"':''}>${esc(x[1])}${x[2]?`<i>Q${x[2]}</i>`:''}</p>`).join('')}</div>`).join('')}</div>`).join('')}
+  <div class="stick row"><button id="st">Stop</button></div></main>`,bk);
+  const from=player(s);$('hm').onclick=bk;$('st').onclick=()=>au.pause();$('how').onclick=()=>howto(()=>notes(s,bk),'Back');on('[data-n]',b=>from(+b.dataset.n,null,null))}
+function howto(bk,label){quiet();const G=[['✗','رد شد یا غلط بود','refund ✗'],['★','تصمیم آخر','keep blue till then ★'],['→','نتیجه، بعدش، یا رفتن به','old → nephew'],['?','مطمئن نیست','diff batch?'],['b/c','چون','free b/c trouble'],['w/','با','school bus w/ kids'],['till','تا','OK till cut'],['wk, hr, min','هفته، ساعت، دقیقه','5–6 wk'],['a.m., tmrw','صبح، فردا','tmrw 9'],['L, R','چپ، راست','bridge → L'],['$, #, x4','پول، شماره، تعداد','guests x4']];
+  show(`<div class="top"><b>How to take notes</b><button id="hm">${label}</button></div><main>
+  <h2>Before the audio starts</h2><div class="fa">کاغذ رو با یه خط عمودی نصف کن. بالای یه طرف بنویس M (مرد) و بالای اون یکی W (زن). تو تسک ۱ بعد از هر بخش یه خط افقی بکش.</div>
+  <h2>While you listen</h2><div class="fa">از بالا به پایین بنویس، چون سؤال‌ها تقریباً به ترتیب صدا میان.</div><div class="fa">جمله کامل ننویس. دو تا پنج کلمه بسه. فقط باید یادت بیاره.</div><div class="fa">این‌ها رو حتماً بنویس: مشکل چیه، هر پیشنهاد و اینکه قبول شد یا نه، عدد و ساعت و قیمت، دلیل‌ها، و قدم بعدی.</div><div class="fa">وقتی کسی حرفش رو عوض می‌کنه <bdi dir="ltr">(actually, no, wait, but)</bdi> قبلی رو خط بزن و جدید رو بنویس. تله‌ها بیشتر همین‌جان.</div><div class="fa">کلمه‌ای رو نفهمیدی؟ ولش کن و ادامه بده. اگه گیر کنی، جمله بعدی رو هم از دست میدی.</div>
+  <h2 style="margin-top:20px">Symbols</h2><div class="sy">${G.map(g=>`<div><b>${esc(g[0])}</b><span dir="rtl">${g[1]}</span><em>${esc(g[2])}</em></div>`).join('')}</div>
+  <h2 style="margin-top:20px">How to practise</h2><div class="fa">۱. تست رو با کاغذ و خودکار بزن. ۲. تو صفحه نتیجه «Sample notes» رو باز کن و ببین کدوم خط زرد رو ننوشته بودی. ۳. همون بخش رو با «Play» دوباره گوش کن و از اول نوت بردار.</div></main>`,bk);$('hm').onclick=bk}
 window.appPause=()=>{if(run){if(!$('dlg'))leave()}else au.pause()};
 window.appBack=()=>{if($('dlg')){$('stay').click();return true}if(back){back();return true}return false};
-home();
+home();if(N){auto=true;N.refresh()}
 }
 </script></body></html>

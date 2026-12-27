@@ -1,0 +1,29 @@
+name: Publish tests
+# After a change in tests/, rebuilds data.json and the audio packs on the `packs` branch, which the app reads.
+on:
+  push:
+    branches: [main]
+    paths: ['tests/**', 'pack.py', '.github/workflows/publish.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: packs, path: out }
+      - run: python3 pack.py
+      - name: Push if anything changed
+        run: |
+          same=$(python3 -c "
+          import json
+          a, b = (json.load(open(p)) for p in ('dist/data.json', 'out/data.json'))
+          a.pop('v'); b.pop('v'); print(a == b)")
+          if [ "$same" = True ]; then echo "Nothing to publish"; exit 0; fi
+          rm -f out/*.zip out/data.json && cp dist/* out/
+          cd out && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Publish ${GITHUB_SHA::7}"
+          git push

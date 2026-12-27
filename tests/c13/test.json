@@ -1,0 +1,270 @@
+{
+ "id": "c13",
+ "task": 3,
+ "hard": 1,
+ "title": "Changing trains",
+ "intro": "You will hear a conversation between a woman who works at a train station and a man who is travelling with luggage.",
+ "names": [
+  "Station agent",
+  "Traveller"
+ ],
+ "secs": [
+  {
+   "dur": 121.8,
+   "lines": [
+    [
+     0,
+     "Next, please. Where are you headed?",
+     0.4,
+     2.17
+    ],
+    [
+     1,
+     "Port Ellis. I've got a ticket, but it says change at Dunmore, and I've never been there. I've got nine minutes between trains, and two suitcases, and I'm a bit worried.",
+     2.42,
+     11.42
+    ],
+    [
+     0,
+     "Nine's tight, but people do it every day. The trick's in where you sit. What's your seat?",
+     11.69,
+     16.32
+    ],
+    [
+     1,
+     "Car two.",
+     16.49,
+     17.58
+    ],
+    [
+     0,
+     "Ask to move to car seven. When you pull into Dunmore, seven stops right beside the elevator. If you're in two, you've got the whole length of the platform to walk.",
+     17.7,
+     26.87
+    ],
+    [
+     1,
+     "Can I just change it?",
+     27.04,
+     28.96
+    ],
+    [
+     0,
+     "I'll do it now. There. Car seven, seat twelve. So, you'll come in on platform one. Take the elevator up, not down. Down's the parking garage.",
+     29.17,
+     37.49
+    ],
+    [
+     1,
+     "Up. And then across?",
+     37.71,
+     39.44
+    ],
+    [
+     0,
+     "Across the bridge, and you want platform four. The screen'll say platform three. Don't believe it. They split the train in half, and the front part goes to Port Ellis. The back part goes to Granby.",
+     39.69,
+     51.1
+    ],
+    [
+     1,
+     "So I could get on the right train, and end up in the wrong town.",
+     51.23,
+     55.03
+    ],
+    [
+     0,
+     "It happens every week. Platform four, front half. If there's a bicycle painted on the door, you're in the back, and you need to keep walking.",
+     55.1,
+     62.48
+    ],
+    [
+     1,
+     "No bicycle. And what if my first train's late?",
+     62.76,
+     66.02
+    ],
+    [
+     0,
+     "If it's less than five minutes, they'll hold the other one. More than that, they won't. There's another at six forty, but it's a bus.",
+     66.22,
+     72.94
+    ],
+    [
+     1,
+     "A bus?",
+     73.2,
+     73.98
+    ],
+    [
+     0,
+     "It takes you to the same place. It's an hour longer, and it's got no toilet. I wouldn't.",
+     74.25,
+     78.98
+    ],
+    [
+     1,
+     "Is there anything I can do?",
+     79.17,
+     81.45
+    ],
+    [
+     0,
+     "Tell the conductor on the first train, as soon as you sit down. If they know there's somebody making the connection, they'll radio ahead. If nobody says anything, they don't know you exist.",
+     81.58,
+     92.06
+    ],
+    [
+     1,
+     "That's good to know. Is there somebody who can help me with these bags?",
+     92.21,
+     96.26
+    ],
+    [
+     0,
+     "Not at Dunmore. But you could check the big one here, and pick it up at Port Ellis. It's twelve dollars. It goes on the later train, so you'd get it tomorrow morning.",
+     96.39,
+     105.48
+    ],
+    [
+     1,
+     "It's got my suit in it. I need it tonight.",
+     105.57,
+     108.45
+    ],
+    [
+     0,
+     "Then I'd take the suit out, and carry it. You can use that bench.",
+     108.66,
+     111.94
+    ],
+    [
+     1,
+     "You know, that's not a bad idea. I don't need the books until Monday.",
+     112.07,
+     116.14
+    ],
+    [
+     0,
+     "Go ahead. I'll hold your place. You've got twenty-five minutes, and it leaves from right behind you.",
+     116.43,
+     121.72
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the woman change the man's seat?",
+     "o": [
+      "He will be closer to the elevator.",
+      "His old seat was already taken",
+      "He will be nearer the conductor",
+      "His suitcases would not fit"
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "واگن هفت کنار آسانسور می‌ایسته.",
+     "w": [
+      "",
+      "گفته نشد",
+      "گفته نشد",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "Where should the man go to board his second train?",
+     "o": [
+      "Platform one, across the bridge",
+      "Platform four, the front half",
+      "Platform four, the back half",
+      "Platform three, as the screen says"
+     ],
+     "a": 1,
+     "e": 10,
+     "x": "صفحه میگه سه، ولی باید چهار، نیمه جلویی.",
+     "w": [
+      "یک سکوییه که بهش می‌رسه",
+      "",
+      "عقب میره Granby",
+      "گفت حرف صفحه رو باور نکن"
+     ]
+    },
+    {
+     "q": "What does a bicycle on the door mean?",
+     "o": [
+      "That car stops closest to the bridge and elevator",
+      "There is extra space for luggage",
+      "That part of the train goes to a different town.",
+      "The train is about to be split"
+     ],
+     "a": 2,
+     "e": 10,
+     "x": "دوچرخه یعنی نیمه عقب، که میره Granby.",
+     "w": [
+      "گفته نشد",
+      "منطقیه، ولی گفته نشد",
+      "",
+      "تقسیم همیشه هست، دوچرخه نشونه نیمه عقبه"
+     ]
+    },
+    {
+     "q": "What does the woman suggest the man do on the first train?",
+     "o": [
+      "Ask for the time of the next bus",
+      "Call the station at Dunmore",
+      "Stand near the door before Dunmore",
+      "Tell a staff member about his connection"
+     ],
+     "a": 3,
+     "e": 16,
+     "x": "اگه بدونن کسی قراره عوض کنه، خبر میدن.",
+     "w": [
+      "توصیه نکرد",
+      "مأمور خودش بی‌سیم می‌زنه",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "What is the disadvantage of checking the large suitcase?",
+     "o": [
+      "It would cost more than his ticket",
+      "It would have to be picked up at Dunmore",
+      "It would be sent to Granby",
+      "It would arrive the following day."
+     ],
+     "a": 3,
+     "e": 18,
+     "x": "با قطار بعدی میره و فردا صبح می‌رسه.",
+     "w": [
+      "دوازده دلار",
+      "Port Ellis تحویل می‌گیره",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "What will the man probably do now?",
+     "o": [
+      "Buy a ticket for the bus",
+      "Take something out of his suitcase",
+      "Carry both suitcases to the platform",
+      "Read his books on the bench"
+     ],
+     "a": 1,
+     "e": 20,
+     "x": "کت‌شلوار رو درمیاره و چمدون کتاب‌ها رو تحویل میده.",
+     "w": [
+      "گفت من بودم نمی‌رفتم",
+      "",
+      "نظرش عوض شد",
+      "نیمکت برای باز کردن چمدونه"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

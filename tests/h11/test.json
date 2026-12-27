@@ -1,0 +1,440 @@
+{
+ "id": "h11",
+ "task": 1,
+ "hard": 1,
+ "title": "A leaking ceiling",
+ "intro": "You will hear a conversation between a woman and a man in a hardware store. The man has a problem at home.",
+ "names": [
+  "Employee",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 73.1,
+   "lines": [
+    [
+     0,
+     "Hi there. You've got the look of someone with a problem.",
+     0.4,
+     3.66
+    ],
+    [
+     1,
+     "Is it that obvious? I need paint. There's a brown stain on my bathroom ceiling, about the size of a dinner plate, and I've got people coming on Saturday.",
+     3.78,
+     13.84
+    ],
+    [
+     0,
+     "I can sell you paint. But can I ask what's causing it?",
+     13.95,
+     17.26
+    ],
+    [
+     1,
+     "Well, that's the thing. I figured it was the roof, so I had a fellow go up there last week. He couldn't find anything. He charged me eighty dollars to tell me that my roof's in beautiful shape.",
+     17.42,
+     29.47
+    ],
+    [
+     0,
+     "Is there a bathroom above that one?",
+     29.73,
+     32.18
+    ],
+    [
+     1,
+     "No, it's the top floor. There's only the attic.",
+     32.36,
+     35.43
+    ],
+    [
+     0,
+     "And does it get worse when it rains?",
+     35.65,
+     37.96
+    ],
+    [
+     1,
+     "You know, I'd have said yes. But it hasn't rained in ten days, and this morning, it was wet again.",
+     38.25,
+     44.22
+    ],
+    [
+     0,
+     "Then I don't think it's the roof, either. Do you have a fan in that bathroom?",
+     44.33,
+     48.28
+    ],
+    [
+     1,
+     "I put one in at Christmas. I was quite proud of it. It took me a whole weekend.",
+     48.33,
+     53.47
+    ],
+    [
+     0,
+     "And where does the air go?",
+     53.61,
+     55.64
+    ],
+    [
+     1,
+     "What do you mean, where does it go? It goes up.",
+     55.75,
+     58.31
+    ],
+    [
+     0,
+     "Up into the attic?",
+     58.38,
+     60.12
+    ],
+    [
+     1,
+     "Oh. It's supposed to go outside, isn't it?",
+     60.3,
+     62.84
+    ],
+    [
+     0,
+     "It is. You've been sending all that steam into a cold attic for months. It hits the wood, turns back into water, and drips down onto your ceiling. You haven't got a leak. You've got weather.",
+     63.1,
+     72.91
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why did the man come to the store?",
+     "o": [
+      "To complain about a fan he bought there",
+      "To buy new plates for a dinner on Saturday",
+      "To cover up a mark before guests arrive",
+      "To find someone to repair his roof"
+     ],
+     "a": 2,
+     "e": 1,
+     "x": "رنگ می‌خواد که لکه رو قبل از اومدن مهمون‌ها بپوشونه.",
+     "w": [
+      "فن رو خودش نصب کرده، شکایتی نداره",
+      "«dinner plate» فقط اندازه لکه رو میگه",
+      "",
+      "قبلاً یکی رفته بالا و سقف سالم بوده"
+     ]
+    },
+    {
+     "q": "What does the man imply about the roofer?",
+     "o": [
+      "He did a beautiful job on the roof",
+      "He caused the stain on the ceiling",
+      "He should come back when it rains",
+      "His visit was a waste of money."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "با کنایه میگه ۸۰ دلار گرفت که بگه سقفت خیلی هم خوبه.",
+     "w": [
+      "«beautiful shape» وضع سقفه، کاری انجام نداد",
+      "لکه از قبل بود",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "What is the real cause of the problem?",
+     "o": [
+      "Moist air is trapped above the room.",
+      "The pipes in the attic are leaking",
+      "The weather has been colder than usual",
+      "Rain is getting in through the attic"
+     ],
+     "a": 0,
+     "e": 14,
+     "x": "بخار حموم به جای بیرون میره زیر شیروونی و آب میشه.",
+     "w": [
+      "",
+      "گفت «You haven't got a leak»",
+      "«weather» شوخیه، یعنی بخار تو اتاقک",
+      "ده روزه بارون نیومده و باز خیس بوده"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 72.6,
+   "lines": [
+    [
+     1,
+     "I feel like an idiot. So what do I do? Take the fan out?",
+     0.4,
+     4.37
+    ],
+    [
+     0,
+     "No, the fan's fine. It just needs somewhere to blow. You run a hose from the top of the fan to the outside of the house.",
+     4.56,
+     11.13
+    ],
+    [
+     1,
+     "Through the roof? I'm not cutting a hole in the one thing that works.",
+     11.27,
+     15.29
+    ],
+    [
+     0,
+     "You don't have to. Most people go out through the side wall. It's a ten-centimetre hole, and there's a cover with a little flap, so the birds don't move in.",
+     15.53,
+     23.29
+    ],
+    [
+     1,
+     "And is that something I can do, or do I need somebody?",
+     23.44,
+     26.96
+    ],
+    [
+     0,
+     "You put in a fan. You're most of the way there. The only awkward bit is lying on your stomach in the attic. You want the kind of hose that's already wrapped, by the way. If you buy the plain one, the steam will turn to water inside the hose, and you'll be right back here.",
+     27.15,
+     39.7
+    ],
+    [
+     1,
+     "Wrapped. Okay. How much is that?",
+     39.78,
+     41.8
+    ],
+    [
+     0,
+     "It's thirty-eight for three metres. The plain one's fourteen, and I can see you looking at it.",
+     42.06,
+     47.2
+    ],
+    [
+     1,
+     "I was only looking.",
+     47.36,
+     48.85
+    ],
+    [
+     0,
+     "How far is the fan from the wall?",
+     49.1,
+     51.66
+    ],
+    [
+     1,
+     "Two metres, maybe. Two and a half.",
+     51.76,
+     54.07
+    ],
+    [
+     0,
+     "Then one's enough. Keep it as straight as you can, and don't leave any extra lying around in loops. Water collects in the low spots.",
+     54.17,
+     61.21
+    ],
+    [
+     1,
+     "And the drill? I haven't got anything that'll make a hole that size.",
+     61.29,
+     65.19
+    ],
+    [
+     0,
+     "You can rent one from us. It's twenty-two for half a day. Don't buy it. You'll use it once, and then you'll trip over it for the rest of your life.",
+     65.31,
+     72.37
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Where will the hose most likely go?",
+     "o": [
+      "Through a wall of the house",
+      "Down into the bathroom",
+      "Through the roof",
+      "Around the inside of the attic"
+     ],
+     "a": 0,
+     "e": 3,
+     "x": "از دیوار کناری، با درپوشی که پرنده نیاد تو.",
+     "w": [
+      "",
+      "از بالای فن به بیرون میره",
+      "نمی‌خواد سقف سالم رو سوراخ کنه",
+      "گفت حلقه نکن، صاف باشه"
+     ]
+    },
+    {
+     "q": "Why does the woman recommend the more expensive hose?",
+     "o": [
+      "It is longer than the cheaper one",
+      "It will keep the problem from returning.",
+      "It comes with a cover for the birds",
+      "It is easier to bend around corners"
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "شلنگ ساده باعث میشه بخار دوباره آب بشه و برگردی همین‌جا.",
+     "w": [
+      "سه متر، تفاوت طول مطرح نشد",
+      "",
+      "درپوش جداست",
+      "گفت صاف بمونه"
+     ]
+    },
+    {
+     "q": "What does the woman say about the drill?",
+     "o": [
+      "It costs $22 to buy",
+      "It is dangerous for beginners",
+      "It is not worth owning one.",
+      "It will take a whole day to use"
+     ],
+     "a": 2,
+     "e": 13,
+     "x": "یک بار لازم میشه، بعد فقط جا می‌گیره.",
+     "w": [
+      "۲۲ دلار کرایه نصف روزه",
+      "گفت از پسش برمیای",
+      "",
+      "نصف روز کرایه‌ست"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 75.5,
+   "lines": [
+    [
+     1,
+     "So that's the hose, the cover, and the drill. And I still need paint.",
+     0.4,
+     4.45
+    ],
+    [
+     0,
+     "You do, but not today. If you paint it now, you'll seal the water in, and it'll bubble by Sunday. It has to be bone dry.",
+     4.66,
+     11.42
+    ],
+    [
+     1,
+     "How long is that going to take? I've got fourteen people coming.",
+     11.66,
+     15.71
+    ],
+    [
+     0,
+     "Once the hose is in, give it four or five days with the door open.",
+     16.0,
+     20.05
+    ],
+    [
+     1,
+     "Today's Tuesday. That takes me past the party.",
+     20.2,
+     23.25
+    ],
+    [
+     0,
+     "Then live with it for now. Honestly, who looks up in a bathroom?",
+     23.54,
+     27.4
+    ],
+    [
+     1,
+     "You haven't met my sister. She'll be up there with a flashlight.",
+     27.65,
+     31.17
+    ],
+    [
+     0,
+     "Then tell her the truth. Say that you found the problem, and you're letting it dry. That's more than most people can say.",
+     31.25,
+     37.5
+    ],
+    [
+     1,
+     "I suppose it does sound better than it looks. And when I do paint it, do I just use ordinary white?",
+     37.61,
+     43.88
+    ],
+    [
+     0,
+     "No, and I'm glad you asked. A water stain comes right through ordinary paint. You could put on six coats. You need one coat of this, from the blue can, and then your white on top.",
+     44.17,
+     53.75
+    ],
+    [
+     1,
+     "I'd have been up there all night. All right, I'll take the blue one now, so I don't forget.",
+     54.03,
+     59.18
+    ],
+    [
+     0,
+     "I'd leave it, to be honest. It's on sale from the first. It'll be nine dollars less, and you can't use it before then, anyway.",
+     59.32,
+     66.1
+    ],
+    [
+     1,
+     "You're a terrible saleswoman. I came in here with two hundred dollars, and you won't let me spend it.",
+     66.33,
+     72.09
+    ],
+    [
+     0,
+     "Come back in the spring. I'll sell you a barbecue.",
+     72.26,
+     75.44
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why shouldn't the man paint the ceiling right away?",
+     "o": [
+      "The work would take six days",
+      "The surface is still damp.",
+      "The right paint is not in stock",
+      "The paint would smell during the party"
+     ],
+     "a": 1,
+     "e": 1,
+     "x": "آب زیر رنگ حبس میشه و باد می‌کنه.",
+     "w": [
+      "شش لایه گفت، نه شش روز",
+      "",
+      "رنگ هست، قوطی آبی",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "What will the man most likely buy today?",
+     "o": [
+      "Nothing until the first of the month",
+      "A can of special paint and some white",
+      "A drill and a barbecue",
+      "Only the things he needs for the fan"
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "شلنگ و درپوش رو می‌خره و مته رو کرایه می‌کنه. رنگ بمونه برای بعد.",
+     "w": [
+      "شلنگ و درپوش رو الان لازم داره",
+      "رنگ آبی از اول ماه حراج میشه",
+      "مته کرایه‌ایه، باربیکیو شوخی",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

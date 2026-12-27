@@ -1,0 +1,252 @@
+{
+ "id": "b12",
+ "task": 2,
+ "hard": 1,
+ "title": "Meeting at the market",
+ "intro": "You will hear a conversation between a man and a woman who work together. They are making plans for lunch.",
+ "names": [
+  "Raj",
+  "Holly"
+ ],
+ "secs": [
+  {
+   "dur": 93.6,
+   "lines": [
+    [
+     0,
+     "Holly, are you still coming on Friday? To the night market place? The one with the dumplings?",
+     0.4,
+     4.88
+    ],
+    [
+     1,
+     "It's lunch, Raj. Why would we go to a night market at lunch?",
+     5.0,
+     8.65
+    ],
+    [
+     0,
+     "That's just what it's called. They open at eleven.",
+     8.74,
+     11.34
+    ],
+    [
+     1,
+     "Oh! Then, yes. But I'm coming from the dentist, so I'll meet you there. How do I get to it?",
+     11.56,
+     16.4
+    ],
+    [
+     0,
+     "Where's your dentist?",
+     16.62,
+     17.97
+    ],
+    [
+     1,
+     "It's at Main and Seventh, above the shoe store.",
+     18.06,
+     21.05
+    ],
+    [
+     0,
+     "Okay, so you'll come out on Main. Walk downhill, toward the water. You'll pass a big theatre, and then there's a little street on your right. It doesn't look like a street. It looks like somebody's driveway.",
+     21.24,
+     30.37
+    ],
+    [
+     1,
+     "What's it called?",
+     30.43,
+     31.95
+    ],
+    [
+     0,
+     "Something with a bird in it. Swan Lane? No. Heron. Heron Lane.",
+     32.07,
+     35.18
+    ],
+    [
+     1,
+     "Heron Lane, on the right, after the theatre.",
+     35.26,
+     38.16
+    ],
+    [
+     0,
+     "Go all the way through, and you'll come out at a parking lot. You'll think it's the back of a garage, and it is. The door's beside the garage, and it hasn't got a sign.",
+     38.43,
+     46.2
+    ],
+    [
+     1,
+     "Raj, is this a restaurant, or are you selling me something?",
+     46.26,
+     49.89
+    ],
+    [
+     0,
+     "Trust me. There's usually a line, so you can't miss it. If there's no line, they're closed.",
+     50.1,
+     54.3
+    ],
+    [
+     1,
+     "How long's the line? I've got a call with Denver at one thirty.",
+     54.53,
+     58.28
+    ],
+    [
+     0,
+     "It moves fast, but let's say eleven forty-five. By noon, you'll be standing there for half an hour.",
+     58.48,
+     63.6
+    ],
+    [
+     1,
+     "I won't be out of the dentist before twenty to twelve. And I can't walk that in five minutes, can I?",
+     63.71,
+     69.3
+    ],
+    [
+     0,
+     "It's more like ten. Don't worry. I'll go early, and stand in line for both of us. What do you want?",
+     69.36,
+     73.95
+    ],
+    [
+     1,
+     "You choose. Nothing too hot, though. I'll only have half a mouth.",
+     74.16,
+     77.71
+    ],
+    [
+     0,
+     "Then you'd better have the soup ones. You just sort of drink them.",
+     77.85,
+     80.73
+    ],
+    [
+     1,
+     "Perfect. And let me pay. You paid last time.",
+     80.83,
+     83.79
+    ],
+    [
+     0,
+     "You can try. They only take cash.",
+     83.91,
+     86.02
+    ],
+    [
+     1,
+     "Do they? I haven't had cash in my pocket since 2020.",
+     86.22,
+     90.15
+    ],
+    [
+     0,
+     "Then you're paying next time. That's what you said last time, too.",
+     90.36,
+     93.45
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What confuses the woman at first?",
+     "o": [
+      "The day that they are meeting",
+      "The type of food that is served",
+      "The name of the place",
+      "The time of the dentist appointment"
+     ],
+     "a": 2,
+     "e": 1,
+     "x": "اسمش «night market» هست، ولی از یازده صبح بازه.",
+     "w": [
+      "جمعه، مشکلی نیست",
+      "دامپلینگ، روشنه",
+      "",
+      "وقت دکترش رو خودش می‌دونه"
+     ]
+    },
+    {
+     "q": "What does the man say about Heron Lane?",
+     "o": [
+      "It is named after a swan",
+      "It does not look like a real street.",
+      "It comes just before the theatre",
+      "It is on the left side of Main"
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "شبیه ورودی پارکینگ خونه‌ست.",
+     "w": [
+      "اول گفت Swan، بعد تصحیح کرد",
+      "",
+      "بعد از تئاتره",
+      "سمت راست"
+     ]
+    },
+    {
+     "q": "How can people usually recognize the restaurant?",
+     "o": [
+      "By the smell of the soup",
+      "By the garage next to the theatre",
+      "By the sign above the door",
+      "By the people waiting outside"
+     ],
+     "a": 3,
+     "e": 12,
+     "x": "از صفی که جلوش هست.",
+     "w": [
+      "گفته نشد",
+      "گاراژ ته کوچه‌ست، نه کنار تئاتر",
+      "گفت تابلو نداره",
+      ""
+     ]
+    },
+    {
+     "q": "What will the man do on Friday?",
+     "o": [
+      "Wait in line before she arrives",
+      "Meet her at the dentist's",
+      "Bring lunch back to the office",
+      "Call Denver for her"
+     ],
+     "a": 0,
+     "e": 16,
+     "x": "زودتر میره تو صف.",
+     "w": [
+      "",
+      "خودش تنها پیاده میاد",
+      "همون‌جا می‌خورن",
+      "تماس Denver مال زنه"
+     ]
+    },
+    {
+     "q": "What does the man imply at the end?",
+     "o": [
+      "The woman often says that she will pay.",
+      "He will lend her some cash",
+      "He does not want to pay for lunch again",
+      "The woman paid the last time"
+     ],
+     "a": 0,
+     "e": 22,
+     "x": "یعنی هر دفعه میگه من میدم، ولی نمیشه.",
+     "w": [
+      "",
+      "گفته نشد",
+      "داره می‌پردازه، فقط شوخی می‌کنه",
+      "برعکس، مرد پول داد"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "b2",
+ "task": 2,
+ "hard": 1,
+ "title": "The hockey trip",
+ "intro": "You will hear a conversation between a woman and a man who help to run a children's hockey team.",
+ "names": [
+  "Doug",
+  "Carla"
+ ],
+ "secs": [
+  {
+   "dur": 97.8,
+   "lines": [
+    [
+     0,
+     "Carla, I've got the final numbers for Kelowna. Have you got a minute?",
+     0.4,
+     4.05
+    ],
+    [
+     1,
+     "As long as it's good news. I just finished counting forty-one hockey sticks.",
+     4.2,
+     8.51
+    ],
+    [
+     0,
+     "It's mixed. Sixteen of the eighteen kids are coming. The Hendry twins have a family thing. But we've got twenty-two parents, and I only booked nineteen rooms.",
+     8.79,
+     16.43
+    ],
+    [
+     1,
+     "How did we end up with more parents than children?",
+     16.5,
+     19.02
+    ],
+    [
+     0,
+     "Grandparents. Don't get me started. The hotel says they can find us two more rooms, but on a different floor, and they won't hold them past tomorrow.",
+     19.31,
+     26.15
+    ],
+    [
+     1,
+     "So we're one short. Well, Tim and I could stay with his brother. He's ten minutes from the rink, and he's been after us to visit since they redid the basement.",
+     26.36,
+     35.09
+    ],
+    [
+     0,
+     "Are you sure? You're the one with the first aid kit.",
+     35.32,
+     37.79
+    ],
+    [
+     1,
+     "I'll hand it over to Sanjay. He's an actual nurse. I just happen to own a lot of bandages.",
+     37.84,
+     43.71
+    ],
+    [
+     0,
+     "That would solve it. All right, the other thing is the bus. The company called, and they've raised the price. It's fuel, they say. It works out to about eleven dollars a family.",
+     43.94,
+     52.13
+    ],
+    [
+     1,
+     "That's not so bad. I thought you were going to say fifty.",
+     52.24,
+     55.23
+    ],
+    [
+     0,
+     "No, but I promised everybody in September that there wouldn't be any surprises. I feel like I'm going back on my word.",
+     55.35,
+     61.6
+    ],
+    [
+     1,
+     "Doug, nobody's going to hold you to eleven dollars. Haven't we still got the money from the bottle drive?",
+     61.78,
+     67.82
+    ],
+    [
+     0,
+     "I was saving that for new jerseys.",
+     68.11,
+     70.26
+    ],
+    [
+     1,
+     "The old ones will survive another season. They smell, but they'll survive. Use it for the bus, and don't even mention it.",
+     70.38,
+     77.63
+    ],
+    [
+     0,
+     "You don't think people should know?",
+     77.85,
+     79.58
+    ],
+    [
+     1,
+     "Fine, put it in the newsletter, down at the bottom. My point is, don't send out a separate email. If you make it sound like a big deal, it'll become one.",
+     79.67,
+     88.97
+    ],
+    [
+     0,
+     "That's fair. I'll do that tonight. Oh, and we leave at six, not seven. The coach wants them on the ice by noon.",
+     89.15,
+     94.46
+    ],
+    [
+     1,
+     "Six in the morning. Now that, you should put at the top.",
+     94.63,
+     97.66
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What problem do the speakers have with the hotel?",
+     "o": [
+      "There are not enough rooms for the group.",
+      "The hotel is too far from the rink",
+      "Some rooms cost more than expected",
+      "The rooms were booked for the wrong day"
+     ],
+     "a": 0,
+     "e": 2,
+     "x": "۲۲ والد و ۱۹ اتاق. دو تا اضافه پیدا شد، یکی هنوز کمه.",
+     "w": [
+      "",
+      "خونه برادر شوهرش ده دقیقه فاصله داره",
+      "گرون شدن مال اتوبوسه",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "How does the woman help with this problem?",
+     "o": [
+      "By asking Sanjay to give up his room",
+      "By sharing a room with a grandparent",
+      "By calling the hotel about another floor",
+      "By arranging to sleep somewhere else"
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "خودش و شوهرش پیش برادر شوهر می‌مونن.",
+     "w": [
+      "Sanjay فقط جعبه کمک‌های اولیه رو می‌گیره",
+      "پدربزرگ‌ها دلیل شلوغی‌ان",
+      "هتل خودش پیشنهاد داد",
+      ""
+     ]
+    },
+    {
+     "q": "Why is the man upset about the bus price?",
+     "o": [
+      "He has already spent the bottle drive money",
+      "He does not believe the company's reason",
+      "He had told people that costs would not change.",
+      "He thinks eleven dollars is far too much"
+     ],
+     "a": 2,
+     "e": 10,
+     "x": "«going back on my word» یعنی زیر قول زدن.",
+     "w": [
+      "هنوز نگه داشته بود",
+      "«they say» گفت، ولی ناراحتیش از قولشه",
+      "",
+      "خودش هم گفت «No»، مبلغ زیاد نیست"
+     ]
+    },
+    {
+     "q": "What does the woman suggest the man do with the news about the price?",
+     "o": [
+      "Mention it briefly with other information",
+      "Send an email to every family",
+      "Keep it completely secret",
+      "Put it at the beginning of the newsletter"
+     ],
+     "a": 0,
+     "e": 15,
+     "x": "نظرش رو عوض کرد: تو خبرنامه، پایین صفحه.",
+     "w": [
+      "",
+      "دقیقاً گفت ایمیل جدا نفرست",
+      "اول گفت نگو، ولی بعد کوتاه اومد: بذار تو خبرنامه",
+      "بالای خبرنامه مال ساعت حرکته، نه قیمت"
+     ]
+    },
+    {
+     "q": "What does the woman think parents will care about most?",
+     "o": [
+      "The coach's plans for the ice",
+      "The early departure",
+      "The condition of the jerseys",
+      "The change of buses"
+     ],
+     "a": 1,
+     "e": 17,
+     "x": "ساعت شش صبح! این رو باید بالای خبرنامه بذاره.",
+     "w": [
+      "دلیل زود رفتنه، نه نگرانی والدین",
+      "",
+      "گفت یه فصل دیگه دووم میارن",
+      "اتوبوس عوض نشده"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

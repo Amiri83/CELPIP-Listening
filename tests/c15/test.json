@@ -1,0 +1,270 @@
+{
+ "id": "c15",
+ "task": 3,
+ "hard": 1,
+ "title": "Hiring a photographer",
+ "intro": "You will hear a conversation between a woman who is a photographer and a man who is planning his wedding.",
+ "names": [
+  "Photographer",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 189.7,
+   "lines": [
+    [
+     0,
+     "Hi, Jason. Come in. Is it just you today?",
+     0.4,
+     4.45
+    ],
+    [
+     1,
+     "Just me. Alicia's at a cake tasting. We flipped a coin, and I lost.",
+     4.6,
+     8.65
+    ],
+    [
+     0,
+     "Ha! Well, I haven't got cake, but I've got coffee. So, tell me about the day.",
+     8.72,
+     15.78
+    ],
+    [
+     1,
+     "It's the nineteenth of September. The ceremony's at three, and there's about ninety people. We've never done this, so I don't even know what to ask.",
+     15.91,
+     22.99
+    ],
+    [
+     0,
+     "That's fine. Most people start with the price, and that's the wrong end. The first question's always, how long do you need me? Six hours gets you from the ceremony to the first dance. Eight, and I come in the morning, too, when everybody's getting ready.",
+     23.17,
+     45.8
+    ],
+    [
+     1,
+     "Do people want that? The hair, and so on?",
+     45.99,
+     48.32
+    ],
+    [
+     0,
+     "They don't think they do. And then those are the ones that they put on the wall.",
+     48.5,
+     54.75
+    ],
+    [
+     1,
+     "Okay. So eight hours is how much?",
+     54.87,
+     57.02
+    ],
+    [
+     0,
+     "Twenty-four hundred. Six is nineteen hundred. That includes the editing, and about five hundred pictures that you can print wherever you like. Some people will charge you for each print, so it's a good thing to ask, if you're looking around.",
+     57.22,
+     78.85
+    ],
+    [
+     1,
+     "We are looking around, to be honest. You're the second.",
+     79.09,
+     81.88
+    ],
+    [
+     0,
+     "Good. You should. Ask to see one whole wedding, not just the best ones. Anybody can show you twenty good pictures. You want to see what happened when it rained.",
+     81.99,
+     96.17
+    ],
+    [
+     1,
+     "And have you got one like that?",
+     96.26,
+     97.88
+    ],
+    [
+     0,
+     "That album there. It rained, and the tent fell down. They're my favourites. Now, your ceremony's at three. When's dinner?",
+     97.97,
+     108.7
+    ],
+    [
+     1,
+     "Five thirty.",
+     108.75,
+     109.86
+    ],
+    [
+     0,
+     "Then you've got a problem. In September, the best light's from about five thirty to six fifteen. It turns everything gold. If you're eating your soup, you'll miss it.",
+     110.14,
+     124.79
+    ],
+    [
+     1,
+     "Oh. Can we move dinner?",
+     124.99,
+     126.53
+    ],
+    [
+     0,
+     "You could. Or you slip out for ten minutes between the soup and the chicken. Nobody notices. I've done it dozens of times.",
+     126.82,
+     137.72
+    ],
+    [
+     1,
+     "Alicia'd like that. It'd be the only quiet moment we'd have.",
+     137.87,
+     141.12
+    ],
+    [
+     0,
+     "That's what they all tell me afterwards. Now, one thing that I insist on. I need a list of the family groups, and I need one person who knows everyone, to round them up. Not you. You'll be useless.",
+     141.37,
+     159.78
+    ],
+    [
+     1,
+     "My sister's a gym teacher. She's got a whistle.",
+     160.08,
+     162.93
+    ],
+    [
+     0,
+     "She's hired. To hold the date, it's five hundred, and the rest is due two weeks before. If you cancel more than sixty days ahead, you get half of that back.",
+     163.07,
+     177.62
+    ],
+    [
+     1,
+     "How long can I think about it?",
+     177.72,
+     179.51
+    ],
+    [
+     0,
+     "I've got another couple who are asking about the same day. I told them I'd give you until Friday, because you called first.",
+     179.62,
+     189.57
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why did the man come alone?",
+     "o": [
+      "His partner had another appointment.",
+      "He wanted to surprise his partner",
+      "His partner has already decided",
+      "He enjoys photography more"
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "Alicia رفته کیک بچشه.",
+     "w": [
+      "",
+      "گفته نشد",
+      "گفته نشد",
+      "با شیر یا خط باخت و اومد"
+     ]
+    },
+    {
+     "q": "What does the woman say about pictures of people getting ready?",
+     "o": [
+      "They are included in the six hours",
+      "People usually ask for them",
+      "They take too long to edit",
+      "People end up valuing them."
+     ],
+     "a": 3,
+     "e": 6,
+     "x": "اول نمی‌خوان، ولی آخر همونا رو قاب می‌کنن.",
+     "w": [
+      "مال هشت ساعته",
+      "«They don't think they do»",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "What does the woman advise the man to ask other photographers for?",
+     "o": [
+      "Their twenty best pictures",
+      "All the pictures from one event",
+      "A free print of each picture",
+      "A discount for rainy days"
+     ],
+     "a": 1,
+     "e": 10,
+     "x": "یه عروسی کامل ببین، نه گلچین.",
+     "w": [
+      "گفت هر کسی بیست تا خوب داره",
+      "",
+      "پرسیدن هزینه چاپ یه نکته جدا بود",
+      "بارون برای دیدن کیفیت کاره"
+     ]
+    },
+    {
+     "q": "What problem does the woman see with the schedule?",
+     "o": [
+      "The dinner is too short",
+      "The ceremony starts too late",
+      "Dinner is at the best time for pictures.",
+      "It will already be dark by five thirty"
+     ],
+     "a": 2,
+     "e": 14,
+     "x": "بهترین نور ۵:۳۰ تا ۶:۱۵ هست، همون وقت شام.",
+     "w": [
+      "گفته نشد",
+      "سه، ایرادی نگرفت",
+      "",
+      "برعکس، نور طلاییه"
+     ]
+    },
+    {
+     "q": "What does the woman need from the couple?",
+     "o": [
+      "A list of their favourite pictures",
+      "Someone to carry her equipment",
+      "A teacher with a camera",
+      "Someone to gather the relatives"
+     ],
+     "a": 3,
+     "e": 18,
+     "x": "«round them up» یعنی جمعشون کنه. خواهرش این کار رو می‌کنه.",
+     "w": [
+      "لیست گروه‌های خانوادگی",
+      "گفته نشد",
+      "خواهر معلم ورزشه، سوت داره",
+      ""
+     ]
+    },
+    {
+     "q": "What will happen if the man does not decide by Friday?",
+     "o": [
+      "He will lose his deposit",
+      "He will get half of his money back",
+      "The date may go to someone else.",
+      "The price will go up"
+     ],
+     "a": 2,
+     "e": 22,
+     "x": "یه زوج دیگه همون روز رو می‌خوان.",
+     "w": [
+      "هنوز بیعانه نداده",
+      "مال کنسل کردن بعد از رزروه",
+      "",
+      "گفته نشد"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "W",
+  "M"
+ ]
+}

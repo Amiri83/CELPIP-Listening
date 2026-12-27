@@ -1,0 +1,10 @@
+M goldfish + bowl
+W bowl ✗ fish dies #1
+W 40 L; more water = easier #2
+W wait 2 wks, filter bacteria #3
+W 3 fish, +3 later
+W food 1x/day → pill box #4
+W 1/5 water a week
+W filter: old water, tap ✗ #5
+W ~$110
+W problem → bring water, free test #6

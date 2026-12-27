@@ -1,0 +1,8 @@
+M on, wait 25 min
+M green light at 10 = false #1
+M cup 25–30 sec
+M fast → finer, slow → coarser #2
+M blue cloth = steam, white = counter #3
+M steam before + AFTER! #4
+M powder: shift leader only #5
+W doesn't drink coffee, tea #6

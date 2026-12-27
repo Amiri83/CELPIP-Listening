@@ -1,0 +1,21 @@
+W delivery OK
+W colour = blue! #1
+M same code 42
+W cushion → balcony, still blue #2
+M diff batch? → our fault #3
+--
+M darker, sorry
+M refund ✗
+W no sofa (old → nephew) #4
+M new: 5–6 wk
+W guests 9th, x4
+M keep blue till then ★ #5
+W OK wait
+M $0, cover on (wine)
+W father-in-law spills? #6
+--
+M colour not promised
+M mail fabric piece ★ ~10 days #7
+W 1850 ✗ 1580
+W phone ✗ email (nurse)
+M refund OK until cut #8

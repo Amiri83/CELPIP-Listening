@@ -1,0 +1,18 @@
+W wants Riverside Med, 2:20
+M this = 9A, need 9 #1
+M 14th: 6 blocks ✗ W bad hip #2
+M off at Baker = 3rd
+M cross road, other side #3
+--
+M 5 ✗ → 4 stops #4
+M bridge → green tower (R) → ring
+M off = stop after tower #5
+M old bldg ✗ offices
+M go left, parking, glass door #6
+M 2nd fl, take number
+--
+W 1st bus 1:00
+M ticket 90 min → 2:30, new one back #7
+M back: 9A behind clinic, direct #8
+M every 15 min till 6
+M blue roof ✓ red ✗ airport

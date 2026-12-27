@@ -1,0 +1,294 @@
+{
+ "id": "c20",
+ "task": 3,
+ "hard": 1,
+ "title": "Renting out a room",
+ "intro": "You will hear a conversation between a man who helps homeowners find tenants and a woman who wants to rent out part of her house.",
+ "names": [
+  "Advisor",
+  "Homeowner"
+ ],
+ "secs": [
+  {
+   "dur": 128.8,
+   "lines": [
+    [
+     0,
+     "So, you've got a suite that you'd like to rent?",
+     0.4,
+     3.28
+    ],
+    [
+     1,
+     "It's more of a basement with ambitions. There's a bedroom, a bathroom, and a small kitchen. My daughter lived in it until May. I've never had a stranger down there.",
+     3.4,
+     12.79
+    ],
+    [
+     0,
+     "Then let's start with the boring part. Does it have its own entrance?",
+     12.9,
+     16.83
+    ],
+    [
+     1,
+     "Yes, at the side.",
+     17.04,
+     18.21
+    ],
+    [
+     0,
+     "And the bedroom window. Could you climb out of it?",
+     18.47,
+     21.5
+    ],
+    [
+     1,
+     "Me? Not without a crane. My daughter did it all the time.",
+     21.72,
+     24.82
+    ],
+    [
+     0,
+     "Ha! What I mean is, by law, it has to be big enough to get out of, if there's a fire. If it isn't, you can't call it a bedroom, and your insurance won't pay.",
+     24.97,
+     33.61
+    ],
+    [
+     1,
+     "It's quite big. I'll measure it.",
+     33.73,
+     35.48
+    ],
+    [
+     0,
+     "Do. And call the insurance people before anybody moves in, not after. It'll go up a little. But if you don't tell them, and something happens, you've got nothing.",
+     35.76,
+     44.38
+    ],
+    [
+     1,
+     "That's on my list. How much should I be asking?",
+     44.61,
+     47.09
+    ],
+    [
+     0,
+     "Around here, thirteen to fifteen hundred. I'd say thirteen fifty.",
+     47.24,
+     51.63
+    ],
+    [
+     1,
+     "I was thinking of fifteen. My neighbour gets fifteen.",
+     51.78,
+     54.55
+    ],
+    [
+     0,
+     "You could get it. But you'd have three people to choose from, instead of thirty. When it's somebody living under your feet, the choice is worth more than the money.",
+     54.63,
+     62.8
+    ],
+    [
+     1,
+     "Hm. I'd never looked at it like that.",
+     62.91,
+     65.17
+    ],
+    [
+     0,
+     "Now, when people come to see it, there are things that you're not allowed to ask. You can't ask where they're from, or if they're planning to have children.",
+     65.33,
+     72.99
+    ],
+    [
+     1,
+     "What can I ask?",
+     73.19,
+     74.24
+    ],
+    [
+     0,
+     "Can you pay the rent, and can I talk to your last landlord? And not the one that they've got now. Ask for the one before that.",
+     74.45,
+     81.06
+    ],
+    [
+     1,
+     "Why's that?",
+     81.28,
+     82.19
+    ],
+    [
+     0,
+     "Because if somebody's a nightmare, the one they've got now will tell you that he's an angel. He wants to get rid of him.",
+     82.31,
+     88.76
+    ],
+    [
+     1,
+     "Oh, that's wicked! I'd never have thought of it.",
+     88.87,
+     91.22
+    ],
+    [
+     0,
+     "Then you walk through it together, on the first day, and you take pictures of everything. Every scratch. You both sign it. That one page prevents more fights than anything else that I know.",
+     91.43,
+     101.03
+    ],
+    [
+     1,
+     "And the deposit?",
+     101.21,
+     102.26
+    ],
+    [
+     0,
+     "You can take half a month's rent, and no more. If they've got a pet, you can ask for the same again.",
+     102.54,
+     107.83
+    ],
+    [
+     1,
+     "I don't mind a cat. What about noise? I go to bed at nine.",
+     107.93,
+     111.26
+    ],
+    [
+     0,
+     "Put that in the ad. Say it straight out. You'll get fewer calls, but they'll be the right ones. The ones who go to bed at nine are out there, and they're dying to find you.",
+     111.41,
+     120.18
+    ],
+    [
+     1,
+     "And if I don't like it? Being a landlady?",
+     120.24,
+     122.58
+    ],
+    [
+     0,
+     "Then don't sign for a year. Do six months, and see. You can always make it longer. You can't make it shorter.",
+     122.69,
+     128.6
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the man ask about the bedroom window?",
+     "o": [
+      "He heard that the daughter had broken it",
+      "He wants to know if the room is bright",
+      "It might let in cold air",
+      "It must be usable in an emergency."
+     ],
+     "a": 3,
+     "e": 6,
+     "x": "برای فرار از آتیش، طبق قانون.",
+     "w": [
+      "فقط ازش بیرون می‌رفته",
+      "منطقیه، ولی موضوع قانونه",
+      "گفته نشد",
+      ""
+     ]
+    },
+    {
+     "q": "When should the woman contact her insurance company?",
+     "o": [
+      "When the rent goes up",
+      "If something is damaged",
+      "Before a tenant moves in",
+      "After the first inspection"
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "قبلش، وگرنه خسارت نمیدن.",
+     "w": [
+      "گفت حق بیمه کمی بالا میره",
+      "اون موقع دیگه دیره",
+      "",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "Why does the man suggest a lower rent?",
+     "o": [
+      "The law does not allow a higher one",
+      "She would have more people to choose from.",
+      "She would find a tenant more quickly",
+      "Her suite is not as nice as the neighbour's"
+     ],
+     "a": 1,
+     "e": 12,
+     "x": "سی نفر به جای سه نفر.",
+     "w": [
+      "گفته نشد",
+      "",
+      "منطقیه، ولی گفت حق انتخاب مهمه",
+      "گفت میشه ۱۵۰۰ گرفت"
+     ]
+    },
+    {
+     "q": "Why should the woman speak to an earlier landlord?",
+     "o": [
+      "The present one is not allowed to answer",
+      "The present one might not be honest.",
+      "The earlier one still has the pictures",
+      "The earlier one knows the tenant better"
+     ],
+     "a": 1,
+     "e": 18,
+     "x": "صاحب‌خونه فعلی ممکنه تعریف کنه که از شرش خلاص شه.",
+     "w": [
+      "گفته نشد",
+      "",
+      "عکس‌ها مال روز اول خودشه",
+      "مقایسه نکرد"
+     ]
+    },
+    {
+     "q": "What does the man advise about the woman's early bedtime?",
+     "o": [
+      "She should mention it in the advertisement.",
+      "She should choose a tenant with a cat",
+      "She should ask tenants what time they sleep",
+      "She should not tell anyone about it"
+     ],
+     "a": 0,
+     "e": 24,
+     "x": "تماس کمتر، ولی آدم‌های مناسب‌تر.",
+     "w": [
+      "",
+      "گربه موضوع جداست",
+      "گفت خودت رک بنویس",
+      "برعکس"
+     ]
+    },
+    {
+     "q": "What does the man recommend about the length of the agreement?",
+     "o": [
+      "Signing for a full year",
+      "Letting the tenant decide",
+      "Making it shorter after six months",
+      "Beginning with a short one"
+     ],
+     "a": 3,
+     "e": 26,
+     "x": "شش ماه، بعد میشه تمدیدش کرد.",
+     "w": [
+      "گفت این کار رو نکن",
+      "گفته نشد",
+      "«You can't make it shorter»",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

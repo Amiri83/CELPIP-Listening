@@ -1,0 +1,246 @@
+{
+ "id": "b4",
+ "task": 2,
+ "hard": 1,
+ "title": "The presentation",
+ "intro": "You will hear a conversation between a man and a woman who are preparing a presentation together at work.",
+ "names": [
+  "Kevin",
+  "Lauren"
+ ],
+ "secs": [
+  {
+   "dur": 96.6,
+   "lines": [
+    [
+     0,
+     "Okay, that was twenty-six minutes. They're giving us fifteen.",
+     0.4,
+     4.15
+    ],
+    [
+     1,
+     "It didn't feel like twenty-six.",
+     4.24,
+     5.86
+    ],
+    [
+     0,
+     "It never does to the person who's talking.",
+     6.11,
+     8.95
+    ],
+    [
+     1,
+     "Ouch. Fair enough. So what goes?",
+     9.17,
+     11.0
+    ],
+    [
+     0,
+     "I'd drop the history. Nobody needs to know what the website looked like in 2009.",
+     11.18,
+     16.49
+    ],
+    [
+     1,
+     "But that's the funny part! It wakes them up. If you want to lose something, lose the survey. It's five slides of pie charts.",
+     16.69,
+     23.65
+    ],
+    [
+     0,
+     "The survey's the reason they're listening to us, Lauren. It's the only bit with real numbers in it.",
+     23.83,
+     29.55
+    ],
+    [
+     1,
+     "Then keep one chart. The one that says forty percent of people give up before they pay. That's the number that made me fall off my chair.",
+     29.8,
+     37.44
+    ],
+    [
+     0,
+     "Just that one? Hm. And we could put the rest in the handout, in case somebody asks.",
+     37.61,
+     42.69
+    ],
+    [
+     1,
+     "Somebody won't. But yes.",
+     42.89,
+     44.51
+    ],
+    [
+     0,
+     "All right, I can live with that. And you keep one picture of the old site. One.",
+     44.57,
+     49.18
+    ],
+    [
+     1,
+     "The orange one. Done. That gets us down to, what, eighteen?",
+     49.42,
+     52.86
+    ],
+    [
+     0,
+     "About that. And if you don't tell the story about your uncle, we're there.",
+     53.07,
+     57.21
+    ],
+    [
+     1,
+     "You timed my uncle?",
+     57.46,
+     58.76
+    ],
+    [
+     0,
+     "Two minutes and ten seconds. It's a great story. It just isn't about the website.",
+     58.91,
+     63.62
+    ],
+    [
+     1,
+     "I'll save him for the party. Now, what about questions? Helen always asks something impossible.",
+     63.7,
+     69.52
+    ],
+    [
+     0,
+     "I've been thinking about that. She's going to want to know what it costs, and we haven't got a firm quote yet. I've called them twice.",
+     69.63,
+     76.16
+    ],
+    [
+     1,
+     "Then let's say so. If we guess, she'll write it down, and we'll be hearing about it until Christmas.",
+     76.31,
+     81.52
+    ],
+    [
+     0,
+     "You're right. I'd sooner look slow than look wrong. Can you be the one to say it, though? She likes you.",
+     81.79,
+     87.14
+    ],
+    [
+     1,
+     "She likes my uncle.",
+     87.43,
+     88.71
+    ],
+    [
+     0,
+     "Then I take it all back. Leave him in.",
+     88.99,
+     91.74
+    ],
+    [
+     1,
+     "Ha! No, you've convinced me. Let's run it again, and this time, I'll hold the clock.",
+     91.84,
+     96.34
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What do the speakers need to do?",
+     "o": [
+      "Collect more information",
+      "Redesign the company's website",
+      "Make their talk funnier",
+      "Make their talk shorter"
+     ],
+     "a": 3,
+     "e": 0,
+     "x": "۲۶ دقیقه شده و ۱۵ دقیقه وقت دارن.",
+     "w": [
+      "نظرسنجی قبلاً انجام شده",
+      "موضوع ارائه سایته، نه کارشون الان",
+      "بخش خنده‌دار رو باید کم کنن",
+      ""
+     ]
+    },
+    {
+     "q": "What do they agree to do with the survey?",
+     "o": [
+      "Repeat it with more people",
+      "Present it at the very beginning",
+      "Show a small part of it",
+      "Take it out completely"
+     ],
+     "a": 2,
+     "e": 7,
+     "x": "سازش کردن: فقط یک نمودار، بقیه تو جزوه.",
+     "w": [
+      "گفته نشد",
+      "درباره ترتیب حرفی نشد",
+      "",
+      "پیشنهاد اول زن بود، مرد مخالفت کرد"
+     ]
+    },
+    {
+     "q": "What does the woman think about the handout?",
+     "o": [
+      "It should have more charts in it",
+      "It probably will not be needed.",
+      "It will take too long to prepare",
+      "It is the best way to answer Helen"
+     ],
+     "a": 1,
+     "e": 9,
+     "x": "مرد گفت شاید کسی بپرسه. زن: کسی نمی‌پرسه، ولی باشه.",
+     "w": [
+      "نمودارهای اضافی قراره بره اونجا، نظر مرد بود",
+      "",
+      "گفته نشد",
+      "Helen درباره هزینه می‌پرسه"
+     ]
+    },
+    {
+     "q": "How will the speakers handle a question about cost?",
+     "o": [
+      "By asking Helen to wait until Christmas",
+      "By calling the company during the talk",
+      "By admitting they do not know yet",
+      "By giving a careful estimate"
+     ],
+     "a": 2,
+     "e": 17,
+     "x": "«let's say so» یعنی همین رو بگیم: هنوز قیمت قطعی نداریم.",
+     "w": [
+      "کریسمس شوخی درباره عواقب حدس زدنه",
+      "قبلاً دو بار زنگ زده",
+      "",
+      "گفت اگه حدس بزنیم گیر می‌افتیم"
+     ]
+    },
+    {
+     "q": "What does the woman suggest about Helen?",
+     "o": [
+      "She enjoys the woman's stories.",
+      "She does not like the man",
+      "She usually misses presentations",
+      "She is related to the woman"
+     ],
+     "a": 0,
+     "e": 19,
+     "x": "یعنی Helen از داستان‌های عموش خوشش میاد، نه خود عمو.",
+     "w": [
+      "",
+      "گفت «She likes you»، نه اینکه از مرد بدش میاد",
+      "همیشه سؤال سخت می‌پرسه",
+      "«uncle» عموی زنه"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

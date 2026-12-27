@@ -1,0 +1,270 @@
+{
+ "id": "c18",
+ "task": 3,
+ "hard": 1,
+ "title": "Publishing a family cookbook",
+ "intro": "You will hear a conversation between a man who runs a small printing company and a woman who wants to make a book.",
+ "names": [
+  "Printer",
+  "Customer"
+ ],
+ "secs": [
+  {
+   "dur": 125.5,
+   "lines": [
+    [
+     0,
+     "Good afternoon. You mentioned on the phone that it's a cookbook?",
+     0.4,
+     3.37
+    ],
+    [
+     1,
+     "It's my grandmother's recipes. There are about eighty. I'd like to give everyone in the family a copy at Christmas.",
+     3.49,
+     9.97
+    ],
+    [
+     0,
+     "That's a lovely project. How many people?",
+     10.17,
+     12.39
+    ],
+    [
+     1,
+     "Thirty-five. But maybe forty, in case somebody gets married.",
+     12.6,
+     16.27
+    ],
+    [
+     0,
+     "Forty's fine. Then we'd do it digitally. Under two hundred copies, it's not worth setting up the big press. Now, what have you got? Is it typed?",
+     16.44,
+     24.08
+    ],
+    [
+     1,
+     "Half of it. The rest is on cards. They've got butter on them, and her handwriting.",
+     24.29,
+     28.88
+    ],
+    [
+     0,
+     "Can I give you some advice? Don't type those. Let me scan them. In twenty years, nobody's going to care about the font. They'll want to see how she made her sevens.",
+     28.93,
+     37.55
+    ],
+    [
+     1,
+     "Oh. You're going to make me cry.",
+     37.76,
+     39.96
+    ],
+    [
+     0,
+     "It's in my job description. But type out the words as well, and we'll put them underneath. Some of the young ones can't read handwriting any more.",
+     40.05,
+     47.69
+    ],
+    [
+     1,
+     "That's true. My nephew thought it was Greek. What about pictures?",
+     47.94,
+     51.57
+    ],
+    [
+     0,
+     "You can have as many as you like. But if they're from a phone, send me the original files. Not from a chat. When you send a picture in a message, it gets squashed, and it looks fine on the screen, and terrible on paper.",
+     51.63,
+     63.05
+    ],
+    [
+     1,
+     "I'd never have known that. And the cover?",
+     63.25,
+     65.72
+    ],
+    [
+     0,
+     "Hard or soft. Everybody asks for hard. But think about what it's for. If it's going to be used in a kitchen, I'd say soft, with a wire down the side. Then it lies flat, and you don't need three hands.",
+     65.8,
+     77.0
+    ],
+    [
+     1,
+     "But it wouldn't look as nice on a shelf.",
+     77.14,
+     79.68
+    ],
+    [
+     0,
+     "No, it wouldn't. Do you want it on a shelf?",
+     79.83,
+     81.88
+    ],
+    [
+     1,
+     "No. She'd be horrified. She kept hers under the flour. How much would it be?",
+     82.02,
+     86.23
+    ],
+    [
+     0,
+     "For a hundred and twenty pages, in colour, with the wire, about sixteen dollars each. Hard cover, it's closer to thirty. And there's a set-up charge of ninety.",
+     86.46,
+     95.55
+    ],
+    [
+     1,
+     "That's less than I was afraid of. And how soon do you need everything?",
+     95.73,
+     99.59
+    ],
+    [
+     0,
+     "For Christmas, by the tenth of November. After that, I'm doing calendars, day and night. I'll print one copy first, and you take it home. Read it out loud. Your eyes will skip over a mistake, but your ears won't.",
+     99.74,
+     111.3
+    ],
+    [
+     1,
+     "Out loud? All eighty?",
+     111.51,
+     113.45
+    ],
+    [
+     0,
+     "Get some help. The thing to watch is the numbers. I once printed two hundred copies of a book with a tablespoon of salt instead of a teaspoon.",
+     113.7,
+     121.44
+    ],
+    [
+     1,
+     "Oh, no. What happened?",
+     121.55,
+     123.39
+    ],
+    [
+     0,
+     "They still talk about that wedding.",
+     123.61,
+     125.36
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the man recommend digital printing?",
+     "o": [
+      "The recipes are not typed",
+      "The number of copies is small.",
+      "The big press is broken",
+      "The book needs to be in colour"
+     ],
+     "a": 1,
+     "e": 4,
+     "x": "چهل نسخه کمتر از دویسته.",
+     "w": [
+      "ربطی نداره",
+      "",
+      "فقط به‌صرفه نیست",
+      "رنگیه، ولی دلیل نیست"
+     ]
+    },
+    {
+     "q": "What does the man suggest for the handwritten cards?",
+     "o": [
+      "Printing them in a larger size",
+      "Showing both the handwriting and typed text",
+      "Cleaning the butter off them",
+      "Typing them and leaving out the cards"
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "اول گفت تایپ نکن، بعد کاملش کرد: اسکن کارت و متن تایپی زیرش.",
+     "w": [
+      "گفته نشد",
+      "",
+      "گفته نشد",
+      "گفت «Don't type those»، بعد هر دو رو خواست"
+     ]
+    },
+    {
+     "q": "What does the man say about pictures sent in messages?",
+     "o": [
+      "They take too long to arrive",
+      "They cannot be opened",
+      "They look bad on a screen",
+      "They do not print well."
+     ],
+     "a": 3,
+     "e": 10,
+     "x": "فشرده میشن و چاپشون خراب میشه.",
+     "w": [
+      "گفته نشد",
+      "رو صفحه خوبن",
+      "برعکس: «it looks fine on the screen»",
+      ""
+     ]
+    },
+    {
+     "q": "Why will the woman choose the soft cover?",
+     "o": [
+      "It takes less time to print",
+      "It was used by her grandmother",
+      "It is more practical while cooking.",
+      "It looks better on a shelf"
+     ],
+     "a": 2,
+     "e": 12,
+     "x": "باز می‌مونه و موقع آشپزی راحته.",
+     "w": [
+      "گفته نشد",
+      "مادربزرگ دفترش رو زیر آرد می‌ذاشت",
+      "",
+      "خودش گفت قشنگی اون رو نداره"
+     ]
+    },
+    {
+     "q": "Why is November 10th important?",
+     "o": [
+      "The man will be busy with other work after it.",
+      "The family will meet on that day",
+      "The books will be delivered to her on that day",
+      "The price goes up after it"
+     ],
+     "a": 0,
+     "e": 18,
+     "x": "بعدش شب و روز تقویم چاپ می‌کنه.",
+     "w": [
+      "",
+      "کریسمس جمع میشن",
+      "مهلت تحویل فایل‌هاست",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "Why does the man tell the story about the salt?",
+     "o": [
+      "To warn the woman to check amounts carefully",
+      "To show how popular the book was",
+      "To suggest a recipe for a wedding",
+      "To explain why he no longer prints cookbooks"
+     ],
+     "a": 0,
+     "e": 20,
+     "x": "قاشق غذاخوری به جای چای‌خوری چاپ شده بود.",
+     "w": [
+      "",
+      "شوخی: هنوز درباره اون عروسی حرف می‌زنن",
+      "گفته نشد",
+      "هنوز چاپ می‌کنه"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}

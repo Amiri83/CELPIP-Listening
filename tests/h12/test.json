@@ -1,0 +1,446 @@
+{
+ "id": "h12",
+ "task": 1,
+ "hard": 1,
+ "title": "The language school refund",
+ "intro": "You will hear a conversation between a man and a woman at a language school. The woman wants to change her registration.",
+ "names": [
+  "Registrar",
+  "Student"
+ ],
+ "secs": [
+  {
+   "dur": 65.3,
+   "lines": [
+    [
+     0,
+     "Good morning. Are you here for the placement test?",
+     0.4,
+     2.85
+    ],
+    [
+     1,
+     "I've already taken it. Twice, sort of. I'm in Spanish Level Three, on Wednesday nights, and I don't think I should be.",
+     3.1,
+     9.75
+    ],
+    [
+     0,
+     "Is it too difficult?",
+     9.94,
+     11.07
+    ],
+    [
+     1,
+     "It's the other way around. We spent the whole of last week on the weather. I lived in Chile for a year. I was married in Spanish.",
+     11.33,
+     18.58
+    ],
+    [
+     0,
+     "Oh! Then how did you end up in Three?",
+     18.81,
+     20.66
+    ],
+    [
+     1,
+     "I did the test online, late at night, and I didn't notice that there was a second page. So I got half of it right, because I only did half of it.",
+     20.95,
+     29.12
+    ],
+    [
+     0,
+     "Ah. You wouldn't believe how often that happens. We've asked them to put an arrow at the bottom.",
+     29.23,
+     34.26
+    ],
+    [
+     1,
+     "The teacher's wonderful, I want to say that. She's the one who told me to come and see you. She said I was making the others nervous.",
+     34.42,
+     41.42
+    ],
+    [
+     0,
+     "That sounds like Lucia. All right, so you'd want Five, I imagine. Maybe Six.",
+     41.57,
+     46.17
+    ],
+    [
+     1,
+     "I can talk all day. It's my writing that's terrible. I learned it all in kitchens and on buses. I couldn't write a letter to save my life.",
+     46.39,
+     54.35
+    ],
+    [
+     0,
+     "That's useful to know. Five has a lot of writing in it. Six is mostly conversation. So the higher one would be easier for you, and it wouldn't do you any good.",
+     54.45,
+     63.51
+    ],
+    [
+     1,
+     "Then I'll take the one that hurts.",
+     63.58,
+     65.2
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the woman's problem with her class?",
+     "o": [
+      "She already knows the material.",
+      "She finds the lessons too hard",
+      "She cannot come on Wednesday nights",
+      "She does not get along with the teacher"
+     ],
+     "a": 0,
+     "e": 3,
+     "x": "برعکسه: کلاس براش آسونه. یک سال تو شیلی زندگی کرده.",
+     "w": [
+      "",
+      "گفت «It's the other way around»",
+      "روز مشکلی نداره، سطح داره",
+      "گفت معلم عالیه"
+     ]
+    },
+    {
+     "q": "Why was the woman placed in Level Three?",
+     "o": [
+      "She did not complete the test.",
+      "She guessed at half of the answers",
+      "She had forgotten most of her Spanish",
+      "She took the test for the wrong language"
+     ],
+     "a": 0,
+     "e": 5,
+     "x": "صفحه دوم رو ندید و فقط نصف امتحان رو داد.",
+     "w": [
+      "",
+      "نصفش رو درست زد چون فقط نصفش رو دید",
+      "برعکس، روان حرف می‌زنه",
+      "گفته نشد"
+     ]
+    },
+    {
+     "q": "Why does the woman choose Level Five?",
+     "o": [
+      "It is easier than Level Six",
+      "It is taught by the same teacher",
+      "It has more conversation",
+      "It will improve her weakest skill."
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "«the one that hurts» یعنی همونی که سخته: نوشتن.",
+     "w": [
+      "مرد گفت Six برای اون راحت‌تره",
+      "گفته نشد",
+      "مکالمه مال Six هست",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 72.3,
+   "lines": [
+    [
+     0,
+     "Let's see. Level Five meets on Mondays at six, or on Saturdays at ten.",
+     0.4,
+     4.97
+    ],
+    [
+     1,
+     "Mondays are out. I coach my daughter's volleyball team. Is there space on Saturday?",
+     5.18,
+     10.09
+    ],
+    [
+     0,
+     "There is, but it began two weeks ago, so you'd be coming in late. And it's a longer class. It's three hours, instead of two.",
+     10.34,
+     17.48
+    ],
+    [
+     1,
+     "So it costs more.",
+     17.64,
+     18.77
+    ],
+    [
+     0,
+     "It's three hundred and forty. You paid two sixty for this one. But you've had two lessons, so I'd have to take off fifty-two for those.",
+     18.87,
+     26.69
+    ],
+    [
+     1,
+     "Hold on. You'd charge me for lessons about the weather?",
+     26.77,
+     29.56
+    ],
+    [
+     0,
+     "I know how it sounds. The rule is that after the first class, whatever you've attended is gone. If you'd come to me after one, it would have been free.",
+     29.72,
+     38.3
+    ],
+    [
+     1,
+     "After one, I thought it might get harder!",
+     38.58,
+     40.76
+    ],
+    [
+     0,
+     "Look, I can't change the rule, but there's a form for special cases. If Lucia writes that you were in the wrong level, my director signs it, and you'd only pay the difference.",
+     40.87,
+     51.22
+    ],
+    [
+     1,
+     "So, eighty dollars. Would she do that?",
+     51.47,
+     53.6
+    ],
+    [
+     0,
+     "Lucia? She'd do it in Spanish and English. The director's away until Monday, though.",
+     53.75,
+     58.61
+    ],
+    [
+     1,
+     "And the next class is this Saturday. So I'd miss another one.",
+     58.69,
+     62.23
+    ],
+    [
+     0,
+     "No, no. I'll put you in the class now, and we'll sort out the money afterwards. If he says no, which he won't, you'd owe us the fifty-two.",
+     62.53,
+     70.63
+    ],
+    [
+     1,
+     "I'll take that chance.",
+     70.8,
+     72.04
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the Saturday class more expensive?",
+     "o": [
+      "It began two weeks ago",
+      "Each lesson lasts longer.",
+      "It has fewer students",
+      "It is at a higher level"
+     ],
+     "a": 1,
+     "e": 2,
+     "x": "سه ساعت به جای دو ساعت.",
+     "w": [
+      "دیر شروع کردن قیمت رو بالا نمی‌بره",
+      "",
+      "گفته نشد",
+      "منطقیه، ولی دلیل قیمت ساعت بیشتره"
+     ]
+    },
+    {
+     "q": "What annoys the woman?",
+     "o": [
+      "Waiting for the director to come back",
+      "Paying eighty dollars more",
+      "Having to miss her daughter's volleyball",
+      "Paying for classes that were no use to her"
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "لحن سؤالی یعنی اعتراض: ۵۲ دلار برای درس‌هایی که بلد بود.",
+     "w": [
+      "مرد همین الان ثبت‌نامش می‌کنه",
+      "این رو راحت قبول کرد",
+      "برای همین دوشنبه رو رد کرد",
+      ""
+     ]
+    },
+    {
+     "q": "What does the man offer to do?",
+     "o": [
+      "Give her the first class at no charge",
+      "Change the rule for her",
+      "Register her before the form is signed",
+      "Write a letter in Spanish"
+     ],
+     "a": 2,
+     "e": 12,
+     "x": "اول ثبت‌نام، پول بعداً حل میشه.",
+     "w": [
+      "فقط اگه بعد از جلسه اول میومد",
+      "گفت «I can't change the rule»",
+      "",
+      "Lucia می‌نویسه"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 80.0,
+   "lines": [
+    [
+     0,
+     "Now, you'll need the book for Five. It's forty-five dollars. Did you write in the one that you've got?",
+     0.4,
+     5.9
+    ],
+    [
+     1,
+     "I haven't even opened it. It's still in the plastic.",
+     6.1,
+     8.85
+    ],
+    [
+     0,
+     "Then bring it back, and I'll swap it. You'd pay nothing.",
+     9.11,
+     11.84
+    ],
+    [
+     1,
+     "Finally, a reward for not doing my homework.",
+     12.06,
+     14.77
+    ],
+    [
+     0,
+     "Ha! There are two weeks to catch up on, by the way. The teacher's name is Andres. He gives a page of writing every week, and he hands it back covered in green ink.",
+     14.97,
+     24.89
+    ],
+    [
+     1,
+     "Green?",
+     25.17,
+     25.84
+    ],
+    [
+     0,
+     "He thinks red's unfriendly. It's just as many corrections. I'd email him before Saturday, and ask for the first two topics.",
+     25.97,
+     33.44
+    ],
+    [
+     1,
+     "I'll do that tonight. What's the building? Is it the same as this one?",
+     33.66,
+     37.01
+    ],
+    [
+     0,
+     "No, and that catches people. On weekends, this one's locked. You go across the courtyard, to the building with the clock. Third floor.",
+     37.29,
+     45.1
+    ],
+    [
+     1,
+     "Clock, third floor. And is there parking?",
+     45.18,
+     47.4
+    ],
+    [
+     0,
+     "Not on Saturdays. There's a farmers' market in the lot until two. I'd take the bus, or come early and walk from the hill.",
+     47.66,
+     54.66
+    ],
+    [
+     1,
+     "Or buy some vegetables, and pretend I'm a customer.",
+     54.79,
+     57.77
+    ],
+    [
+     0,
+     "You wouldn't be the first. Oh, before you go. Would you be interested in helping at our conversation evenings? It's once a month, and we'd take ten percent off your next course.",
+     58.05,
+     67.63
+    ],
+    [
+     1,
+     "What would I have to do?",
+     67.69,
+     68.91
+    ],
+    [
+     0,
+     "Just talk. In Spanish. To nervous people.",
+     69.1,
+     71.55
+    ],
+    [
+     1,
+     "Nothing about the weather?",
+     71.8,
+     73.1
+    ],
+    [
+     0,
+     "I can't promise that.",
+     73.23,
+     74.44
+    ],
+    [
+     1,
+     "Oh, go on, then. Put me down. My husband will be thrilled that I'm talking to somebody else.",
+     74.57,
+     79.91
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What does the woman have to do with her old book?",
+     "o": [
+      "Give it to the new teacher",
+      "Exchange it at no cost",
+      "Finish the homework in it",
+      "Pay forty-five dollars for a new one"
+     ],
+     "a": 1,
+     "e": 2,
+     "x": "«swap» یعنی عوض کردن. هنوز تو پلاستیکه.",
+     "w": [
+      "گفته نشد",
+      "",
+      "اصلاً بازش نکرده",
+      "اگه توش ننوشته باشه رایگان عوض میشه"
+     ]
+    },
+    {
+     "q": "What does the man warn the woman about?",
+     "o": [
+      "The conversation evenings are difficult",
+      "The market closes the main street",
+      "The Saturday class is in another building.",
+      "The teacher is unfriendly to new students"
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "آخر هفته این ساختمون بسته‌ست. باید بره ساختمون ساعت‌دار، طبقه سوم.",
+     "w": [
+      "فقط حرف زدنه",
+      "فقط پارکینگ رو گرفته",
+      "",
+      "جوهر سبز رو انتخاب کرده که مهربون‌تر باشه"
+     ]
+    }
+   ]
+  }
+ ],
+ "who": [
+  "M",
+  "W"
+ ]
+}
