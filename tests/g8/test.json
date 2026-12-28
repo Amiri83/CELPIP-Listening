@@ -1,0 +1,320 @@
+{
+ "id": "g8",
+ "task": 5,
+ "hard": 1,
+ "title": "The office plants",
+ "intro": "You will hear a discussion between three people who share an office. On the left is Victor, in the middle is Dana, and on the right is Felix.",
+ "who": [
+  "M",
+  "W",
+  "M"
+ ],
+ "names": [
+  "Victor",
+  "Dana",
+  "Felix"
+ ],
+ "secs": [
+  {
+   "dur": 84.1,
+   "lines": [
+    [
+     0,
+     "Has either of you looked at the big fern lately? It's gone yellow.",
+     0.4,
+     3.49
+    ],
+    [
+     1,
+     "I watered it on Monday.",
+     3.73,
+     5.03
+    ],
+    [
+     2,
+     "I watered it on Tuesday.",
+     5.24,
+     6.56
+    ],
+    [
+     0,
+     "Oh, no. I watered it this morning.",
+     6.85,
+     8.91
+    ],
+    [
+     1,
+     "So we've drowned it.",
+     9.0,
+     10.11
+    ],
+    [
+     2,
+     "I thought nobody else was doing it! It's been on my calendar since Janet left.",
+     10.21,
+     14.71
+    ],
+    [
+     1,
+     "It's on mine, too. She asked me on her last day. She must have asked all of us.",
+     14.98,
+     19.61
+    ],
+    [
+     0,
+     "That's so like her. She never did trust just one person with anything.",
+     19.89,
+     23.26
+    ],
+    [
+     2,
+     "Can it be saved? She's coming back to visit on the thirtieth. She raised that thing from a leaf.",
+     23.43,
+     28.59
+    ],
+    [
+     1,
+     "I looked it up. You're supposed to take it out of the pot, cut off the soft roots, and let it dry for a day.",
+     28.76,
+     34.69
+    ],
+    [
+     0,
+     "In here? There'd be mud all over the carpet.",
+     34.81,
+     37.03
+    ],
+    [
+     1,
+     "I'll take it home. I've got a balcony. And I've got a week off, starting tomorrow.",
+     37.27,
+     41.94
+    ],
+    [
+     2,
+     "Are you sure? You killed a cactus, Dana.",
+     42.05,
+     44.12
+    ],
+    [
+     1,
+     "I didn't kill it. I left it with my brother.",
+     44.28,
+     46.61
+    ],
+    [
+     0,
+     "What if we just bought another one? I saw some at the garden centre, exactly the same size. She'd never know.",
+     46.77,
+     51.94
+    ],
+    [
+     2,
+     "She'd know. She used to talk to it. She'd say one word, and it'd be the wrong fern.",
+     52.19,
+     56.8
+    ],
+    [
+     1,
+     "And I'd feel terrible. No, let's try to fix it first. If it's dead by the twenty-fifth, we'll tell her the truth.",
+     56.92,
+     63.45
+    ],
+    [
+     0,
+     "The truth being that three people loved it too much.",
+     63.65,
+     66.38
+    ],
+    [
+     2,
+     "That's not a bad line, actually. Put it on a card.",
+     66.64,
+     69.5
+    ],
+    [
+     1,
+     "And after that, we need a system. One person. One plant.",
+     69.77,
+     73.2
+    ],
+    [
+     0,
+     "I'll take the fern. I sit closest to it.",
+     73.49,
+     75.73
+    ],
+    [
+     2,
+     "Then I'll have the little ones by the window. They're nearly impossible to hurt.",
+     76.02,
+     80.22
+    ],
+    [
+     1,
+     "And what do I get?",
+     80.44,
+     81.44
+    ],
+    [
+     0,
+     "You get a week off.",
+     81.63,
+     82.76
+    ],
+    [
+     2,
+     "And no cactus.",
+     82.98,
+     83.98
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The fern is in bad condition because it has",
+     "o": [
+      "been moved away from the window.",
+      "not been watered since Janet left.",
+      "been given too much water.",
+      "been left in a cold room."
+     ],
+     "a": 2,
+     "e": 4,
+     "x": "Three people watered it in the same week.",
+     "w": [
+      "The small plants are by the window.",
+      "It was watered three times this week.",
+      "",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "The mistake happened because each of them",
+     "o": [
+      "forgot to check the calendar.",
+      "thought that Janet would come back and do it.",
+      "wanted to help the others.",
+      "believed they were the only one responsible."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "Janet asked all three, but she did not tell them.",
+     "w": [
+      "It was on their calendars.",
+      "Janet has left.",
+      "They did not know about the others.",
+      ""
+     ]
+    },
+    {
+     "q": "What Victor says about Janet suggests that she was",
+     "o": [
+      "not very interested in the office plants.",
+      "difficult to work with.",
+      "always late for work.",
+      "careful to make sure that things got done."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "She asked three people to be safe.",
+     "w": [
+      "She grew the fern from a leaf.",
+      "He is not complaining.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "Victor does not want to treat the fern in the office because",
+     "o": [
+      "the balcony is too small.",
+      "it would take a week.",
+      "it would make a mess.",
+      "the smell would be unpleasant."
+     ],
+     "a": 2,
+     "e": 10,
+     "x": "The mud would be on the carpet.",
+     "w": [
+      "The balcony is at Dana's home.",
+      "It needs one day to dry.",
+      "",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Felix questions Dana's offer because",
+     "o": [
+      "a plant in her care died before.",
+      "she is going away for a week.",
+      "she lives too far from the office.",
+      "her brother does not like plants."
+     ],
+     "a": 0,
+     "e": 12,
+     "x": "He is worried because of the cactus.",
+     "w": [
+      "",
+      "She has a week off, at home.",
+      "Nobody says this.",
+      "She only left the cactus with him."
+     ]
+    },
+    {
+     "q": "Felix is against buying a new fern because",
+     "o": [
+      "the garden centre is too expensive.",
+      "Janet would notice the difference.",
+      "a new plant would also die.",
+      "they cannot find one of the same size."
+     ],
+     "a": 1,
+     "e": 15,
+     "x": "She knows her fern very well.",
+     "w": [
+      "Nobody talks about the price.",
+      "",
+      "Nobody says this.",
+      "Victor saw one of the same size."
+     ]
+    },
+    {
+     "q": "If the fern does not get better, they plan to",
+     "o": [
+      "give Janet a cactus.",
+      "be honest with Janet.",
+      "replace it before the thirtieth.",
+      "cancel Janet's visit."
+     ],
+     "a": 1,
+     "e": 16,
+     "x": "They will tell her and perhaps write a card.",
+     "w": [
+      "The cactus is a joke about Dana.",
+      "",
+      "They decide against this.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "In the future, the plants will be looked after by",
+     "o": [
+      "one person for each group of plants.",
+      "a company that Victor will call.",
+      "Dana, during her week off.",
+      "all three of them together."
+     ],
+     "a": 0,
+     "e": 19,
+     "x": "Victor takes the fern, and Felix takes the small ones.",
+     "w": [
+      "",
+      "Nobody says this.",
+      "She takes only the fern home now.",
+      "That was the cause of the problem."
+     ]
+    }
+   ]
+  }
+ ]
+}

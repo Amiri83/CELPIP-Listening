@@ -1,0 +1,296 @@
+{
+ "id": "g2",
+ "task": 5,
+ "hard": 1,
+ "title": "The group project",
+ "intro": "You will hear a discussion between three classmates. On the left is Kofi, in the middle is Renee, and on the right is Paul. They are working on a project about their city's water.",
+ "who": [
+  "M",
+  "W",
+  "M"
+ ],
+ "names": [
+  "Kofi",
+  "Renee",
+  "Paul"
+ ],
+ "secs": [
+  {
+   "dur": 93.0,
+   "lines": [
+    [
+     0,
+     "So the presentation's on the twentieth. That gives us two weeks. Who's doing what?",
+     0.4,
+     4.99
+    ],
+    [
+     1,
+     "I'd like to do the interviews. I've already emailed someone at the water plant.",
+     5.19,
+     9.58
+    ],
+    [
+     2,
+     "Already? We only got the topic yesterday.",
+     9.84,
+     12.33
+    ],
+    [
+     1,
+     "I know, but she's only in on Tuesdays. If I'd waited, we'd have missed her.",
+     12.59,
+     17.01
+    ],
+    [
+     0,
+     "No, that's great. I'll take the history part. I like old maps, and the library's got a whole drawer of them.",
+     17.16,
+     23.36
+    ],
+    [
+     2,
+     "So that leaves me with the statistics. Again.",
+     23.42,
+     25.98
+    ],
+    [
+     0,
+     "You don't have to. You're just really good at them.",
+     26.21,
+     28.41
+    ],
+    [
+     2,
+     "I'm good at them because I always end up with them. I was kind of hoping to do the speaking part this time.",
+     28.7,
+     34.31
+    ],
+    [
+     1,
+     "Really? You told me that you hate talking in front of people.",
+     34.51,
+     37.78
+    ],
+    [
+     2,
+     "I do. That's sort of the point. I've got job interviews in the spring, and I'd like to be terrible at it here first.",
+     37.98,
+     43.69
+    ],
+    [
+     0,
+     "Fair enough! Then what if we all speak, five minutes each, and Renee does the numbers with me? I'm slow, but I can add.",
+     43.91,
+     50.72
+    ],
+    [
+     1,
+     "I'm okay with that. But Professor Hale said that one person has to give the introduction and the conclusion. She doesn't like it when it jumps around.",
+     50.87,
+     60.02
+    ],
+    [
+     2,
+     "Then I'll do those two. That's only about three minutes, and I can write it out.",
+     60.27,
+     63.94
+    ],
+    [
+     0,
+     "Don't read it, though. She took marks off the last group for reading.",
+     64.02,
+     67.43
+    ],
+    [
+     2,
+     "Then I'd better start practising on my cat.",
+     67.66,
+     70.11
+    ],
+    [
+     1,
+     "One thing worries me. Last time, we put the slides together the night before, and I was up until three.",
+     70.24,
+     76.49
+    ],
+    [
+     0,
+     "That was my fault. I sent you mine at midnight.",
+     76.76,
+     79.23
+    ],
+    [
+     1,
+     "I wasn't going to say anything. But could we have everything in by the seventeenth?",
+     79.3,
+     84.27
+    ],
+    [
+     0,
+     "You'll have mine on the sixteenth. I owe you that.",
+     84.33,
+     86.78
+    ],
+    [
+     2,
+     "And I'll bring the food on the seventeenth, and we'll run through it out loud.",
+     87.05,
+     90.64
+    ],
+    [
+     1,
+     "Not the cat, though. I'm allergic.",
+     90.91,
+     92.71
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Renee contacted the water plant quickly because",
+     "o": [
+      "she wants to work at the plant.",
+      "she was told the topic early.",
+      "the person she needs is rarely there.",
+      "the project is due in a few days."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "The woman works there only one day a week.",
+     "w": [
+      "Nobody says this.",
+      "They all got the topic yesterday.",
+      "",
+      "They have two weeks."
+     ]
+    },
+    {
+     "q": "Paul is unhappy at first because he",
+     "o": [
+      "missed the last meeting.",
+      "wanted to do the interviews.",
+      "finds statistics too difficult.",
+      "is given the same job every time."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "The word \"Again\" shows that he is tired of it.",
+     "w": [
+      "Nobody says this.",
+      "Renee wants those.",
+      "He is good at them.",
+      ""
+     ]
+    },
+    {
+     "q": "Paul wants to speak in the presentation in order to",
+     "o": [
+      "show that he is not nervous.",
+      "get a better mark than Kofi.",
+      "please Professor Hale.",
+      "prepare for something later."
+     ],
+     "a": 3,
+     "e": 9,
+     "x": "He wants to practise before his interviews.",
+     "w": [
+      "He says he hates speaking.",
+      "Nobody says this.",
+      "She has rules, but that is not his reason.",
+      ""
+     ]
+    },
+    {
+     "q": "Kofi suggests that the statistics should be",
+     "o": [
+      "shared by him and Renee.",
+      "checked by the professor.",
+      "left out of the presentation.",
+      "done by Paul one more time."
+     ],
+     "a": 0,
+     "e": 10,
+     "x": "Kofi and Renee will do the numbers together.",
+     "w": [
+      "",
+      "Nobody says this.",
+      "Nobody says this.",
+      "He says Paul does not have to."
+     ]
+    },
+    {
+     "q": "According to Renee, Professor Hale prefers",
+     "o": [
+      "students who write out their words.",
+      "one person to open and close the talk.",
+      "three speakers of equal length.",
+      "a talk with many different speakers."
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "The same person should begin and end.",
+     "w": [
+      "She takes marks off for reading.",
+      "",
+      "That was Kofi's idea.",
+      "She does not like it to jump around."
+     ]
+    },
+    {
+     "q": "Kofi warns Paul that he should not",
+     "o": [
+      "read his part aloud from a page.",
+      "speak for more than three minutes.",
+      "practise at home.",
+      "change what he has written."
+     ],
+     "a": 0,
+     "e": 13,
+     "x": "The last group lost marks for reading.",
+     "w": [
+      "",
+      "Three minutes is only the length.",
+      "Paul jokes about practising on his cat.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Last time, Renee had to work late because",
+     "o": [
+      "she forgot about the slides.",
+      "Kofi was slow to send his part.",
+      "Paul did not finish the statistics.",
+      "her computer stopped working."
+     ],
+     "a": 1,
+     "e": 16,
+     "x": "Kofi says it was his fault.",
+     "w": [
+      "She was waiting for them.",
+      "",
+      "Nobody says this.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "On the seventeenth, the group will",
+     "o": [
+      "give the presentation in class.",
+      "meet the woman from the water plant.",
+      "practise the whole presentation.",
+      "start to make the slides."
+     ],
+     "a": 2,
+     "e": 19,
+     "x": "\"Run through\" means practise from start to end.",
+     "w": [
+      "That is on the twentieth.",
+      "She works on Tuesdays.",
+      "",
+      "Everything must be ready by then."
+     ]
+    }
+   ]
+  }
+ ]
+}

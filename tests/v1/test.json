@@ -1,0 +1,304 @@
+{
+ "id": "v1",
+ "task": 6,
+ "hard": 1,
+ "title": "Should schools ban homework?",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 161.0,
+   "lines": [
+    [
+     0,
+     "For more than a century, homework has been as much a part of school life as pencils and lunch bags.",
+     0.4,
+     6.18
+    ],
+    [
+     0,
+     "In the district of Marlow, that may be about to change.",
+     6.6,
+     9.67
+    ],
+    [
+     0,
+     "Next month, trustees will vote on a proposal to end homework for all children under the age of twelve.",
+     10.04,
+     15.82
+    ],
+    [
+     0,
+     "The proposal was put forward by Dr. Elaine Porter, a psychologist who has advised the district for nine years.",
+     16.31,
+     23.54
+    ],
+    [
+     0,
+     "Porter points to a survey of eight hundred local families, in which almost half described homework as the main cause of arguments at home.",
+     23.9,
+     32.05
+    ],
+    [
+     0,
+     "She maintains that young children learn a great deal after school, but not from worksheets.",
+     32.33,
+     37.26
+    ],
+    [
+     0,
+     "They learn by cooking, by building things, and by being bored.",
+     37.52,
+     40.81
+    ],
+    [
+     0,
+     "She also raises the question of fairness.",
+     41.25,
+     43.58
+    ],
+    [
+     0,
+     "A child with a quiet room and an educated parent, she says, is not doing the same homework as a child who shares a kitchen table with three brothers.",
+     43.87,
+     53.21
+    ],
+    [
+     0,
+     "Not everyone in the district is persuaded.",
+     53.48,
+     55.94
+    ],
+    [
+     0,
+     "Martin Oyelaran has taught grade five for twenty-two years, and he believes that the proposal confuses bad homework with homework in general.",
+     56.25,
+     64.76
+    ],
+    [
+     0,
+     "He agrees that nobody benefits from forty identical math problems.",
+     65.22,
+     69.42
+    ],
+    [
+     0,
+     "But fifteen minutes of reading, he argues, builds a habit that cannot be created in the classroom.",
+     69.78,
+     75.28
+    ],
+    [
+     0,
+     "Oyelaran is also concerned that parents will lose their clearest view of what their children are struggling with.",
+     75.7,
+     82.1
+    ],
+    [
+     0,
+     "In his experience, it is often a parent at the kitchen table, not a teacher, who first notices that a child cannot see the page properly.",
+     82.41,
+     91.07
+    ],
+    [
+     0,
+     "A third position comes from the parents' council, led by Sunita Rao.",
+     91.38,
+     95.62
+    ],
+    [
+     0,
+     "The council surveyed its own members, and found them divided almost exactly in two.",
+     95.98,
+     101.03
+    ],
+    [
+     0,
+     "Rao therefore suggests a compromise.",
+     101.42,
+     103.54
+    ],
+    [
+     0,
+     "Homework would continue, but it would be optional, and it would never be graded.",
+     103.9,
+     108.04
+    ],
+    [
+     0,
+     "Porter has called this a step in the right direction.",
+     108.3,
+     111.01
+    ],
+    [
+     0,
+     "Oyelaran is less enthusiastic.",
+     111.44,
+     113.55
+    ],
+    [
+     0,
+     "In his view, optional homework will be done by precisely the children who need it least, and the gap that worries Dr. Porter will only become wider.",
+     113.84,
+     122.76
+    ],
+    [
+     0,
+     "Research does not settle the matter.",
+     123.22,
+     125.11
+    ],
+    [
+     0,
+     "Most studies find that homework has little effect on test results before the age of eleven, and a moderate effect afterwards.",
+     125.51,
+     132.77
+    ],
+    [
+     0,
+     "However, very few of these studies have looked at anything other than test results.",
+     133.24,
+     137.91
+    ],
+    [
+     0,
+     "We know almost nothing, for example, about whether homework teaches children to manage their time.",
+     138.3,
+     144.15
+    ],
+    [
+     0,
+     "What is striking about the debate in Marlow is how much the two main speakers have in common.",
+     144.6,
+     149.79
+    ],
+    [
+     0,
+     "Both want children to read more, and both would happily throw away the worksheets.",
+     150.27,
+     154.88
+    ],
+    [
+     0,
+     "Perhaps the trustees should begin there, rather than with a vote that forces them to choose a side.",
+     155.21,
+     160.55
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Dr. Porter supports the proposal partly because homework",
+     "o": [
+      "is not popular with teachers.",
+      "is too difficult for young children.",
+      "takes time away from sports.",
+      "creates tension within families."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "Almost half of the families said homework causes arguments.",
+     "w": [
+      "The teacher in the report supports it.",
+      "She does not say it is difficult.",
+      "She talks about cooking and building, not sports.",
+      ""
+     ]
+    },
+    {
+     "q": "Porter uses the example of the kitchen table to show that",
+     "o": [
+      "brothers can help each other with homework.",
+      "children do not have equal conditions at home.",
+      "children should work in a quiet school.",
+      "families should spend more time together."
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "Some children have a quiet room, and others do not.",
+     "w": [
+      "The brothers make it harder to work.",
+      "",
+      "She wants no homework, not another place for it.",
+      "She does not say this."
+     ]
+    },
+    {
+     "q": "Oyelaran agrees with Porter that",
+     "o": [
+      "reading can only be taught in class.",
+      "parents should stay out of schoolwork.",
+      "repetitive exercises are not useful.",
+      "homework should end for young children."
+     ],
+     "a": 2,
+     "e": 11,
+     "x": "He dislikes bad homework, but not all homework.",
+     "w": [
+      "He says the habit needs reading at home.",
+      "He wants parents to see the work.",
+      "",
+      "He is against the proposal."
+     ]
+    },
+    {
+     "q": "According to Oyelaran, homework allows parents to",
+     "o": [
+      "discover problems that a teacher might miss.",
+      "do the work for their children.",
+      "check the results of their children's eye tests.",
+      "judge the quality of the teacher."
+     ],
+     "a": 0,
+     "e": 14,
+     "x": "The parent sees the problem before the teacher.",
+     "w": [
+      "",
+      "He does not say this.",
+      "A parent notices the problem first. There is no test.",
+      "It is about the child, not the teacher."
+     ]
+    },
+    {
+     "q": "Oyelaran's criticism of Rao's compromise is that it would",
+     "o": [
+      "give teachers more work to grade.",
+      "be refused by the parents on the council.",
+      "increase the difference between students.",
+      "be too expensive for the district."
+     ],
+     "a": 2,
+     "e": 21,
+     "x": "Only the good students would do optional homework.",
+     "w": [
+      "The homework would not be graded.",
+      "The council suggested it.",
+      "",
+      "Nobody talks about cost."
+     ]
+    },
+    {
+     "q": "The presenter concludes that the trustees should",
+     "o": [
+      "vote for the proposal next month.",
+      "wait for better research.",
+      "choose the compromise.",
+      "start from what both sides agree on."
+     ],
+     "a": 3,
+     "e": 26,
+     "x": "Both want more reading and fewer worksheets.",
+     "w": [
+      "The presenter does not like a vote that forces a choice.",
+      "Research is mentioned, but this is not the advice.",
+      "The presenter does not choose one of the plans.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

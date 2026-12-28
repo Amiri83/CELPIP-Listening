@@ -1,0 +1,316 @@
+{
+ "id": "v8",
+ "task": 6,
+ "hard": 1,
+ "title": "Museums and their entrance fees",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 151.8,
+   "lines": [
+    [
+     0,
+     "On the first of September, the Lanford City Museum did something that most museums only talk about.",
+     0.4,
+     6.46
+    ],
+    [
+     0,
+     "It removed its entrance fee.",
+     6.83,
+     8.41
+    ],
+    [
+     0,
+     "A year later, the results are in, and like most interesting results, they can be read in more than one way.",
+     8.67,
+     14.84
+    ],
+    [
+     0,
+     "The number of visits went up by sixty-two percent.",
+     15.16,
+     17.98
+    ],
+    [
+     0,
+     "Director Olivia Tran is delighted.",
+     18.24,
+     20.63
+    ],
+    [
+     0,
+     "She says that a museum with a ticket price is a shop, and that a museum without one is a library.",
+     20.93,
+     26.93
+    ],
+    [
+     0,
+     "People no longer feel that they have to stay for three hours to get their money's worth.",
+     27.25,
+     32.09
+    ],
+    [
+     0,
+     "Office workers come in for ten minutes at lunch, and look at a single painting.",
+     32.59,
+     36.87
+    ],
+    [
+     0,
+     "Tran also reports that donations have doubled, although she concedes that they cover less than half of the income that was lost.",
+     37.28,
+     44.92
+    ],
+    [
+     0,
+     "The rest is being paid by the city, and that is where the argument begins.",
+     45.25,
+     49.6
+    ],
+    [
+     0,
+     "Councillor Dennis Agnew has examined the figures more closely.",
+     50.0,
+     53.95
+    ],
+    [
+     0,
+     "He found that visits had risen, but that the number of visitors had not.",
+     54.34,
+     58.44
+    ],
+    [
+     0,
+     "To put it another way, many of the people who used to come are simply coming more often.",
+     58.82,
+     63.98
+    ],
+    [
+     0,
+     "Three-quarters of them still live in the four wealthiest parts of the city.",
+     64.38,
+     68.41
+    ],
+    [
+     0,
+     "Agnew has nothing against art lovers.",
+     68.75,
+     71.05
+    ],
+    [
+     0,
+     "But he asks why a family on the east side, who never go, should pay taxes so that a banker can see the same painting twice.",
+     71.4,
+     79.1
+    ],
+    [
+     0,
+     "He would bring back the fee, and use the money to take the museum to people who do not come.",
+     79.48,
+     84.65
+    ],
+    [
+     0,
+     "One might expect the head of the east side community centre to agree with him.",
+     84.96,
+     89.29
+    ],
+    [
+     0,
+     "Fatima Idris does not.",
+     89.64,
+     91.26
+    ],
+    [
+     0,
+     "In her opinion, a van full of paintings is a nice afternoon, but it sends a message, which is that the real museum is for somebody else.",
+     91.67,
+     100.69
+    ],
+    [
+     0,
+     "Idris thinks that the price was never the true barrier.",
+     101.01,
+     104.08
+    ],
+    [
+     0,
+     "She once took a group of teenagers to the museum on a free day.",
+     104.4,
+     107.57
+    ],
+    [
+     0,
+     "They were followed from room to room by a guard, and two of them have refused to go back.",
+     107.84,
+     112.56
+    ],
+    [
+     0,
+     "What would make a difference, she says, is to hire guards, guides, and designers from her side of the city.",
+     113.0,
+     119.06
+    ],
+    [
+     0,
+     "Tran has listened.",
+     119.42,
+     120.64
+    ],
+    [
+     0,
+     "In the spring, the museum trained twelve young people from the east side as guides, and paid them.",
+     120.94,
+     126.61
+    ],
+    [
+     0,
+     "Their tours are given in five languages, and are full every weekend.",
+     126.98,
+     131.19
+    ],
+    [
+     0,
+     "It is too early to draw firm conclusions, but there is one small sign.",
+     131.44,
+     135.67
+    ],
+    [
+     0,
+     "In the past two months, for the first time, the share of visitors from the east side has begun to rise.",
+     135.98,
+     142.04
+    ],
+    [
+     0,
+     "None of this tells us whether museums should be free.",
+     142.44,
+     145.12
+    ],
+    [
+     0,
+     "It does suggest that a price is only the easiest part of the wall to see, and the easiest to take down.",
+     145.52,
+     151.47
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Tran compares a free museum to a library because people",
+     "o": [
+      "must be quiet inside.",
+      "stay for several hours.",
+      "can borrow the paintings for free.",
+      "can come in briefly whenever they like."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "Without a ticket, a short visit feels fine.",
+     "w": [
+      "Nobody says this.",
+      "They no longer feel they must stay for three hours.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "Donations to the museum have",
+     "o": [
+      "fallen since the fee was removed.",
+      "increased, but not enough.",
+      "come mainly from the city.",
+      "replaced the money from tickets."
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "They doubled, but the museum still needs city money.",
+     "w": [
+      "They have doubled.",
+      "",
+      "The city pays the rest.",
+      "They cover less than half of it."
+     ]
+    },
+    {
+     "q": "Agnew's study of the figures showed that",
+     "o": [
+      "the same people were visiting more often.",
+      "fewer people were visiting.",
+      "the museum had made a mistake in counting.",
+      "visitors now came from all parts of the city."
+     ],
+     "a": 0,
+     "e": 11,
+     "x": "More visits, but not more visitors. This difference is the trap.",
+     "w": [
+      "",
+      "The number of visitors did not rise. It did not fall.",
+      "The figures are correct.",
+      "Three-quarters are from the richest parts."
+     ]
+    },
+    {
+     "q": "Idris does not support Agnew's idea because it",
+     "o": [
+      "would be too expensive for the city.",
+      "has already been tried on the east side of the city.",
+      "suggests that some people do not belong in the museum.",
+      "would damage the paintings."
+     ],
+     "a": 2,
+     "e": 19,
+     "x": "A van brings paintings, but it tells people to stay away from the real place.",
+     "w": [
+      "She does not talk about cost.",
+      "Nobody says this.",
+      "",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "The story of the teenagers shows that",
+     "o": [
+      "being made to feel unwelcome is a barrier.",
+      "the free day was too crowded.",
+      "guards are needed in every room.",
+      "most teenagers are not interested in art."
+     ],
+     "a": 0,
+     "e": 22,
+     "x": "They could enter for free, but they did not feel welcome.",
+     "w": [
+      "",
+      "Nobody says this.",
+      "The guard was the problem.",
+      "They went, but they were followed."
+     ]
+    },
+    {
+     "q": "The presenter's conclusion is that removing the price",
+     "o": [
+      "should be done by all museums.",
+      "solved the main problem.",
+      "is only a first step.",
+      "was a mistake."
+     ],
+     "a": 2,
+     "e": 30,
+     "x": "There are other barriers that you can't see so easily.",
+     "w": [
+      "\"None of this tells us whether museums should be free.\"",
+      "It is only \"the easiest part of the wall\".",
+      "",
+      "The presenter does not say this."
+     ]
+    }
+   ]
+  }
+ ]
+}

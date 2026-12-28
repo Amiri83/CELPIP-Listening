@@ -1,0 +1,320 @@
+{
+ "id": "g6",
+ "task": 5,
+ "hard": 1,
+ "title": "The late train",
+ "intro": "You will hear a discussion between three friends at a train station. On the left is Carla, in the middle is Ben, and on the right is Yusuf. They are on their way to a concert.",
+ "who": [
+  "W",
+  "M",
+  "M"
+ ],
+ "names": [
+  "Carla",
+  "Ben",
+  "Yusuf"
+ ],
+ "secs": [
+  {
+   "dur": 95.6,
+   "lines": [
+    [
+     0,
+     "It's just gone up to fifty minutes. It was twenty when we got here.",
+     0.4,
+     4.11
+    ],
+    [
+     1,
+     "So we'd get in at seven forty. And the doors close at eight.",
+     4.4,
+     7.83
+    ],
+    [
+     2,
+     "The doors close, but they never start on time. When I saw them in Ottawa, they came on at nine.",
+     7.97,
+     13.56
+    ],
+    [
+     0,
+     "That was a bar, Yusuf. This is a concert hall. They shut the doors, and you stand in the hallway until the break.",
+     13.67,
+     19.73
+    ],
+    [
+     1,
+     "Can we drive? We could still make it if we left now.",
+     19.97,
+     22.79
+    ],
+    [
+     0,
+     "In whose car? Mine's at the shop, and you came on a bicycle.",
+     22.89,
+     26.28
+    ],
+    [
+     2,
+     "My sister might lend me hers. She lives ten minutes from here. But she's going to want to know why I never brought back the last thing I borrowed.",
+     26.43,
+     34.15
+    ],
+    [
+     1,
+     "What was the last thing?",
+     34.21,
+     35.36
+    ],
+    [
+     2,
+     "Her other car.",
+     35.61,
+     36.82
+    ],
+    [
+     0,
+     "No. We're not doing that. What about the bus? There's one at ten past, from the other side of the street.",
+     37.09,
+     42.47
+    ],
+    [
+     1,
+     "It takes two hours, though, doesn't it? It stops at every farm.",
+     42.76,
+     46.22
+    ],
+    [
+     0,
+     "Not the express. I took it at Thanksgiving. It's an hour and fifteen.",
+     46.4,
+     50.2
+    ],
+    [
+     2,
+     "So it gets in at seven twenty-five. That's before the train.",
+     50.27,
+     54.15
+    ],
+    [
+     1,
+     "If the train even comes. Fifty minutes means they've no idea.",
+     54.22,
+     57.79
+    ],
+    [
+     0,
+     "What about our tickets for this? They were thirty-four dollars each.",
+     57.87,
+     61.11
+    ],
+    [
+     1,
+     "You get your money back if it's over an hour. I read the sign while Yusuf was buying his sandwich.",
+     61.36,
+     67.08
+    ],
+    [
+     0,
+     "But it's only fifty.",
+     67.24,
+     68.45
+    ],
+    [
+     1,
+     "Give it five minutes.",
+     68.53,
+     69.6
+    ],
+    [
+     2,
+     "I'd sooner lose thirty-four dollars than miss the first song. That's the one I learned guitar for.",
+     69.89,
+     75.65
+    ],
+    [
+     0,
+     "You play guitar?",
+     75.79,
+     76.88
+    ],
+    [
+     2,
+     "I said I learned it for that. I didn't say I'd learned it.",
+     77.02,
+     80.4
+    ],
+    [
+     1,
+     "Okay, look, it's three minutes past. Let's go and stand at the bus stop. I'll run back in and check the board at the last second.",
+     80.45,
+     88.02
+    ],
+    [
+     0,
+     "Fine. But if you miss the bus because you're looking at the train, we're not waiting.",
+     88.15,
+     92.34
+    ],
+    [
+     1,
+     "That seems fair.",
+     92.39,
+     93.39
+    ],
+    [
+     2,
+     "And I'm keeping your ticket.",
+     93.54,
+     95.52
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Carla mentions that this is a concert hall to show that",
+     "o": [
+      "the show will not start until nine.",
+      "the music will be quieter.",
+      "being late would be a serious problem.",
+      "the seats will be more comfortable."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "In a concert hall, late people must wait outside.",
+     "w": [
+      "That was Yusuf's experience in a bar.",
+      "Nobody says this.",
+      "",
+      "Nobody talks about the seats."
+     ]
+    },
+    {
+     "q": "Ben suggests driving, but the problem is that",
+     "o": [
+      "none of them has a car there.",
+      "it would take longer than the train.",
+      "the roads are closed.",
+      "Carla is too tired to drive."
+     ],
+     "a": 0,
+     "e": 5,
+     "x": "Carla's car is at the shop, and Ben came by bike.",
+     "w": [
+      "",
+      "He thinks they could still make it.",
+      "Nobody says this.",
+      "Her car is being repaired."
+     ]
+    },
+    {
+     "q": "Yusuf is probably not the best person to ask his sister for a car because he",
+     "o": [
+      "lives too far from her.",
+      "had an accident in her other car.",
+      "did not return one that he borrowed.",
+      "does not know how to drive."
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "The last thing he borrowed was her other car!",
+     "w": [
+      "She lives ten minutes away.",
+      "Nobody says this.",
+      "",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Ben is wrong about the bus because he",
+     "o": [
+      "took it at Thanksgiving.",
+      "does not know there is a faster one.",
+      "has read the wrong sign.",
+      "thinks it leaves from another street."
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "There is an express that takes 1 hour 15 minutes.",
+     "w": [
+      "Carla took it.",
+      "",
+      "The sign was about refunds.",
+      "Carla says where it leaves from."
+     ]
+    },
+    {
+     "q": "Compared with the train, the express bus should arrive",
+     "o": [
+      "after the doors have closed.",
+      "at the same time.",
+      "a little later.",
+      "a little earlier."
+     ],
+     "a": 3,
+     "e": 12,
+     "x": "The bus arrives at 7:25 and the train at 7:40.",
+     "w": [
+      "The doors close at eight.",
+      "7:25 is before 7:40.",
+      "It is before the train.",
+      ""
+     ]
+    },
+    {
+     "q": "Passengers can get their money back if the train",
+     "o": [
+      "is more than an hour late.",
+      "is replaced by a bus.",
+      "is more than fifty minutes late.",
+      "arrives after eight o'clock."
+     ],
+     "a": 0,
+     "e": 15,
+     "x": "Ben thinks the delay will soon be over an hour.",
+     "w": [
+      "",
+      "Nobody says this.",
+      "Fifty minutes is the delay now.",
+      "Eight is when the doors close."
+     ]
+    },
+    {
+     "q": "From what Yusuf says about the guitar, we can tell that he",
+     "o": [
+      "has played since he was a child.",
+      "does not like the first song.",
+      "is going to play at the concert.",
+      "did not learn to play it very well."
+     ],
+     "a": 3,
+     "e": 20,
+     "x": "He started to learn, but he did not succeed.",
+     "w": [
+      "Nobody says this.",
+      "It is his favourite reason to go.",
+      "He is only going to listen.",
+      ""
+     ]
+    },
+    {
+     "q": "At the end, Ben will",
+     "o": [
+      "give his concert ticket away.",
+      "look at the train information one more time.",
+      "ask for his money back.",
+      "stay behind at the station and take the train."
+     ],
+     "a": 1,
+     "e": 21,
+     "x": "He will check the board just before the bus leaves.",
+     "w": [
+      "Yusuf only keeps it as a joke.",
+      "",
+      "He does not have time for that now.",
+      "He will take the bus with them."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "g4",
+ "task": 5,
+ "hard": 1,
+ "title": "The bakery window",
+ "intro": "You will hear a discussion between three people who run a bakery together. On the left is Hugo, in the middle is Anya, and on the right is Tess.",
+ "who": [
+  "M",
+  "W",
+  "W"
+ ],
+ "names": [
+  "Hugo",
+  "Anya",
+  "Tess"
+ ],
+ "secs": [
+  {
+   "dur": 91.5,
+   "lines": [
+    [
+     0,
+     "Okay, I'll say it. I think we should stop making the sourdough.",
+     0.4,
+     3.75
+    ],
+    [
+     1,
+     "Hugo! It's the first thing we ever sold.",
+     3.91,
+     6.17
+    ],
+    [
+     0,
+     "I know, and I love it. But it takes two days, and we throw out a third of it. I did the math last night.",
+     6.42,
+     12.16
+    ],
+    [
+     2,
+     "He's not wrong about the waste. I'm the one who carries it out.",
+     12.32,
+     15.35
+    ],
+    [
+     1,
+     "That's in the summer, though. In the winter, there's a line for it.",
+     15.6,
+     18.93
+    ],
+    [
+     0,
+     "There was a line. Before the supermarket started making its own.",
+     19.1,
+     22.62
+    ],
+    [
+     1,
+     "You can't call that sourdough. It's a sponge with a costume on.",
+     22.8,
+     26.3
+    ],
+    [
+     2,
+     "What if we only made it on Fridays and Saturdays? People would know when to come.",
+     26.59,
+     30.73
+    ],
+    [
+     0,
+     "I'd still have to feed the starter every day. The work's in the starter, not in the baking.",
+     30.93,
+     35.49
+    ],
+    [
+     2,
+     "Oh. I didn't realize that. I thought it was the oven time.",
+     35.66,
+     38.68
+    ],
+    [
+     1,
+     "Then let me look after the starter. I'm here at five, anyway.",
+     38.96,
+     42.22
+    ],
+    [
+     0,
+     "You've got enough to do. You nearly fell asleep in the icing on Tuesday.",
+     42.34,
+     46.18
+    ],
+    [
+     1,
+     "That was one time!",
+     46.47,
+     47.6
+    ],
+    [
+     2,
+     "Can I say what I'm really worried about? It's not the bread. It's that people walk past. I stood across the street yesterday for an hour, and forty people looked in, and six came through the door.",
+     47.66,
+     57.32
+    ],
+    [
+     0,
+     "Six? Out of forty?",
+     57.59,
+     58.77
+    ],
+    [
+     2,
+     "The window's full of cake boxes. Nobody can see that we bake here.",
+     58.9,
+     62.57
+    ],
+    [
+     1,
+     "She's right. When I was little, I used to stand outside Moretti's, just to watch him roll out the dough.",
+     62.7,
+     68.5
+    ],
+    [
+     0,
+     "So we put the bread table in the window?",
+     68.71,
+     70.65
+    ],
+    [
+     2,
+     "You put yourself in the window. You're the show, Hugo.",
+     70.83,
+     73.49
+    ],
+    [
+     0,
+     "I'm not wearing a hat.",
+     73.79,
+     74.98
+    ],
+    [
+     1,
+     "You're absolutely wearing a hat. And if they see you making sourdough, they'll buy sourdough.",
+     75.22,
+     80.19
+    ],
+    [
+     0,
+     "Hm. Fridays and Saturdays, then. For two months. And if I'm still throwing it out, we stop.",
+     80.27,
+     85.82
+    ],
+    [
+     1,
+     "Two months. Deal. I'll move the boxes tonight.",
+     86.02,
+     88.67
+    ],
+    [
+     2,
+     "And I'll go back across the street, and count again.",
+     88.75,
+     91.35
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Hugo wants to stop making sourdough because it",
+     "o": [
+      "takes a lot of time and does not all sell.",
+      "needs an oven they do not have.",
+      "costs more than the supermarket's bread.",
+      "is no longer popular with the owners."
+     ],
+     "a": 0,
+     "e": 2,
+     "x": "Two reasons: two days of work, and a lot of waste.",
+     "w": [
+      "",
+      "Nobody says this.",
+      "He does not compare prices.",
+      "He says he loves it."
+     ]
+    },
+    {
+     "q": "Anya believes that the waste",
+     "o": [
+      "began when they moved the cake boxes.",
+      "is caused by poor baking.",
+      "is less than Hugo says.",
+      "happens only at certain times of the year."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "She says in the winter there is a line for it.",
+     "w": [
+      "She will move the boxes tonight.",
+      "Nobody says this.",
+      "She does not question his number.",
+      ""
+     ]
+    },
+    {
+     "q": "Anya's opinion of the supermarket's bread is",
+     "o": [
+      "the same as Tess's.",
+      "mixed.",
+      "better than she expected.",
+      "very low."
+     ],
+     "a": 3,
+     "e": 6,
+     "x": "She means it is not real sourdough.",
+     "w": [
+      "Tess does not give an opinion.",
+      "She says nothing good about it.",
+      "She laughs at it.",
+      ""
+     ]
+    },
+    {
+     "q": "Tess's first idea does not help much because",
+     "o": [
+      "customers prefer to shop on weekdays.",
+      "the daily work would stay the same.",
+      "the oven is busy on Fridays.",
+      "Anya is too tired on weekends."
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "The starter needs care every day, even if they bake twice a week.",
+     "w": [
+      "Nobody says this.",
+      "",
+      "She thought the oven was the problem.",
+      "She was tired on Tuesday."
+     ]
+    },
+    {
+     "q": "Hugo does not accept Anya's offer because he",
+     "o": [
+      "wants Tess to do it instead.",
+      "thinks she is already working too hard.",
+      "does not trust her with the bread starter.",
+      "starts work earlier than she does."
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "She nearly fell asleep at work.",
+     "w": [
+      "Nobody says this.",
+      "",
+      "He is worried about her, not the bread.",
+      "She is there at five."
+     ]
+    },
+    {
+     "q": "What concerns Tess the most is that",
+     "o": [
+      "few of the people who pass come in.",
+      "other bakeries are opening nearby.",
+      "the shop opens too late.",
+      "the cake boxes are too expensive."
+     ],
+     "a": 0,
+     "e": 13,
+     "x": "She counted: only six of forty came in.",
+     "w": [
+      "",
+      "Moretti's is a memory from Anya's childhood.",
+      "Nobody says this.",
+      "The boxes block the view."
+     ]
+    },
+    {
+     "q": "Anya talks about Moretti's in order to",
+     "o": [
+      "suggest a new recipe.",
+      "explain where she learned to bake.",
+      "support the idea of baking in view.",
+      "complain about another business."
+     ],
+     "a": 2,
+     "e": 16,
+     "x": "Watching the baker made her stop, so it can work for them.",
+     "w": [
+      "Nobody says this.",
+      "She only watched.",
+      "",
+      "It is a happy memory."
+     ]
+    },
+    {
+     "q": "In the end, the three agree to",
+     "o": [
+      "stop selling sourdough in two months.",
+      "make sourdough every day.",
+      "test the bread for a limited time.",
+      "hire someone for the front window."
+     ],
+     "a": 2,
+     "e": 21,
+     "x": "It is a trial of two months.",
+     "w": [
+      "Only if it still does not sell.",
+      "Only on Fridays and Saturdays.",
+      "",
+      "Hugo will be in the window."
+     ]
+    }
+   ]
+  }
+ ]
+}

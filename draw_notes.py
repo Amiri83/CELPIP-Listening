@@ -11,9 +11,9 @@ SIZE = 60
 
 
 class Pen:
-    def __init__(self, im, seed):
+    def __init__(self, im, seed, size=SIZE):
         self.im, self.d, self.r = im, ImageDraw.Draw(im), random.Random(seed)
-        self.f = ImageFont.truetype(FONT, SIZE)
+        self.f = ImageFont.truetype(FONT, size)
         self.small = ImageFont.truetype(FONT, 42)
 
     def stroke(self, pts, ink=INK, w=4):
@@ -75,13 +75,14 @@ class Pen:
         return y
 
 
-def measure(parts, two):
+def measure(parts, two, names):
     """draws on a scratch page to learn the height"""
     im = Image.new('RGB', (W, 6000), PAPER)
-    return write(im, parts, two)
+    return write(im, parts, two, names)
 
 
-def write(im, parts, two):
+def write(im, parts, two, names):
+    if any(r[0] in '123' for s in parts for r in s): return write3(im, parts, names)
     p = Pen(im, 7); mid = W // 2; y0 = 2 * LINE - 8; tops = []
     room = (mid - PAD - 26) if two else W - 2 * PAD - 20
     if two:
@@ -100,14 +101,27 @@ def write(im, parts, two):
     return y0
 
 
-def draw(sid, parts, text):
-    path = f'tests/{sid}/notes.png'; sig = hashlib.sha256((STYLE + text).encode()).hexdigest()[:16]
+def write3(im, parts, names):
+    """three speakers, three columns with the names on top"""
+    p = Pen(im, 7, 50); y0 = 2 * LINE - 8; w = (W - 2 * 14) / 3; xs = [14 + w * i + (0 if i == 0 else 16) for i in range(3)]
+    for x, n in zip(xs, names):
+        e = p.word(x + 50, y0, n); p.stroke([(x + 44, y0 + 19), (e + 6, y0 + 17)])
+    y0 += LINE; cur = [y0] * 3; last = y0
+    for who, text, q in parts[0]:
+        i = int(who) - 1; y = max(cur[i], last); last = y; cur[i] = p.note(xs[i], y, w - 34, text, q)
+    y0 = max(cur)
+    for i in (1, 2): p.stroke([(14 + w * i + 2, LINE + 4), (14 + w * i - 2, y0 - LINE + 22)], INK, 4)
+    return y0
+
+
+def draw(sid, parts, text, names=()):
+    path = f'tests/{sid}/notes.png'; text += ' '.join(names) if parts[0][0][0] in '123' else ''; sig = hashlib.sha256((STYLE + text).encode()).hexdigest()[:16]
     if os.path.exists(path) and Image.open(path).info.get('notes') == sig: return False
     two = any(r[0] != 'N' for s in parts for r in s)
-    h = (measure(parts, two) // LINE + 1) * LINE
+    h = (measure(parts, two, names) // LINE + 1) * LINE
     im = Image.new('RGB', (W, h), PAPER); d = ImageDraw.Draw(im)
     for y in range(2 * LINE, h, LINE): d.line([(0, y), (W, y)], fill=RULE, width=2)
-    write(im, parts, two)
+    write(im, parts, two, names)
     meta = PngImagePlugin.PngInfo(); meta.add_text('notes', sig)
     im.quantize(24, dither=Image.Dither.NONE).save(path, pnginfo=meta)
     return True

@@ -1,0 +1,322 @@
+{
+ "id": "v10",
+ "task": 6,
+ "hard": 1,
+ "title": "Handwriting in a digital age",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 168.8,
+   "lines": [
+    [
+     0,
+     "When was the last time you wrote a whole page by hand?",
+     0.4,
+     3.11
+    ],
+    [
+     0,
+     "For most adults, the answer is measured in months.",
+     3.51,
+     6.05
+    ],
+    [
+     0,
+     "For a growing number of children, it may soon be never.",
+     6.45,
+     9.4
+    ],
+    [
+     0,
+     "The province of Eastmere is considering whether to remove handwriting from its primary schools, and to give the time to typing instead.",
+     9.89,
+     17.93
+    ],
+    [
+     0,
+     "The change is supported by Gavin Holt, who advises the province on technology.",
+     18.34,
+     23.33
+    ],
+    [
+     0,
+     "Holt regards handwriting as a beautiful skill, like riding a horse.",
+     23.78,
+     27.92
+    ],
+    [
+     0,
+     "He believes that it should be available to those who enjoy it, but that it no longer needs to be compulsory.",
+     28.32,
+     34.27
+    ],
+    [
+     0,
+     "He estimates that children spend about a hundred and forty hours learning to form letters.",
+     34.71,
+     39.64
+    ],
+    [
+     0,
+     "In that time, he says, they could learn to type at the speed at which they think.",
+     39.97,
+     44.01
+    ],
+    [
+     0,
+     "He adds that for children with certain difficulties, handwriting is not a skill at all, but a daily humiliation.",
+     44.29,
+     51.16
+    ],
+    [
+     0,
+     "Neuroscientist Miriam Adeyemi would like him to slow down.",
+     51.54,
+     54.95
+    ],
+    [
+     0,
+     "Her laboratory has recorded the brains of children as they learn new words.",
+     55.32,
+     59.53
+    ],
+    [
+     0,
+     "When the children wrote by hand, areas linked to memory were noticeably more active than when they typed.",
+     59.9,
+     65.77
+    ],
+    [
+     0,
+     "A month later, they also remembered more of the words.",
+     66.22,
+     69.23
+    ],
+    [
+     0,
+     "Adeyemi's explanation is that typing every letter feels the same, whereas writing each one is a different movement, and gives the brain something to hold on to.",
+     69.51,
+     79.14
+    ],
+    [
+     0,
+     "She is quick to say what her research does not prove.",
+     79.57,
+     82.24
+    ],
+    [
+     0,
+     "It concerns children between five and seven, and it says nothing about teenagers taking notes.",
+     82.66,
+     88.27
+    ],
+    [
+     0,
+     "Holt has responded that the difference, although real, was small, and that children could remember as much by other means.",
+     88.62,
+     95.85
+    ],
+    [
+     0,
+     "On this point, the two of them are perhaps closer than they sound.",
+     96.13,
+     99.33
+    ],
+    [
+     0,
+     "A rather different case is made by Philip Anand, who has spent thirty years in the provincial archive.",
+     99.62,
+     105.59
+    ],
+    [
+     0,
+     "Anand is not concerned with memory, but with reading.",
+     105.87,
+     108.83
+    ],
+    [
+     0,
+     "He notes that students who have never learned to join their letters often cannot read documents in which others have done so.",
+     109.27,
+     115.97
+    ],
+    [
+     0,
+     "He has met history students who needed a computer to read their own grandmother's letters.",
+     116.37,
+     121.11
+    ],
+    [
+     0,
+     "A society, he warns, can lose the key to its past in a single generation, without noticing that the door has closed.",
+     121.52,
+     129.22
+    ],
+    [
+     0,
+     "Anand does not want children to write beautifully.",
+     129.57,
+     132.19
+    ],
+    [
+     0,
+     "He would be content with twenty hours, spread over one year, so that they could at least recognize what they see.",
+     132.52,
+     138.67
+    ],
+    [
+     0,
+     "When the province asked parents, sixty-eight percent wished to keep handwriting.",
+     138.98,
+     143.03
+    ],
+    [
+     0,
+     "But when the same parents were asked how often they used it themselves, most mentioned only shopping lists and birthday cards.",
+     143.43,
+     150.7
+    ],
+    [
+     0,
+     "Perhaps the most sensible suggestion has come from a teacher, who wrote to the province to ask why it had to be one or the other.",
+     151.08,
+     158.61
+    ],
+    [
+     0,
+     "Her pupils write in the mornings, and type in the afternoons.",
+     158.95,
+     162.09
+    ],
+    [
+     0,
+     "She mentioned that the letter had been written by hand.",
+     162.44,
+     165.09
+    ],
+    [
+     0,
+     "She had then typed it, in case nobody could read it.",
+     165.49,
+     168.39
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Holt compares handwriting to riding a horse to suggest that it",
+     "o": [
+      "should be taught outdoors.",
+      "is dangerous for young children.",
+      "is pleasant but no longer necessary.",
+      "is difficult to learn at school."
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "People may do it because they like it, but it should not be required.",
+     "w": [
+      "Nobody says this.",
+      "Nobody says this.",
+      "",
+      "He talks about time, not difficulty."
+     ]
+    },
+    {
+     "q": "Holt also argues that handwriting lessons can",
+     "o": [
+      "be painful for some children.",
+      "improve a child's typing speed.",
+      "help children who have difficulties.",
+      "take more time than teachers admit."
+     ],
+     "a": 0,
+     "e": 9,
+     "x": "For some children, writing by hand makes them feel ashamed every day.",
+     "w": [
+      "",
+      "He wants typing instead.",
+      "He says the opposite.",
+      "He gives his own estimate only."
+     ]
+    },
+    {
+     "q": "Adeyemi's experiment found that children who wrote by hand",
+     "o": [
+      "remembered new words better.",
+      "learned to read earlier.",
+      "became tired more easily.",
+      "could type more quickly later."
+     ],
+     "a": 0,
+     "e": 13,
+     "x": "After a month, they knew more words.",
+     "w": [
+      "",
+      "The study was about remembering words.",
+      "Nobody says this.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Adeyemi is careful to explain that her results",
+     "o": [
+      "were taken from another laboratory.",
+      "apply only to a certain age group.",
+      "are the same for teenagers.",
+      "have been proved wrong by Holt."
+     ],
+     "a": 1,
+     "e": 16,
+     "x": "The children were five to seven years old.",
+     "w": [
+      "It was her own laboratory.",
+      "",
+      "She says the study tells us nothing about teenagers.",
+      "He says the difference is small but real."
+     ]
+    },
+    {
+     "q": "Philip Anand fears that without handwriting lessons, people will",
+     "o": [
+      "write less beautifully.",
+      "stop writing to their grandparents.",
+      "forget their family history.",
+      "be unable to read older documents."
+     ],
+     "a": 3,
+     "e": 21,
+     "x": "They can't read letters that are joined together.",
+     "w": [
+      "He does not want beautiful writing.",
+      "The letters are from a grandmother.",
+      "He talks about reading letters, not forgetting.",
+      ""
+     ]
+    },
+    {
+     "q": "The teacher's letter is used by the presenter to show that",
+     "o": [
+      "the province does not listen to teachers.",
+      "handwriting is difficult to read.",
+      "both skills can be taught.",
+      "parents do not use handwriting."
+     ],
+     "a": 2,
+     "e": 28,
+     "x": "Her students write in the morning and type in the afternoon.",
+     "w": [
+      "Nobody says this.",
+      "That is her joke at the end.",
+      "",
+      "That was in the survey."
+     ]
+    }
+   ]
+  }
+ ]
+}

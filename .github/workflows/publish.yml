@@ -3,7 +3,7 @@ name: Publish tests
 on:
   push:
     branches: [main]
-    paths: ['tests/**', 'pack.py', 'draw_notes.py', 'fonts/**', '.github/workflows/publish.yml']
+    paths: ['tests/**', 'pack.py', 'draw_notes.py', 'fonts/**', 'assets/index.html', '.github/workflows/publish.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -37,3 +37,8 @@ jobs:
           cd out && git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Publish ${GITHUB_SHA::7}"
           git push
+      - name: Publish the web version
+        run: |
+          cd site && git init -qb gh-pages && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Web version ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages

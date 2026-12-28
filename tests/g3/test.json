@@ -1,0 +1,302 @@
+{
+ "id": "g3",
+ "task": 5,
+ "hard": 1,
+ "title": "The noisy courtyard",
+ "intro": "You will hear a discussion between three neighbours. On the left is Bev, in the middle is Omar, and on the right is Linda. They are talking about the courtyard of their building.",
+ "who": [
+  "W",
+  "M",
+  "W"
+ ],
+ "names": [
+  "Bev",
+  "Omar",
+  "Linda"
+ ],
+ "secs": [
+  {
+   "dur": 96.3,
+   "lines": [
+    [
+     0,
+     "Thanks for coming down. So, the courtyard. I've had four complaints about the basketball hoop this week.",
+     0.4,
+     6.35
+    ],
+    [
+     1,
+     "Four complaints, or one person four times?",
+     6.53,
+     9.73
+    ],
+    [
+     0,
+     "Well, three of them were Mr. Haskett.",
+     9.82,
+     11.99
+    ],
+    [
+     2,
+     "He works nights, Omar. He's trying to sleep at four in the afternoon, and there's a ball going bang, bang, bang under his window.",
+     12.27,
+     19.16
+    ],
+    [
+     1,
+     "I get that. But my boys are eleven and thirteen, and if they're not down here, they're on their phones. I fought for a year to get that hoop.",
+     19.36,
+     26.89
+    ],
+    [
+     2,
+     "I'm not saying take it down. I'd hate that. I used to watch my own kids from that window.",
+     26.99,
+     32.48
+    ],
+    [
+     0,
+     "What if we had hours? Say, after five.",
+     32.7,
+     35.03
+    ],
+    [
+     1,
+     "In the winter, it's dark at five.",
+     35.14,
+     37.65
+    ],
+    [
+     0,
+     "Oh, right. I'm only thinking about summer.",
+     37.84,
+     40.12
+    ],
+    [
+     2,
+     "What about moving it? There's that corner by the garages. There's nobody above it but the storage rooms.",
+     40.28,
+     45.95
+    ],
+    [
+     1,
+     "Cars go through there, Linda. I wouldn't let them play there.",
+     46.01,
+     49.6
+    ],
+    [
+     2,
+     "Only on weekday mornings, though. By three, they're all parked.",
+     49.71,
+     53.32
+    ],
+    [
+     1,
+     "Hmm. All but the delivery van.",
+     53.38,
+     55.86
+    ],
+    [
+     0,
+     "We could put a chain across. We did that for the paving, and nobody minded.",
+     56.1,
+     60.3
+    ],
+    [
+     1,
+     "You know what, a chain might work. And honestly, the ground's flatter over there. They're always complaining about that slope.",
+     60.49,
+     66.99
+    ],
+    [
+     2,
+     "So who's going to talk to Mr. Haskett? He's not exactly my biggest fan, since the thing with the bicycle.",
+     67.16,
+     73.48
+    ],
+    [
+     1,
+     "I'll go. I've never actually spoken to him. I think I'd like him to know that they're good kids.",
+     73.69,
+     79.22
+    ],
+    [
+     0,
+     "Take one of them with you.",
+     79.36,
+     80.64
+    ],
+    [
+     1,
+     "Oh, that's smart. The little one. Nobody can stay mad at the little one.",
+     80.88,
+     85.02
+    ],
+    [
+     0,
+     "I'll have to ask the owner before we move anything. She'll want to know what it costs.",
+     85.16,
+     89.3
+    ],
+    [
+     2,
+     "It's four bolts. My son-in-law will do it for a beer.",
+     89.54,
+     92.84
+    ],
+    [
+     0,
+     "Then I'll tell her it's free. I don't think I'll mention the beer.",
+     92.95,
+     96.24
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Omar's question about the complaints suggests that he",
+     "o": [
+      "has complained about the noise himself.",
+      "thinks the number may be misleading.",
+      "did not know there was a problem.",
+      "believes Bev is not telling the truth."
+     ],
+     "a": 1,
+     "e": 1,
+     "x": "One person complained three times, so four sounds like more than it is.",
+     "w": [
+      "He defends the boys.",
+      "",
+      "He is not surprised by it.",
+      "He only questions how many people complained."
+     ]
+    },
+    {
+     "q": "Mr. Haskett is bothered by the noise because he",
+     "o": [
+      "lives above the garages.",
+      "has young children.",
+      "works at home in the afternoon.",
+      "sleeps during the day."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "He sleeps in the afternoon.",
+     "w": [
+      "Only storage rooms are above the garages.",
+      "Omar has children.",
+      "He works at night.",
+      ""
+     ]
+    },
+    {
+     "q": "Omar wants to keep the hoop mainly because",
+     "o": [
+      "Linda's children still use it.",
+      "he paid for it himself.",
+      "it makes the building worth more.",
+      "it keeps his sons active."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "Without it, they would only use their phones.",
+     "w": [
+      "Her children used to play there.",
+      "He \"fought\" for it. He does not say he paid.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "Bev's idea about hours would not work because",
+     "o": [
+      "the cars come back after five.",
+      "Mr. Haskett has to leave for work at five.",
+      "there is not enough light in the winter.",
+      "the boys finish school too late."
+     ],
+     "a": 2,
+     "e": 7,
+     "x": "After five there is no light in the winter.",
+     "w": [
+      "The cars are parked by three.",
+      "Nobody says when he leaves.",
+      "",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Omar's first objection to the corner by the garages is about",
+     "o": [
+      "the slope of the ground.",
+      "his children's safety.",
+      "the cost of moving the hoop.",
+      "the distance from his window."
+     ],
+     "a": 1,
+     "e": 10,
+     "x": "He is afraid of the cars.",
+     "w": [
+      "The slope is in the present place.",
+      "",
+      "The cost comes later.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Omar finally accepts the new place because",
+     "o": [
+      "the delivery van will stop coming to the building.",
+      "Linda promises to watch the boys.",
+      "access can be blocked, and the ground is better.",
+      "the owner has already agreed."
+     ],
+     "a": 2,
+     "e": 14,
+     "x": "A chain stops cars, and the ground is flatter.",
+     "w": [
+      "The van is a problem. The chain is the answer.",
+      "She does not promise this.",
+      "",
+      "Bev still has to ask her."
+     ]
+    },
+    {
+     "q": "Linda does not want to speak to Mr. Haskett because",
+     "o": [
+      "they had a problem in the past.",
+      "she agrees with him about the noise.",
+      "she has never met him.",
+      "he sleeps when she is at home."
+     ],
+     "a": 0,
+     "e": 15,
+     "x": "\"He's not my biggest fan\" means he does not like her.",
+     "w": [
+      "",
+      "She understands him, but that is not the reason.",
+      "That is Omar.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "What Bev will not tell the owner is that",
+     "o": [
+      "someone will be rewarded for the work.",
+      "the work needs only four bolts to finish.",
+      "Mr. Haskett has complained.",
+      "the hoop is going to be moved."
+     ],
+     "a": 0,
+     "e": 21,
+     "x": "She will say it is free, but the son-in-law gets a beer.",
+     "w": [
+      "",
+      "That is why it is cheap.",
+      "She does not say this.",
+      "She must ask about this."
+     ]
+    }
+   ]
+  }
+ ]
+}

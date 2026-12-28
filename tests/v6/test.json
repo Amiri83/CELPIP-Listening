@@ -1,0 +1,316 @@
+{
+ "id": "v6",
+ "task": 6,
+ "hard": 1,
+ "title": "Paying people to vote",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 152.6,
+   "lines": [
+    [
+     0,
+     "In the last local election in the city of Ardmore, just twenty-nine percent of adults voted.",
+     0.4,
+     5.26
+    ],
+    [
+     0,
+     "Among those under thirty, the figure was eleven.",
+     5.53,
+     8.2
+    ],
+    [
+     0,
+     "Worried by these numbers, the city has asked for ideas, and one of them has divided opinion more sharply than any election could.",
+     8.61,
+     15.79
+    ],
+    [
+     0,
+     "Political scientist Vera Lindqvist suggests that every person who votes should receive twenty-five dollars.",
+     16.12,
+     21.99
+    ],
+    [
+     0,
+     "She rejects the charge that this is a bribe.",
+     22.44,
+     25.07
+    ],
+    [
+     0,
+     "A bribe, she says, tells you how to vote.",
+     25.4,
+     27.86
+    ],
+    [
+     0,
+     "This would only tell you that your time has value.",
+     28.35,
+     31.08
+    ],
+    [
+     0,
+     "Lindqvist reminds her critics that a trip to vote is not free for everyone.",
+     31.34,
+     35.43
+    ],
+    [
+     0,
+     "A lawyer can go at lunch.",
+     35.75,
+     37.56
+    ],
+    [
+     0,
+     "A cleaner with two jobs may lose an hour's pay.",
+     37.98,
+     40.84
+    ],
+    [
+     0,
+     "In a small trial in a neighbouring town, turnout rose by fourteen points, and the largest increase was among people with the lowest incomes.",
+     41.13,
+     48.9
+    ],
+    [
+     0,
+     "Walter Drummond, a former judge, has read the same study, and reached the opposite conclusion.",
+     49.19,
+     54.08
+    ],
+    [
+     0,
+     "He does not deny that money brings people through the door.",
+     54.36,
+     57.49
+    ],
+    [
+     0,
+     "His concern is what happens to the reason they came.",
+     57.93,
+     60.98
+    ],
+    [
+     0,
+     "He compares voting to giving blood.",
+     61.46,
+     63.68
+    ],
+    [
+     0,
+     "In several countries, when donors were paid, some of the most faithful of them stopped coming, because an act of generosity had been turned into a small and badly paid job.",
+     64.01,
+     73.12
+    ],
+    [
+     0,
+     "Drummond predicts that once people are paid to vote, they will never again do it for nothing.",
+     73.39,
+     78.1
+    ],
+    [
+     0,
+     "A third view is that both of them are asking the wrong question.",
+     78.46,
+     81.81
+    ],
+    [
+     0,
+     "Isabel Moreau, who organizes activities for young people, says that her members do not stay home because they are poor, or because they are lazy.",
+     82.18,
+     90.07
+    ],
+    [
+     0,
+     "They stay home because nobody has ever asked for their opinion between elections.",
+     90.39,
+     94.74
+    ],
+    [
+     0,
+     "She describes a skate park that was promised by three mayors in a row, and never built.",
+     95.21,
+     99.82
+    ],
+    [
+     0,
+     "After that, she says, twenty-five dollars feels like an insult.",
+     100.27,
+     103.87
+    ],
+    [
+     0,
+     "Moreau would prefer to spend the money on a youth council, with a real budget, and real decisions to make.",
+     104.24,
+     109.78
+    ],
+    [
+     0,
+     "She believes that people who have won a small argument will turn up for a larger one.",
+     110.18,
+     114.51
+    ],
+    [
+     0,
+     "There is some support for each of these positions.",
+     114.87,
+     117.64
+    ],
+    [
+     0,
+     "Payments do seem to raise turnout, at least at first, but no trial has lasted for more than two elections.",
+     117.91,
+     123.91
+    ],
+    [
+     0,
+     "Youth councils are popular, but nobody has shown that their members go on to vote more often.",
+     124.32,
+     129.31
+    ],
+    [
+     0,
+     "The city's own report adds a point that all three have overlooked.",
+     129.75,
+     133.27
+    ],
+    [
+     0,
+     "When Ardmore moved its voting day from a Tuesday to a Saturday in 1998, turnout rose by nine points, at no cost at all.",
+     133.58,
+     141.45
+    ],
+    [
+     0,
+     "Eight years later, the day was moved back, because the staff had complained about working on weekends.",
+     141.88,
+     147.07
+    ],
+    [
+     0,
+     "Before the city buys a solution, it may wish to take another look at one that it already owned.",
+     147.42,
+     152.28
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Lindqvist says that the payment is not a bribe because it",
+     "o": [
+      "does not influence the choice of the voter.",
+      "has worked in a neighbouring town.",
+      "would be given only to people with low incomes.",
+      "is too small to matter."
+     ],
+     "a": 0,
+     "e": 5,
+     "x": "A bribe tells you what to choose. This does not.",
+     "w": [
+      "",
+      "The trial worked, but this is not her reason here.",
+      "Every person who votes would get it.",
+      "She does not say this."
+     ]
+    },
+    {
+     "q": "Lindqvist's example of a lawyer and a cleaner shows that",
+     "o": [
+      "cleaners are not interested in politics.",
+      "voting costs some people more than others.",
+      "everyone should have two jobs.",
+      "lawyers vote more carefully."
+     ],
+     "a": 1,
+     "e": 9,
+     "x": "The lawyer has free time, but the cleaner loses money.",
+     "w": [
+      "She says they may lose pay.",
+      "",
+      "Nobody says this.",
+      "She does not say this."
+     ]
+    },
+    {
+     "q": "Drummond mentions blood donors in order to show that",
+     "o": [
+      "judges should not discuss money.",
+      "giving blood is more important than voting.",
+      "payment can damage people's good intentions.",
+      "people will do anything for money."
+     ],
+     "a": 2,
+     "e": 15,
+     "x": "When it became a job, some generous people stopped.",
+     "w": [
+      "Nobody says this.",
+      "It is only a comparison.",
+      "",
+      "Some of them stopped when they were paid."
+     ]
+    },
+    {
+     "q": "According to Moreau, young people do not vote because they",
+     "o": [
+      "feel that no one listens to them.",
+      "cannot afford to take the time.",
+      "prefer to spend time at the skate park.",
+      "are not willing to make an effort."
+     ],
+     "a": 0,
+     "e": 19,
+     "x": "Mayors made promises and did not keep them.",
+     "w": [
+      "",
+      "That is Lindqvist's idea.",
+      "The park was never built.",
+      "She says they are not lazy."
+     ]
+    },
+    {
+     "q": "Regarding the evidence, the presenter says that",
+     "o": [
+      "all three ideas have failed.",
+      "youth councils clearly increase voting.",
+      "payments have been tested for many years.",
+      "there are gaps in the support for each idea."
+     ],
+     "a": 3,
+     "e": 25,
+     "x": "Each idea has some support, but also something missing.",
+     "w": [
+      "There is \"some support\" for each one.",
+      "Nobody has shown this.",
+      "No trial was longer than two elections.",
+      ""
+     ]
+    },
+    {
+     "q": "The presenter ends by recommending that the city should think about",
+     "o": [
+      "paying its staff more for weekend work.",
+      "holding elections on the weekend again.",
+      "buying a new voting system.",
+      "asking people to vote in 1998."
+     ],
+     "a": 1,
+     "e": 28,
+     "x": "Saturday voting raised turnout and cost nothing.",
+     "w": [
+      "The staff complained, but this is not the advice.",
+      "",
+      "\"Before the city buys a solution...\"",
+      "1998 is when the day was changed."
+     ]
+    }
+   ]
+  }
+ ]
+}

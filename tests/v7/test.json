@@ -1,0 +1,310 @@
+{
+ "id": "v7",
+ "task": 6,
+ "hard": 1,
+ "title": "Bringing back the wolves",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 166.4,
+   "lines": [
+    [
+     0,
+     "Nobody has seen a wolf in the Carrigan Hills since 1931.",
+     0.4,
+     5.22
+    ],
+    [
+     0,
+     "If a group of scientists has its way, that will change within three years.",
+     5.55,
+     10.01
+    ],
+    [
+     0,
+     "Their plan is to release fourteen animals in the northern part of the hills, and to let nature do the rest.",
+     10.45,
+     16.74
+    ],
+    [
+     0,
+     "The leader of the project, biologist Neil Abara, says that the hills are out of balance.",
+     17.03,
+     22.49
+    ],
+    [
+     0,
+     "Without a predator, the number of deer has grown to five times what the land can support.",
+     22.79,
+     28.04
+    ],
+    [
+     0,
+     "The deer eat young trees before they can grow, and without trees, the river banks are crumbling.",
+     28.49,
+     34.13
+    ],
+    [
+     0,
+     "Abara admits that hunting could reduce the deer.",
+     34.46,
+     38.0
+    ],
+    [
+     0,
+     "What hunting cannot do, he explains, is change the way they behave.",
+     38.34,
+     42.76
+    ],
+    [
+     0,
+     "Deer that fear wolves keep moving, and it is this movement that gives the plants a chance to recover.",
+     43.11,
+     49.06
+    ],
+    [
+     0,
+     "He is supported by the regional tourist board, which hopes that visitors will pay to hear a wolf at night.",
+     49.53,
+     55.69
+    ],
+    [
+     0,
+     "The people who would live closest to the wolves are less romantic about it.",
+     56.07,
+     60.59
+    ],
+    [
+     0,
+     "Eileen Garrity keeps six hundred sheep on the eastern side of the hills.",
+     61.04,
+     65.45
+    ],
+    [
+     0,
+     "She expects to lose some of them, and says that no scientist has been able to tell her how many.",
+     65.94,
+     71.55
+    ],
+    [
+     0,
+     "The project has offered to pay for every animal that is killed.",
+     71.95,
+     75.87
+    ],
+    [
+     0,
+     "Garrity replies that this misunderstands how a farm works.",
+     76.17,
+     80.2
+    ],
+    [
+     0,
+     "A frightened flock eats less, and produces fewer lambs, and nobody sends a cheque for a lamb that was never born.",
+     80.64,
+     87.32
+    ],
+    [
+     0,
+     "She also resents what she calls being educated by people who will go home at five o'clock.",
+     87.66,
+     93.34
+    ],
+    [
+     0,
+     "Between these two positions stands Tobias Wren, who has spent his career in regions where wolves did return.",
+     93.7,
+     100.32
+    ],
+    [
+     0,
+     "Wren agrees with Abara about the science, but he believes that such projects succeed or fail for other reasons.",
+     100.69,
+     107.44
+    ],
+    [
+     0,
+     "In his experience, the number of wolves matters less than who is in the room when the rules are written.",
+     107.89,
+     113.65
+    ],
+    [
+     0,
+     "In one valley, farmers were invited to help from the beginning.",
+     114.11,
+     118.08
+    ],
+    [
+     0,
+     "They were given dogs, fences, and the right to decide when a dangerous wolf should be removed.",
+     118.57,
+     124.29
+    ],
+    [
+     0,
+     "Ten years later, most of them opposed the wolves, but hardly any wished to end the project.",
+     124.63,
+     130.11
+    ],
+    [
+     0,
+     "In the next valley, where the decision was simply announced, half of the wolves were illegally shot within two years.",
+     130.47,
+     136.83
+    ],
+    [
+     0,
+     "Wren's advice to Abara is therefore unusual.",
+     137.29,
+     140.83
+    ],
+    [
+     0,
+     "He tells him to wait.",
+     141.26,
+     143.29
+    ],
+    [
+     0,
+     "A delay of two years would cost the project some of its funding, and perhaps some of its staff.",
+     143.56,
+     148.94
+    ],
+    [
+     0,
+     "Abara is reluctant, since the river, he says, is not going to wait.",
+     149.4,
+     153.77
+    ],
+    [
+     0,
+     "Garrity, for her part, says that she would come to a meeting, if someone asked her to one that had not already been decided.",
+     154.15,
+     161.19
+    ],
+    [
+     0,
+     "That may be the most hopeful sentence that anybody has spoken so far.",
+     161.51,
+     166.06
+    ]
+   ],
+   "qs": [
+    {
+     "q": "According to Abara, the main problem in the hills is that",
+     "o": [
+      "the river has become too deep.",
+      "hunters have killed most of the animals.",
+      "the trees are too old.",
+      "there are too many deer."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "With no wolves, the number of deer grew too much.",
+     "w": [
+      "The river banks are crumbling.",
+      "He says hunting could reduce the deer.",
+      "Young trees are eaten.",
+      ""
+     ]
+    },
+    {
+     "q": "Abara believes that wolves are better than hunting because they",
+     "o": [
+      "make the deer move around.",
+      "attract many tourists.",
+      "cost less money.",
+      "kill more deer."
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "When the deer move, the plants can grow again.",
+     "w": [
+      "",
+      "The tourist board hopes for this.",
+      "He does not talk about money.",
+      "He says the behaviour is what matters."
+     ]
+    },
+    {
+     "q": "Garrity is not satisfied with the offer of payment because",
+     "o": [
+      "it is lower than the price of a sheep.",
+      "it does not cover indirect losses.",
+      "it is only for the eastern side.",
+      "it would arrive too late."
+     ],
+     "a": 1,
+     "e": 15,
+     "x": "Frightened sheep have fewer lambs, and nobody pays for that.",
+     "w": [
+      "She does not say this.",
+      "",
+      "That is where her farm is.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Wren's two valleys show that wolves are more accepted when",
+     "o": [
+      "farmers grow to like them.",
+      "only a small number of wolves is released.",
+      "farmers are paid in advance.",
+      "local people help to make the decisions."
+     ],
+     "a": 3,
+     "e": 20,
+     "x": "In the valley where nobody asked, the wolves were shot.",
+     "w": [
+      "Most of them still opposed the wolves.",
+      "He says the number matters less.",
+      "They got dogs, fences and rights.",
+      ""
+     ]
+    },
+    {
+     "q": "Wren advises Abara to",
+     "o": [
+      "release more animals.",
+      "delay the project.",
+      "choose a different valley.",
+      "find new staff and money."
+     ],
+     "a": 1,
+     "e": 25,
+     "x": "He should wait two years and talk to people first.",
+     "w": [
+      "Nobody says this.",
+      "",
+      "He compares two valleys, but does not say this.",
+      "These could be lost because of a delay."
+     ]
+    },
+    {
+     "q": "The presenter finds hope in the fact that Garrity",
+     "o": [
+      "is willing to talk.",
+      "agrees with the science.",
+      "has been invited to a meeting.",
+      "has changed her mind about wolves."
+     ],
+     "a": 0,
+     "e": 28,
+     "x": "She will talk, but only if the decision is still open.",
+     "w": [
+      "",
+      "Wren agrees with the science.",
+      "She says \"if someone asked her\".",
+      "She has not."
+     ]
+    }
+   ]
+  }
+ ]
+}

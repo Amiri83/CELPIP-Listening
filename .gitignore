@@ -5,3 +5,5 @@ __pycache__/
 l[0-9_]*
 shots/
 dist/
+
+site/

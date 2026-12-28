@@ -1,0 +1,322 @@
+{
+ "id": "v3",
+ "task": 6,
+ "hard": 1,
+ "title": "Robots that keep us company",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 173.3,
+   "lines": [
+    [
+     0,
+     "The residents of Fernhill Lodge, a home for older adults, have a new companion.",
+     0.4,
+     5.41
+    ],
+    [
+     0,
+     "It is forty centimetres tall, it is covered in white fur, and it runs on a battery.",
+     5.72,
+     11.01
+    ],
+    [
+     0,
+     "Devices like this one, known as social robots, are designed not to lift or to clean, but simply to keep people company.",
+     11.39,
+     19.77
+    ],
+    [
+     0,
+     "Supporters believe that they could ease one of the most serious health problems of our time, which is loneliness.",
+     20.19,
+     26.25
+    ],
+    [
+     0,
+     "Others find the idea disturbing.",
+     26.7,
+     28.73
+    ],
+    [
+     0,
+     "Dr. Howard Finch has studied social robots for a decade.",
+     29.07,
+     33.12
+    ],
+    [
+     0,
+     "His team placed them in fourteen homes, and followed the residents for a year.",
+     33.62,
+     38.14
+    ],
+    [
+     0,
+     "On average, those who spent time with a robot slept better, took less medication for anxiety, and, to his surprise, talked more to other people.",
+     38.48,
+     48.06
+    ],
+    [
+     0,
+     "Finch thinks that the robot acts as a conversation starter, in much the same way as a dog in a park.",
+     48.44,
+     54.74
+    ],
+    [
+     0,
+     "He is careful, however, to describe it as a supplement.",
+     55.14,
+     58.43
+    ],
+    [
+     0,
+     "A robot, he says, should never be the reason that a nurse is not hired.",
+     58.81,
+     63.14
+    ],
+    [
+     0,
+     "That is exactly what troubles Beatrice Coleman, a writer who has looked after her own mother for six years.",
+     63.48,
+     69.9
+    ],
+    [
+     0,
+     "Coleman does not question Finch's results, but she worries about who will use them.",
+     70.39,
+     75.36
+    ],
+    [
+     0,
+     "In her opinion, a company that owns a hundred homes will not see a supplement.",
+     75.8,
+     80.64
+    ],
+    [
+     0,
+     "It will see a saving.",
+     81.06,
+     82.26
+    ],
+    [
+     0,
+     "She also objects on moral grounds.",
+     82.72,
+     85.0
+    ],
+    [
+     0,
+     "Many residents have memory loss, and some believe that the robot is alive.",
+     85.47,
+     90.4
+    ],
+    [
+     0,
+     "To encourage that belief, she argues, is to deceive people at the very moment when they are least able to defend themselves.",
+     90.77,
+     97.92
+    ],
+    [
+     0,
+     "Finch's reply is that nobody is told the robot is real, and that comfort does not always depend on being correct.",
+     98.28,
+     105.76
+    ],
+    [
+     0,
+     "Children, he adds, are not harmed by loving a teddy bear.",
+     106.21,
+     109.79
+    ],
+    [
+     0,
+     "Coleman finds the comparison insulting.",
+     110.22,
+     112.61
+    ],
+    [
+     0,
+     "An eighty-five-year-old woman, she says, is not a child.",
+     112.88,
+     116.31
+    ],
+    [
+     0,
+     "The voices that are heard least often are those of the residents themselves.",
+     116.68,
+     121.1
+    ],
+    [
+     0,
+     "When a student named Priscilla Yuen interviewed sixty of them, the answers were more practical than anyone had expected.",
+     121.43,
+     128.73
+    ],
+    [
+     0,
+     "About a third enjoyed the robots, a third ignored them, and the rest had one main complaint, which was that they were too noisy.",
+     129.11,
+     137.06
+    ],
+    [
+     0,
+     "Several knew perfectly well that it was a machine, and talked to it anyway.",
+     137.32,
+     141.69
+    ],
+    [
+     0,
+     "One man told her that he had talked to his car for forty years, and nobody had written a report about that.",
+     142.11,
+     148.19
+    ],
+    [
+     0,
+     "What Yuen's work suggests is that the question may have been badly framed.",
+     148.48,
+     152.86
+    ],
+    [
+     0,
+     "Instead of asking whether robots are good or bad for older people, we might ask who gets to decide.",
+     153.17,
+     159.14
+    ],
+    [
+     0,
+     "At Fernhill Lodge, that decision has now been handed to the residents.",
+     159.41,
+     163.5
+    ],
+    [
+     0,
+     "Each of them can choose whether the robot visits.",
+     163.89,
+     166.65
+    ],
+    [
+     0,
+     "So far, eleven have said yes, seven have said no, and one has asked if it could be a cat.",
+     167.13,
+     173.0
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Social robots are different from other machines because they are meant to",
+     "o": [
+      "provide company.",
+      "help nurses to lift patients.",
+      "clean the rooms at night.",
+      "remind people to take medicine."
+     ],
+     "a": 0,
+     "e": 2,
+     "x": "They do no practical work.",
+     "w": [
+      "",
+      "\"Not to lift or to clean.\"",
+      "\"Not to lift or to clean.\"",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Finch did not expect to find that residents with robots",
+     "o": [
+      "needed less medicine.",
+      "slept better at night.",
+      "preferred a robot to a dog.",
+      "had more contact with other people."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "The words \"to his surprise\" come just before the answer.",
+     "w": [
+      "This is a result, but it was not the surprise.",
+      "This is a result, but it was not the surprise.",
+      "The dog is only a comparison.",
+      ""
+     ]
+    },
+    {
+     "q": "Coleman fears that care companies will use robots to",
+     "o": [
+      "improve the results of studies.",
+      "spend less money on staff.",
+      "attract younger residents.",
+      "collect information about people."
+     ],
+     "a": 1,
+     "e": 14,
+     "x": "They could use a robot and not hire a nurse.",
+     "w": [
+      "She does not question the results.",
+      "",
+      "Nobody says this.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Coleman's moral objection is that robots",
+     "o": [
+      "are treated better than the residents.",
+      "frighten people with memory loss.",
+      "take advantage of people who are confused.",
+      "make people more lonely."
+     ],
+     "a": 2,
+     "e": 17,
+     "x": "People with memory loss may think it is alive.",
+     "w": [
+      "Nobody says this.",
+      "She says they believe it is alive.",
+      "",
+      "She does not say this."
+     ]
+    },
+    {
+     "q": "Yuen's interviews showed that many residents",
+     "o": [
+      "agreed with everything Coleman said.",
+      "saw the robots in a simple, practical way.",
+      "were angry that the robots were not real.",
+      "had never seen a robot before."
+     ],
+     "a": 1,
+     "e": 23,
+     "x": "Some liked them, some ignored them, and some said they were noisy.",
+     "w": [
+      "Their main complaint was the noise.",
+      "",
+      "Several knew it, and they did not mind.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "The presenter suggests that the most important point is that",
+     "o": [
+      "robots should look more like cats.",
+      "every home should have a robot.",
+      "robots should be tested for longer.",
+      "residents should have the choice."
+     ],
+     "a": 3,
+     "e": 28,
+     "x": "The presenter changes the question from \"good or bad\" to \"who decides\".",
+     "w": [
+      "One resident asked this as a joke.",
+      "The residents decide.",
+      "This is not the conclusion.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

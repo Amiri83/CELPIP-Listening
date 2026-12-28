@@ -1,0 +1,13 @@
+1 train +50 min (was 20)
+2 arrive 7:40, doors 8
+3 bar in Ottawa: started 9
+1 hall: shut out if late! #1
+2 drive? 1 no car ✗ #2
+3 sister's car: never gave back last one #3
+1 bus 10 past, across st
+2 2 hrs? 1 express 1:15 #4
+3 bus in 7:25 = before train #5
+2 refund if over 1 hr #6
+3 1st song; guitar, not good #7
+2 checks board, then bus ★ #8
+1 won't wait

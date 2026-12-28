@@ -1,0 +1,272 @@
+{
+ "id": "g1",
+ "task": 5,
+ "hard": 1,
+ "title": "The staff picnic",
+ "intro": "You will hear a discussion between three co-workers. On the left is Marta, in the middle is Leon, and on the right is Dev. They are planning a staff picnic.",
+ "who": [
+  "W",
+  "M",
+  "M"
+ ],
+ "names": [
+  "Marta",
+  "Leon",
+  "Dev"
+ ],
+ "secs": [
+  {
+   "dur": 93.2,
+   "lines": [
+    [
+     0,
+     "Okay, the picnic. We've got nine hundred dollars, and it has to be in June. Leon, you were going to look at places.",
+     0.4,
+     7.1
+    ],
+    [
+     1,
+     "I was, and I did. Birch Lake is free on the fourteenth. There's a beach, there's shade, and it's only forty dollars to reserve the shelter.",
+     7.28,
+     16.5
+    ],
+    [
+     2,
+     "Birch Lake is an hour away, though. Half the warehouse doesn't drive.",
+     16.73,
+     20.42
+    ],
+    [
+     1,
+     "So we rent a bus.",
+     20.51,
+     21.87
+    ],
+    [
+     0,
+     "I looked into that last year. A bus is six hundred. That's most of our food money gone before anyone's had a sandwich.",
+     22.05,
+     28.79
+    ],
+    [
+     2,
+     "What about Lincoln Park? It's right on the train line, and it's free.",
+     28.89,
+     32.39
+    ],
+    [
+     1,
+     "It's free because it's next to the highway, Dev. We'd be shouting at each other all afternoon.",
+     32.5,
+     37.98
+    ],
+    [
+     2,
+     "Have you been there since they put the wall up? You can hardly hear it. I take my kids every Sunday.",
+     38.15,
+     43.59
+    ],
+    [
+     1,
+     "Huh. No, I haven't been in years, to be honest.",
+     43.66,
+     46.44
+    ],
+    [
+     0,
+     "I like that everyone could get there. Two people told me they skipped last year because of the drive, and I felt bad about that. Is there any shade, though? Carol had to go home early with the heat.",
+     46.62,
+     57.43
+    ],
+    [
+     2,
+     "That's the one thing. There are only a few trees, and they go fast. You'd have to be there by nine to get a good spot.",
+     57.7,
+     63.98
+    ],
+    [
+     0,
+     "We could borrow the tents from the sales team. They've got three just sitting in the basement.",
+     64.16,
+     68.81
+    ],
+    [
+     1,
+     "All right, I'm coming around. But if it's the park, I want real food. With what we're saving, we could get that barbecue truck.",
+     68.86,
+     76.86
+    ],
+    [
+     2,
+     "Now you're talking. My brother-in-law had them at his wedding. They need two weeks' notice, I think.",
+     77.09,
+     82.59
+    ],
+    [
+     0,
+     "Then I'd better call them today. Dev, can you go early and hold the place?",
+     82.77,
+     86.78
+    ],
+    [
+     2,
+     "As long as somebody brings me a coffee.",
+     86.92,
+     88.98
+    ],
+    [
+     1,
+     "I'll bring the coffee. And I'll apologize to the highway.",
+     89.24,
+     92.97
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Leon first suggests Birch Lake because it",
+     "o": [
+      "costs nothing at all to reserve.",
+      "was popular last year.",
+      "has several attractive features.",
+      "is close to the office."
+     ],
+     "a": 2,
+     "e": 1,
+     "x": "He lists the good points: a beach, shade and a low price.",
+     "w": [
+      "The shelter is forty dollars.",
+      "Two people skipped last year.",
+      "",
+      "Dev says it is an hour away."
+     ]
+    },
+    {
+     "q": "Marta is against renting a bus because",
+     "o": [
+      "it would take over an hour.",
+      "the warehouse staff prefer to drive.",
+      "it would use up too much of the budget.",
+      "nobody used the bus last year."
+     ],
+     "a": 2,
+     "e": 4,
+     "x": "It costs $600 of their $900.",
+     "w": [
+      "The time is Dev's point about the lake.",
+      "Half of them don't drive.",
+      "",
+      "She only looked at the price last year."
+     ]
+    },
+    {
+     "q": "Dev responds to Leon's complaint about noise by saying that",
+     "o": [
+      "the staff will be shouting anyway.",
+      "the train is louder than the highway.",
+      "the noise does not bother children.",
+      "the situation has improved."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "A wall was built, so you can hardly hear the road.",
+     "w": [
+      "Leon talks about shouting.",
+      "The train is how people get there.",
+      "He takes his children, but that is not his point.",
+      ""
+     ]
+    },
+    {
+     "q": "Leon admits that he",
+     "o": [
+      "forgot about the people who don't drive.",
+      "does not have recent experience of the park.",
+      "has never visited Lincoln Park.",
+      "did not look at any places."
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "He was judging the park from old memories.",
+     "w": [
+      "He does not say this.",
+      "",
+      "He has not been \"in years\", so he went before.",
+      "He did look, and he found Birch Lake."
+     ]
+    },
+    {
+     "q": "Marta feels bad because last year",
+     "o": [
+      "the picnic was cancelled.",
+      "some people could not take part.",
+      "she ordered too little food.",
+      "she had to leave early."
+     ],
+     "a": 1,
+     "e": 9,
+     "x": "Two people did not come because it was too far.",
+     "w": [
+      "It took place, but two people did not come.",
+      "",
+      "Nobody says this.",
+      "Carol left early."
+     ]
+    },
+    {
+     "q": "The problem of shade will be solved by",
+     "o": [
+      "using equipment that belongs to another team.",
+      "buying three new tents.",
+      "arriving at the park before nine.",
+      "holding the picnic later, in the cool of the evening."
+     ],
+     "a": 0,
+     "e": 11,
+     "x": "The sales team has three tents in the basement.",
+     "w": [
+      "",
+      "They will borrow them.",
+      "That is for a good spot, but there are few trees.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Leon agrees to the park on the condition that",
+     "o": [
+      "they spend more on the food.",
+      "the date is changed.",
+      "Dev pays for the barbecue.",
+      "he can stay away from the highway."
+     ],
+     "a": 0,
+     "e": 12,
+     "x": "\"I'm coming around\" means he is changing his mind, but he wants the barbecue truck.",
+     "w": [
+      "",
+      "The date is not discussed again.",
+      "Dev only knows the truck.",
+      "He jokes about the highway."
+     ]
+    },
+    {
+     "q": "Right after this discussion, Marta will probably",
+     "o": [
+      "bring Dev a cup of coffee.",
+      "go to the park to hold a place.",
+      "ask the sales team for a bus.",
+      "contact the barbecue company."
+     ],
+     "a": 3,
+     "e": 14,
+     "x": "The truck needs two weeks' notice, so she calls today.",
+     "w": [
+      "Leon offers this.",
+      "Dev will do that on the day.",
+      "They have tents, not a bus.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

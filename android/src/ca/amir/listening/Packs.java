@@ -17,7 +17,7 @@ import java.util.zip.ZipInputStream;
 class Packs {
     static final String BASE = "https://raw.githubusercontent.com/Amiri83/CELPIP-Listening/packs/";
     private static final String PACK = "[a-z0-9-]{1,60}\\.zip";
-    private static final String MEDIA = "[a-z0-9_]{1,40}\\.(mp3|mp4|png)";
+    private static final String MEDIA = "[a-z0-9_]{1,40}\\.(mp3|mp4|png|jpg)";
 
     interface Progress { void at(long done); }
 

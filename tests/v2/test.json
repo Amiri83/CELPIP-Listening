@@ -1,0 +1,292 @@
+{
+ "id": "v2",
+ "task": 6,
+ "hard": 1,
+ "title": "Cars out of the centre",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 185.4,
+   "lines": [
+    [
+     0,
+     "In many cities, the question of who owns the street has become one of the most emotional in local politics.",
+     0.4,
+     7.78
+    ],
+    [
+     0,
+     "In Halverton, a city of three hundred thousand people, it has now reached the main shopping district.",
+     8.03,
+     14.84
+    ],
+    [
+     0,
+     "The city's planning office has recommended that private cars be removed from eleven blocks in the centre, between ten in the morning and eight at night.",
+     15.22,
+     24.62
+    ],
+    [
+     0,
+     "Its chief planner, Joanna Reeve, describes the present situation as absurd.",
+     25.12,
+     30.69
+    ],
+    [
+     0,
+     "Cars, she notes, take up seventy percent of the space on Queen Street, but bring in only one in five of the people who shop there.",
+     31.14,
+     39.59
+    ],
+    [
+     0,
+     "The remaining four arrive on foot, by bicycle, or on public transport, and they are squeezed onto a narrow sidewalk.",
+     39.98,
+     48.34
+    ],
+    [
+     0,
+     "Reeve believes that wider sidewalks, trees, and outdoor seating would encourage people to stay longer, and therefore to spend more.",
+     48.71,
+     57.9
+    ],
+    [
+     0,
+     "The strongest opposition has come from the owners of small shops.",
+     58.21,
+     62.39
+    ],
+    [
+     0,
+     "Their spokesman, Peter Lund, has sold furniture on Queen Street since 1987.",
+     62.71,
+     69.02
+    ],
+    [
+     0,
+     "He does not dispute Reeve's figures, but he questions what they mean.",
+     69.32,
+     73.65
+    ],
+    [
+     0,
+     "A person who comes on foot may buy a coffee, he says, but nobody carries a wardrobe home on the bus.",
+     74.15,
+     81.15
+    ],
+    [
+     0,
+     "In his view, the plan would turn the street into a place for restaurants, and drive out everything else.",
+     81.55,
+     88.12
+    ],
+    [
+     0,
+     "A different objection has been raised by Marguerite Shaw, who speaks for an organization of people with disabilities.",
+     88.41,
+     96.19
+    ],
+    [
+     0,
+     "Shaw is in favour of fewer cars in principle, and says that crowded sidewalks are a daily problem for anyone in a wheelchair.",
+     96.54,
+     104.75
+    ],
+    [
+     0,
+     "But she is alarmed that the plan, as written, makes no exception for people who cannot walk eleven blocks.",
+     105.14,
+     112.08
+    ],
+    [
+     0,
+     "She has asked for permits, and for places where a car can stop close to every entrance.",
+     112.58,
+     118.25
+    ],
+    [
+     0,
+     "Reeve has admitted that this was an oversight, and has promised to correct it.",
+     118.51,
+     123.24
+    ],
+    [
+     0,
+     "Other cities offer some guidance, although it is not as clear as either side would like.",
+     123.6,
+     129.25
+    ],
+    [
+     0,
+     "In a review of thirty similar projects, sales fell in the first six months in nearly every case.",
+     129.73,
+     136.37
+    ],
+    [
+     0,
+     "After two years, however, they had risen above their earlier level in twenty-one of the thirty.",
+     136.72,
+     142.56
+    ],
+    [
+     0,
+     "Critics point out that the shops themselves were not always the same ones.",
+     143.02,
+     147.71
+    ],
+    [
+     0,
+     "In several cities, rents went up along with sales, and older businesses could no longer afford to stay.",
+     148.05,
+     155.17
+    ],
+    [
+     0,
+     "Lund says that this is precisely his fear.",
+     155.45,
+     158.15
+    ],
+    [
+     0,
+     "He does not doubt that the street will be busy in five years.",
+     158.58,
+     162.44
+    ],
+    [
+     0,
+     "He doubts that he will be on it.",
+     162.69,
+     164.59
+    ],
+    [
+     0,
+     "The council could reduce that risk by offering support with rent during the first two years, as one or two cities have done.",
+     165.09,
+     172.98
+    ],
+    [
+     0,
+     "So far, nobody in Halverton has put a price on that, and until somebody does, the debate is likely to remain a matter of hopes on one side, and fears on the other.",
+     173.44,
+     185.06
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Reeve considers the present use of Queen Street absurd because",
+     "o": [
+      "the sidewalks are much wider than the road itself.",
+      "public transport is not used enough.",
+      "too few people visit the shops there.",
+      "most of the space serves a minority of shoppers."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "Cars take 70% of the space but bring only 20% of the people.",
+     "w": [
+      "The sidewalks are narrow.",
+      "Most shoppers walk, cycle or use transport.",
+      "She does not say this.",
+      ""
+     ]
+    },
+    {
+     "q": "Peter Lund's attitude to Reeve's figures is that they",
+     "o": [
+      "prove that her plan will succeed.",
+      "are based on a mistake.",
+      "were collected in the wrong season of the year.",
+      "are correct but do not tell the whole story."
+     ],
+     "a": 3,
+     "e": 9,
+     "x": "People on foot buy coffee, not furniture.",
+     "w": [
+      "He is against the plan.",
+      "He does not dispute them.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "Marguerite Shaw's position is best described as",
+     "o": [
+      "completely opposed to the plan.",
+      "neutral, because the plan does not affect her group.",
+      "supportive, but only if changes are made.",
+      "mainly concerned with small shops."
+     ],
+     "a": 2,
+     "e": 13,
+     "x": "She wants permits and places to stop.",
+     "w": [
+      "She likes having fewer cars.",
+      "It affects them a lot.",
+      "",
+      "That is Lund."
+     ]
+    },
+    {
+     "q": "When Reeve heard Shaw's criticism, she",
+     "o": [
+      "asked for proof of the problem.",
+      "accepted that something had been forgotten.",
+      "explained why no exceptions were possible.",
+      "reduced the plan to fewer blocks."
+     ],
+     "a": 1,
+     "e": 16,
+     "x": "An \"oversight\" is something you forget by mistake.",
+     "w": [
+      "Nobody says this.",
+      "",
+      "She promised to correct it.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "The review of thirty similar projects showed that",
+     "o": [
+      "sales usually recovered after an early drop.",
+      "sales rose from the very beginning.",
+      "most of the projects ended within two years.",
+      "shops with older owners did best."
+     ],
+     "a": 0,
+     "e": 18,
+     "x": "First down, and then up in 21 of 30 cities.",
+     "w": [
+      "",
+      "They fell in the first six months.",
+      "It says sales rose after two years.",
+      "Some older businesses had to leave."
+     ]
+    },
+    {
+     "q": "Lund's greatest worry is that",
+     "o": [
+      "his own business will not survive the change.",
+      "the street will be empty in five years.",
+      "customers will complain about the new trees.",
+      "the council will choose another street."
+     ],
+     "a": 0,
+     "e": 24,
+     "x": "He thinks the street will do well, but not his shop.",
+     "w": [
+      "",
+      "He thinks it will be busy.",
+      "Nobody says this.",
+      "Nobody says this."
+     ]
+    }
+   ]
+  }
+ ]
+}

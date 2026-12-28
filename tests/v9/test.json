@@ -1,0 +1,322 @@
+{
+ "id": "v9",
+ "task": 6,
+ "hard": 1,
+ "title": "Should tourists pay more?",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 172.7,
+   "lines": [
+    [
+     0,
+     "The island of Selby has nine thousand residents.",
+     0.4,
+     3.26
+    ],
+    [
+     0,
+     "In July, on any given day, it has thirty-one thousand people.",
+     3.6,
+     7.52
+    ],
+    [
+     0,
+     "They come for the cliffs, the lighthouse, and the seabirds, and they leave behind about four million dollars a year, and, in the words of one resident, everything they cannot be bothered to carry home.",
+     7.98,
+     19.52
+    ],
+    [
+     0,
+     "This winter, the island council is debating a visitor charge of fifteen dollars a person.",
+     19.78,
+     25.58
+    ],
+    [
+     0,
+     "The idea belongs to councillor Hazel Munro.",
+     26.03,
+     28.76
+    ],
+    [
+     0,
+     "Munro says that the arithmetic is simple.",
+     29.08,
+     31.51
+    ],
+    [
+     0,
+     "Visitors use the water, the roads, and the one small clinic, but the cost is carried by the people who live there.",
+     31.93,
+     38.82
+    ],
+    [
+     0,
+     "The charge would raise about two million dollars, which would pay for a new water system.",
+     39.2,
+     44.42
+    ],
+    [
+     0,
+     "She stresses that it is not intended to keep anybody away.",
+     44.73,
+     48.54
+    ],
+    [
+     0,
+     "That is precisely the complaint of Edwin Fairley, who studies seabirds.",
+     48.98,
+     53.18
+    ],
+    [
+     0,
+     "In his judgment, fifteen dollars is either too much or too little.",
+     53.53,
+     57.52
+    ],
+    [
+     0,
+     "It will not reduce the crowds, because nobody who has paid four hundred dollars for a hotel will be stopped by the price of a sandwich.",
+     57.97,
+     66.29
+    ],
+    [
+     0,
+     "But it will allow the council to feel that it has acted.",
+     66.71,
+     69.65
+    ],
+    [
+     0,
+     "Fairley has watched the number of puffins fall by half in twelve years.",
+     70.01,
+     74.0
+    ],
+    [
+     0,
+     "He would rather see a limit, of perhaps twelve thousand people a day, whether they are rich or poor.",
+     74.47,
+     80.23
+    ],
+    [
+     0,
+     "The owners of hotels and restaurants oppose both ideas, though not for the same reason.",
+     80.5,
+     86.15
+    ],
+    [
+     0,
+     "Their representative, Colette Brandt, believes that a charge sends the wrong signal, and she describes a limit as economic suicide.",
+     86.53,
+     95.19
+    ],
+    [
+     0,
+     "She points out that the season is only fourteen weeks long.",
+     95.65,
+     99.0
+    ],
+    [
+     0,
+     "If the problem is July, she says, then the answer is to make people want to come in May.",
+     99.34,
+     104.8
+    ],
+    [
+     0,
+     "Brandt has proposed a spring festival, and lower ferry prices outside the summer.",
+     105.25,
+     110.24
+    ],
+    [
+     0,
+     "Munro has some sympathy for this, but she observes that the birds nest in May.",
+     110.51,
+     115.14
+    ],
+    [
+     0,
+     "Fairley, unusually, agrees with her.",
+     115.48,
+     117.46
+    ],
+    [
+     0,
+     "What do other islands tell us?",
+     117.76,
+     119.38
+    ],
+    [
+     0,
+     "A comparable charge on the island of Vestray did not reduce the number of visitors, but it did change their behaviour.",
+     119.8,
+     127.4
+    ],
+    [
+     0,
+     "Surprisingly, people who had paid dropped less litter, and asked more questions.",
+     127.83,
+     132.56
+    ],
+    [
+     0,
+     "The researchers' explanation was that a guest who has been asked to contribute feels some responsibility for the house.",
+     132.95,
+     140.01
+    ],
+    [
+     0,
+     "A strict limit was tried on another island, and abandoned within three years, after tickets began to be sold illegally for ten times the price.",
+     140.29,
+     149.39
+    ],
+    [
+     0,
+     "There may be a lesson in that.",
+     149.69,
+     151.18
+    ],
+    [
+     0,
+     "None of the three proposals would solve every problem on Selby.",
+     151.46,
+     155.42
+    ],
+    [
+     0,
+     "But two of them could easily exist together, for a modest charge in the summer could pay for a better spring, provided that the visitors in May were kept well away from the cliffs.",
+     155.7,
+     166.62
+    ],
+    [
+     0,
+     "It is not the kind of idea that wins an election.",
+     167.02,
+     169.92
+    ],
+    [
+     0,
+     "It might, however, be the kind that works.",
+     170.33,
+     172.44
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Munro supports the visitor charge because",
+     "o": [
+      "it would bring fewer visitors.",
+      "the clinic needs to be closed.",
+      "the island now has too many hotels.",
+      "residents pay for services that visitors use."
+     ],
+     "a": 3,
+     "e": 6,
+     "x": "She wants visitors to help to pay for water and roads.",
+     "w": [
+      "She says it is not intended to keep people away.",
+      "Visitors use the clinic.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "Fairley thinks a fifteen-dollar charge would",
+     "o": [
+      "have no real effect on the crowds.",
+      "protect the seabirds.",
+      "be too expensive for most families.",
+      "cause hotels to raise their prices."
+     ],
+     "a": 0,
+     "e": 11,
+     "x": "People who pay $400 for a hotel will also pay $15.",
+     "w": [
+      "",
+      "He wants a limit to protect them.",
+      "He compares it to the price of a sandwich.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Brandt's solution is to",
+     "o": [
+      "attract visitors at a different time of year.",
+      "make the summer season longer.",
+      "raise the price of the ferry.",
+      "limit the number of visitors on each day."
+     ],
+     "a": 0,
+     "e": 18,
+     "x": "She suggests a spring festival and cheaper ferries.",
+     "w": [
+      "",
+      "She wants people in the spring, not a longer summer.",
+      "She wants lower prices outside the summer.",
+      "That is Fairley's idea."
+     ]
+    },
+    {
+     "q": "One problem with Brandt's idea is that May is when",
+     "o": [
+      "the hotels are closed.",
+      "the birds are raising their young.",
+      "the water system is being repaired.",
+      "the weather is dangerous."
+     ],
+     "a": 1,
+     "e": 20,
+     "x": "Visitors in May could disturb the nests.",
+     "w": [
+      "Nobody says this.",
+      "",
+      "The new system is not built yet.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "On the island of Vestray, visitors who paid a charge",
+     "o": [
+      "came in smaller numbers.",
+      "stayed for a shorter time.",
+      "behaved more responsibly.",
+      "complained about the litter."
+     ],
+     "a": 2,
+     "e": 24,
+     "x": "They paid, so they felt responsible, like guests in a house.",
+     "w": [
+      "The number did not fall.",
+      "Nobody says this.",
+      "",
+      "They dropped less of it."
+     ]
+    },
+    {
+     "q": "The presenter seems to favour",
+     "o": [
+      "a strict limit on visitors.",
+      "the idea that is most popular with voters.",
+      "leaving things as they are.",
+      "a combination of two proposals."
+     ],
+     "a": 3,
+     "e": 29,
+     "x": "A summer charge could pay for a better spring.",
+     "w": [
+      "It failed on another island.",
+      "\"It is not the kind of idea that wins an election.\"",
+      "The presenter suggests a plan.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

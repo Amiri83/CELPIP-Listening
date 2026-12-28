@@ -1,0 +1,310 @@
+{
+ "id": "v4",
+ "task": 6,
+ "hard": 1,
+ "title": "Four days, not five",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 152.7,
+   "lines": [
+    [
+     0,
+     "The five-day working week feels as natural to us as the seasons.",
+     0.4,
+     4.09
+    ],
+    [
+     0,
+     "In fact, it is less than a hundred years old, and there are growing signs that it may not reach its next birthday.",
+     4.45,
+     10.68
+    ],
+    [
+     0,
+     "Last year, forty-six companies in the region of Westmark took part in an experiment.",
+     11.06,
+     16.01
+    ],
+    [
+     0,
+     "For six months, their employees worked four days a week, with no reduction in pay.",
+     16.36,
+     21.14
+    ],
+    [
+     0,
+     "The organizer, economist Rhoda Nakano, calls the results remarkable.",
+     21.43,
+     26.14
+    ],
+    [
+     0,
+     "Output stayed the same or rose in thirty-eight of the companies, sick days fell by a third, and the number of people who quit was cut in half.",
+     26.4,
+     34.82
+    ],
+    [
+     0,
+     "Nakano argues that most offices are full of hidden waste.",
+     35.21,
+     38.73
+    ],
+    [
+     0,
+     "When time becomes scarce, meetings that used to take an hour somehow take twenty minutes.",
+     39.13,
+     44.02
+    ],
+    [
+     0,
+     "All but four of the companies have decided to continue.",
+     44.49,
+     47.65
+    ],
+    [
+     0,
+     "It would be a mistake, however, to assume that the results apply to everyone.",
+     47.93,
+     52.05
+    ],
+    [
+     0,
+     "Graham Tully runs a business that repairs elevators, and he withdrew after seven weeks.",
+     52.41,
+     57.82
+    ],
+    [
+     0,
+     "An elevator, he points out, does not break down more efficiently because the week is shorter.",
+     58.11,
+     63.21
+    ],
+    [
+     0,
+     "To keep the same service, he had to hire three more people, and his costs rose by eighteen percent.",
+     63.59,
+     69.5
+    ],
+    [
+     0,
+     "Tully says that he is not against the idea, but that it was designed by people who work at desks, for people who work at desks.",
+     69.83,
+     77.32
+    ],
+    [
+     0,
+     "A more fundamental doubt has been expressed by Lucia Ferrante, who represents hospital workers.",
+     77.7,
+     83.65
+    ],
+    [
+     0,
+     "She fears that a society with two kinds of jobs could become one with two kinds of people.",
+     83.99,
+     89.11
+    ],
+    [
+     0,
+     "While office staff enjoy long weekends, nurses and bus drivers would be expected to serve them.",
+     89.4,
+     95.14
+    ],
+    [
+     0,
+     "Ferrante is not asking for the experiment to stop.",
+     95.62,
+     98.63
+    ],
+    [
+     0,
+     "She is asking for it to begin with the people who are most exhausted, rather than with those for whom it is easiest.",
+     98.91,
+     105.01
+    ],
+    [
+     0,
+     "Nakano accepts part of this criticism.",
+     105.33,
+     107.74
+    ],
+    [
+     0,
+     "She has begun a second study, which includes two clinics and a bakery, and which is testing shorter days instead of fewer days.",
+     108.22,
+     115.54
+    ],
+    [
+     0,
+     "Early figures are encouraging, but she warns that they come from only eleven weeks.",
+     116.01,
+     120.79
+    ],
+    [
+     0,
+     "There is one further detail which has received little attention.",
+     121.27,
+     124.73
+    ],
+    [
+     0,
+     "In the first study, employees were asked what they had done with their extra day.",
+     125.06,
+     129.52
+    ],
+    [
+     0,
+     "Few had travelled, or taken up a new hobby.",
+     130.01,
+     132.4
+    ],
+    [
+     0,
+     "The most common answers were laundry, shopping, and medical appointments.",
+     132.8,
+     136.68
+    ],
+    [
+     0,
+     "In other words, the fifth day had not become a day of leisure.",
+     137.06,
+     140.19
+    ],
+    [
+     0,
+     "It had become the day on which the rest of life finally got done.",
+     140.45,
+     143.89
+    ],
+    [
+     0,
+     "To some, that will sound disappointing.",
+     144.26,
+     146.46
+    ],
+    [
+     0,
+     "To anyone who has ever spent a Sunday evening ironing shirts, it may be the best argument of all.",
+     146.9,
+     152.3
+    ]
+   ],
+   "qs": [
+    {
+     "q": "In the experiment, the employees",
+     "o": [
+      "were paid less but were happier.",
+      "chose which day to take off.",
+      "worked longer hours on four days.",
+      "kept their full salary."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "Four days of work, with the same money.",
+     "w": [
+      "There was no reduction in pay.",
+      "Nobody says this.",
+      "The report does not say this.",
+      ""
+     ]
+    },
+    {
+     "q": "Nakano explains the results by saying that",
+     "o": [
+      "workers were afraid to lose their jobs.",
+      "people use limited time more carefully.",
+      "companies hired better employees.",
+      "meetings were no longer allowed."
+     ],
+     "a": 1,
+     "e": 7,
+     "x": "\"Scarce\" means there is not much of it. So meetings became shorter.",
+     "w": [
+      "Fewer people quit, but nobody mentions fear.",
+      "",
+      "Nobody says this.",
+      "They became shorter."
+     ]
+    },
+    {
+     "q": "Tully left the experiment because",
+     "o": [
+      "several of his workers had quit.",
+      "his employees did not like it.",
+      "he disagreed with the idea completely.",
+      "his type of work cannot be done faster."
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "Elevators break when they break, so he needed more workers.",
+     "w": [
+      "He had to hire three more.",
+      "Nobody says this.",
+      "He says he is not against it.",
+      ""
+     ]
+    },
+    {
+     "q": "Ferrante is worried that a four-day week would",
+     "o": [
+      "create a new kind of inequality.",
+      "make hospitals more expensive.",
+      "cause office workers to become lazy.",
+      "be forced on nurses who do not want it."
+     ],
+     "a": 0,
+     "e": 15,
+     "x": "Some people would rest while others serve them.",
+     "w": [
+      "",
+      "Cost was Tully's problem.",
+      "Nobody says this.",
+      "She wants tired workers to have it first."
+     ]
+    },
+    {
+     "q": "Nakano's second study is different because it",
+     "o": [
+      "does not include any medical staff.",
+      "gives employees a longer weekend.",
+      "looks at other kinds of workplaces.",
+      "will last for eleven weeks only."
+     ],
+     "a": 2,
+     "e": 20,
+     "x": "It tests places where people do not work at desks.",
+     "w": [
+      "It includes two clinics.",
+      "It tests shorter days.",
+      "",
+      "Eleven weeks is how long it has run so far."
+     ]
+    },
+    {
+     "q": "According to the presenter, the extra day was mostly used for",
+     "o": [
+      "travelling with family.",
+      "a second job.",
+      "ordinary tasks.",
+      "learning new skills."
+     ],
+     "a": 2,
+     "e": 25,
+     "x": "These are everyday jobs that need time.",
+     "w": [
+      "Few people travelled.",
+      "Nobody says this.",
+      "",
+      "Few people began a new hobby."
+     ]
+    }
+   ]
+  }
+ ]
+}

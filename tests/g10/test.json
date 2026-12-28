@@ -1,0 +1,302 @@
+{
+ "id": "g10",
+ "task": 5,
+ "hard": 1,
+ "title": "The market stall",
+ "intro": "You will hear a discussion between three friends who sell things at a weekend market. On the left is Priya, in the middle is Marcus, and on the right is Helen.",
+ "who": [
+  "W",
+  "M",
+  "W"
+ ],
+ "names": [
+  "Priya",
+  "Marcus",
+  "Helen"
+ ],
+ "secs": [
+  {
+   "dur": 99.2,
+   "lines": [
+    [
+     0,
+     "So, the market's offered us the corner stall. It's twice the size, but it's a hundred and ten a day, instead of sixty.",
+     0.4,
+     7.1
+    ],
+    [
+     1,
+     "Take it. We've been climbing over each other since May.",
+     7.17,
+     9.88
+    ],
+    [
+     2,
+     "Can we fill it, though? I can only make about thirty candles a week, and that's if I don't sleep.",
+     9.98,
+     14.93
+    ],
+    [
+     1,
+     "We don't have to fill it. Empty space looks expensive.",
+     15.14,
+     18.11
+    ],
+    [
+     2,
+     "Marcus, last Sunday I made eighty-five dollars. If I'm paying a third of a hundred and ten, that's not a business, that's a hobby with a table.",
+     18.23,
+     26.32
+    ],
+    [
+     0,
+     "She's got a point. What did you make, Marcus?",
+     26.48,
+     28.87
+    ],
+    [
+     1,
+     "Two forty. But that was the long weekend. The week before, it was more like ninety.",
+     29.0,
+     33.37
+    ],
+    [
+     0,
+     "I was about the same. So on a bad day, we'd each be working for fifty dollars.",
+     33.44,
+     38.0
+    ],
+    [
+     2,
+     "Before materials.",
+     38.09,
+     39.22
+    ],
+    [
+     1,
+     "Okay, but we've never had the corner. The lady with the honey told me she doubled her sales when she got it. People come at you from two sides.",
+     39.29,
+     46.59
+    ],
+    [
+     0,
+     "She sells honey, though. People buy honey every week. How many of my scarves does one person need?",
+     46.84,
+     52.9
+    ],
+    [
+     1,
+     "What if we got a fourth person? Split it four ways, and it's less than thirty each. That's only a bit more than we're paying now.",
+     53.18,
+     59.28
+    ],
+    [
+     2,
+     "Who, though? I don't want another candle maker.",
+     59.47,
+     61.86
+    ],
+    [
+     1,
+     "My neighbour does cards. They're beautiful, and they take up no room at all.",
+     62.06,
+     65.86
+    ],
+    [
+     0,
+     "Cards are good. People buy a card when they've already bought a present.",
+     66.01,
+     69.76
+    ],
+    [
+     2,
+     "Would she come every week? I've got a baby. I need to know that I can miss one.",
+     69.85,
+     74.11
+    ],
+    [
+     1,
+     "She's retired. I think she'd come twice a week if we let her.",
+     74.26,
+     77.27
+    ],
+    [
+     2,
+     "Hm. Then I'm listening. Can we try it for a month before we sign for the whole season?",
+     77.53,
+     82.84
+    ],
+    [
+     0,
+     "I asked. They want an answer for three months, or nothing.",
+     83.04,
+     86.13
+    ],
+    [
+     2,
+     "Three. All right. If your neighbour says yes, I'm in. If not, I'd rather stay where we are.",
+     86.26,
+     91.19
+    ],
+    [
+     0,
+     "That's how I feel, too. Marcus, can you ask her today? They're holding it until Tuesday.",
+     91.45,
+     96.42
+    ],
+    [
+     1,
+     "I'll go straight there. I'll bring her some honey.",
+     96.52,
+     98.89
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Marcus wants the larger stall mainly because",
+     "o": [
+      "they do not have enough room now.",
+      "it is cheaper per person.",
+      "the market is closing the smaller one.",
+      "Helen needs space for her baby."
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "The present stall is too small for three people.",
+     "w": [
+      "",
+      "It costs more for three people.",
+      "Nobody says this.",
+      "The baby is about her time."
+     ]
+    },
+    {
+     "q": "Helen's comment about \"a hobby with a table\" means that",
+     "o": [
+      "the new stall needs better furniture.",
+      "the others do not work seriously.",
+      "she does not enjoy making candles.",
+      "she would earn too little."
+     ],
+     "a": 3,
+     "e": 4,
+     "x": "After the rent, almost nothing would be left.",
+     "w": [
+      "The table is only part of her joke.",
+      "She is talking about herself.",
+      "She is talking about money.",
+      ""
+     ]
+    },
+    {
+     "q": "Marcus's sales of $240 were",
+     "o": [
+      "the result of having the corner.",
+      "higher than usual for him.",
+      "typical of most weekends.",
+      "lower than Priya's."
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "A long weekend is not normal.",
+     "w": [
+      "They have never had the corner.",
+      "",
+      "The week before was about $90.",
+      "She made about the same as his normal week."
+     ]
+    },
+    {
+     "q": "Priya is not convinced by the honey seller's story because",
+     "o": [
+      "their products are bought less often.",
+      "the honey seller has a smaller stall.",
+      "she thinks the woman was lying.",
+      "honey costs more than scarves."
+     ],
+     "a": 0,
+     "e": 10,
+     "x": "One person does not need many scarves.",
+     "w": [
+      "",
+      "She has had the corner.",
+      "She does not say this.",
+      "She does not talk about the price."
+     ]
+    },
+    {
+     "q": "Marcus suggests adding a fourth person in order to",
+     "o": [
+      "fill the empty space with cards.",
+      "give Helen more time to sleep.",
+      "reduce what each of them pays.",
+      "sell candles of a different kind."
+     ],
+     "a": 2,
+     "e": 11,
+     "x": "$110 divided by four is $27.50.",
+     "w": [
+      "The cards take up no room.",
+      "She jokes about not sleeping.",
+      "",
+      "Helen does not want another candle maker."
+     ]
+    },
+    {
+     "q": "Cards are a good choice because",
+     "o": [
+      "they are easy to make at home.",
+      "the market has no other cards.",
+      "people buy them together with gifts.",
+      "Marcus's neighbour sells them cheaply."
+     ],
+     "a": 2,
+     "e": 14,
+     "x": "They will not take customers from the others.",
+     "w": [
+      "Nobody says this.",
+      "Nobody says this.",
+      "",
+      "Nobody talks about the price."
+     ]
+    },
+    {
+     "q": "Helen needs the new person to be reliable because she",
+     "o": [
+      "is planning to leave the group.",
+      "does not trust Marcus.",
+      "has another job during the week.",
+      "may not be able to come every time."
+     ],
+     "a": 3,
+     "e": 15,
+     "x": "She has a baby, so she may miss some days.",
+     "w": [
+      "She says \"I'm in\" if the neighbour agrees.",
+      "Nobody says this.",
+      "She has a baby.",
+      ""
+     ]
+    },
+    {
+     "q": "Whether they take the corner stall depends on",
+     "o": [
+      "next weekend's sales.",
+      "the neighbour's decision.",
+      "a one-month trial.",
+      "the price of the honey."
+     ],
+     "a": 1,
+     "e": 19,
+     "x": "If she says no, they stay where they are.",
+     "w": [
+      "They must answer by Tuesday.",
+      "",
+      "The market wants three months.",
+      "The honey is only a gift."
+     ]
+    }
+   ]
+  }
+ ]
+}

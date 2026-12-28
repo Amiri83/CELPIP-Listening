@@ -1,0 +1,320 @@
+{
+ "id": "g5",
+ "task": 5,
+ "hard": 1,
+ "title": "Coaching trouble",
+ "intro": "You will hear a discussion between three parents who help with a children's soccer team. On the left is Simon, in the middle is Grace, and on the right is Walt.",
+ "who": [
+  "M",
+  "W",
+  "M"
+ ],
+ "names": [
+  "Simon",
+  "Grace",
+  "Walt"
+ ],
+ "secs": [
+  {
+   "dur": 86.8,
+   "lines": [
+    [
+     0,
+     "Before the kids get here, can we talk about Saturday's game? I've had a message from Jamie's mom.",
+     0.4,
+     5.48
+    ],
+    [
+     1,
+     "Let me guess. He didn't play enough.",
+     5.64,
+     7.33
+    ],
+    [
+     0,
+     "Nine minutes. She timed it.",
+     7.57,
+     9.28
+    ],
+    [
+     2,
+     "He's not very strong, Simon. We were only up by one.",
+     9.57,
+     13.02
+    ],
+    [
+     1,
+     "They're eight, Walt. They think the score is a kind of weather.",
+     13.08,
+     15.77
+    ],
+    [
+     2,
+     "My son doesn't. He was in tears after the last one.",
+     16.03,
+     19.42
+    ],
+    [
+     1,
+     "Because they lost, or because you were quiet all the way home?",
+     19.65,
+     22.58
+    ],
+    [
+     2,
+     "Ouch. Okay. Maybe a bit of both.",
+     22.77,
+     25.31
+    ],
+    [
+     0,
+     "The league's rule is that everyone plays half the game. I looked it up. So she's right, whatever we think of it.",
+     25.5,
+     30.96
+    ],
+    [
+     2,
+     "Is it? I honestly thought that was for the six-year-olds.",
+     31.15,
+     34.54
+    ],
+    [
+     0,
+     "It changes at ten.",
+     34.73,
+     36.33
+    ],
+    [
+     1,
+     "So we've been breaking the rule since April. That's embarrassing.",
+     36.51,
+     39.79
+    ],
+    [
+     0,
+     "The trouble is, I can't keep track. I'm shouting, I'm tying shoes, and I lose count of who's on.",
+     39.86,
+     44.75
+    ],
+    [
+     1,
+     "Then let's not leave it to your memory. I'll make a chart. Two groups, and they switch every six minutes, no matter what.",
+     44.98,
+     51.4
+    ],
+    [
+     2,
+     "Even if it's a close game?",
+     51.51,
+     53.54
+    ],
+    [
+     1,
+     "Especially if it's a close game.",
+     53.75,
+     55.44
+    ],
+    [
+     2,
+     "Hm. Can I at least decide who's in which group? If all the strong ones are together, we'll lose by ten, and that isn't fun for anybody, Jamie included.",
+     55.7,
+     64.23
+    ],
+    [
+     1,
+     "That's actually a good point. Mix them up. You know them better than I do.",
+     64.31,
+     68.17
+    ],
+    [
+     0,
+     "And who's going to watch the clock? I can't.",
+     68.28,
+     70.69
+    ],
+    [
+     1,
+     "What about Jamie's mom? She's obviously got a stopwatch.",
+     70.84,
+     73.91
+    ],
+    [
+     0,
+     "Ha! You know, I think she'd love to be asked.",
+     74.01,
+     76.31
+    ],
+    [
+     2,
+     "She'll have us all running in circles.",
+     76.53,
+     78.92
+    ],
+    [
+     0,
+     "I'll phone her tonight. I was dreading it, but now I've got something nice to say.",
+     79.02,
+     83.07
+    ],
+    [
+     1,
+     "Start with sorry, though.",
+     83.37,
+     84.6
+    ],
+    [
+     0,
+     "I was going to start with sorry.",
+     84.81,
+     86.64
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Jamie's mother contacted Simon because her son",
+     "o": [
+      "was crying after the game.",
+      "wants to leave the team.",
+      "did not get much time on the field.",
+      "was hurt in the game on Saturday."
+     ],
+     "a": 2,
+     "e": 2,
+     "x": "He played only nine minutes.",
+     "w": [
+      "That was Walt's son.",
+      "Nobody says this.",
+      "",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "When Grace says the score is \"a kind of weather\", she means that the children",
+     "o": [
+      "do not take it very seriously.",
+      "cannot count the goals.",
+      "worry about it too much.",
+      "play badly whenever it rains."
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "For them it just happens, like the weather.",
+     "w": [
+      "",
+      "It is about caring, not counting.",
+      "She means the opposite.",
+      "She is not talking about rain."
+     ]
+    },
+    {
+     "q": "Grace suggests that Walt's son was sad partly because of",
+     "o": [
+      "his father's behaviour.",
+      "Jamie's mistakes.",
+      "something that Simon said.",
+      "the time he spent on the bench."
+     ],
+     "a": 0,
+     "e": 6,
+     "x": "Walt was silent in the car, and his son felt it.",
+     "w": [
+      "",
+      "Nobody blames Jamie for this.",
+      "Simon is not mentioned here.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Walt believed that the rule about playing time",
+     "o": [
+      "started only at the age of ten.",
+      "applied only to younger children.",
+      "was changed in April.",
+      "did not exist."
+     ],
+     "a": 1,
+     "e": 9,
+     "x": "He thought it was only for six-year-olds.",
+     "w": [
+      "It changes at ten. That is Simon's information.",
+      "",
+      "They have broken it since April.",
+      "He knew about it, but not for this age."
+     ]
+    },
+    {
+     "q": "Simon has not followed the rule because he",
+     "o": [
+      "wants to win close games.",
+      "did not read the chart from Grace.",
+      "has too many things to do at once.",
+      "disagrees with the league."
+     ],
+     "a": 2,
+     "e": 12,
+     "x": "He is shouting and tying shoes, so he forgets.",
+     "w": [
+      "That is Walt's concern.",
+      "She has not made it yet.",
+      "",
+      "He says she is right."
+     ]
+    },
+    {
+     "q": "Walt asks to choose the groups so that",
+     "o": [
+      "the strongest players can stay together.",
+      "both groups will be about equal.",
+      "Jamie will not have to play.",
+      "his own son can play more."
+     ],
+     "a": 1,
+     "e": 16,
+     "x": "He wants to mix strong and weak players.",
+     "w": [
+      "He wants the opposite.",
+      "",
+      "He says it would not be fun for Jamie.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "The three decide to ask Jamie's mother to",
+     "o": [
+      "make a chart of the players.",
+      "stop sending messages.",
+      "coach one of the groups.",
+      "keep track of the time."
+     ],
+     "a": 3,
+     "e": 18,
+     "x": "She timed her son, so she can time the game.",
+     "w": [
+      "Grace will make it.",
+      "They want her help.",
+      "Walt chooses the groups. They do not ask her to coach.",
+      ""
+     ]
+    },
+    {
+     "q": "By the end, Simon's attitude to the phone call is",
+     "o": [
+      "angrier than before.",
+      "the same as before.",
+      "one of complete surprise.",
+      "more positive than before."
+     ],
+     "a": 3,
+     "e": 22,
+     "x": "\"Dreading\" means he did not want to do it at all.",
+     "w": [
+      "He is happier now.",
+      "He was dreading it, but now he is not.",
+      "Nobody is surprised.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

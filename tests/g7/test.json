@@ -1,0 +1,326 @@
+{
+ "id": "g7",
+ "task": 5,
+ "hard": 1,
+ "title": "A name for the café",
+ "intro": "You will hear a discussion between three people who are opening a café. On the left is Ingrid, in the middle is Sam, and on the right is Noor.",
+ "who": [
+  "W",
+  "M",
+  "W"
+ ],
+ "names": [
+  "Ingrid",
+  "Sam",
+  "Noor"
+ ],
+ "secs": [
+  {
+   "dur": 105.8,
+   "lines": [
+    [
+     0,
+     "The sign maker needs the name by Friday, and we've got forty-one on this list. Can we please get it down to three?",
+     0.4,
+     7.74
+    ],
+    [
+     1,
+     "I still like The Second Cup of Tea.",
+     7.97,
+     10.16
+    ],
+    [
+     2,
+     "It's lovely, Sam, but it's too long. People will just call it the tea place. And we sell coffee.",
+     10.25,
+     15.59
+    ],
+    [
+     1,
+     "What about just Second?",
+     15.69,
+     17.29
+    ],
+    [
+     0,
+     "Then they'll ask who came first. What's wrong with Harbour Street Café? It's clear, it tells you where we are.",
+     17.51,
+     23.65
+    ],
+    [
+     2,
+     "It's a bit dull, isn't it? And what if we move? Or open another one?",
+     23.76,
+     27.74
+    ],
+    [
+     0,
+     "Noor, we haven't sold a muffin yet.",
+     27.96,
+     29.88
+    ],
+    [
+     2,
+     "I'm only saying. My uncle called his shop Main Street Books, and then the rent went up. Now it's on Oak, and he explains it to somebody every single day.",
+     30.05,
+     38.35
+    ],
+    [
+     1,
+     "That's a good story, though. People remember him.",
+     38.64,
+     41.54
+    ],
+    [
+     0,
+     "Okay. So nothing with a street in it. What about our names?",
+     41.69,
+     44.96
+    ],
+    [
+     1,
+     "Ingrid, Sam and Noor. It sounds like a law firm.",
+     45.07,
+     48.57
+    ],
+    [
+     2,
+     "What about the building? It used to be a post office. The old brass letter slots are still on the back wall.",
+     48.81,
+     54.66
+    ],
+    [
+     1,
+     "Oh! I'd forgotten about those. We could put the menus in them.",
+     54.82,
+     58.66
+    ],
+    [
+     0,
+     "So, The Post Office?",
+     58.92,
+     60.2
+    ],
+    [
+     2,
+     "Somebody will come in with a parcel.",
+     60.31,
+     62.94
+    ],
+    [
+     1,
+     "The Letter Box. No. The Dead Letter.",
+     63.16,
+     65.72
+    ],
+    [
+     0,
+     "I'm not eating a sandwich at The Dead Letter.",
+     65.86,
+     68.31
+    ],
+    [
+     2,
+     "Return to Sender?",
+     68.37,
+     70.15
+    ],
+    [
+     0,
+     "That's what you say when the food's bad.",
+     70.26,
+     72.18
+    ],
+    [
+     1,
+     "What about Postmark? It's short, it's got a bit of history, and it could go on a cup. A little round stamp.",
+     72.32,
+     78.87
+    ],
+    [
+     2,
+     "Postmark. I like that. You could stamp the date on the bags.",
+     79.1,
+     82.82
+    ],
+    [
+     0,
+     "I have to admit, that's better than mine. Is it taken?",
+     83.02,
+     86.11
+    ],
+    [
+     2,
+     "Give me a second. There's a Postmark in Ireland. It's a wedding planner.",
+     86.32,
+     90.57
+    ],
+    [
+     0,
+     "I think we're safe from the Irish weddings. Let me sleep on it, though. I always love things at five o'clock and hate them at breakfast.",
+     90.83,
+     98.85
+    ],
+    [
+     1,
+     "But if you still like it in the morning?",
+     98.9,
+     101.16
+    ],
+    [
+     0,
+     "Then I'll call the sign maker before either of you can change your minds.",
+     101.34,
+     105.56
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The three need to decide quickly because",
+     "o": [
+      "the list keeps getting longer.",
+      "a sign has to be ordered.",
+      "another business wants the name.",
+      "the café opens on Friday."
+     ],
+     "a": 1,
+     "e": 0,
+     "x": "The sign maker is waiting for the name.",
+     "w": [
+      "It is long, but that is not the reason.",
+      "",
+      "Nobody says this.",
+      "Friday is when the sign maker needs the name."
+     ]
+    },
+    {
+     "q": "Noor's objection to The Second Cup of Tea is that it",
+     "o": [
+      "is long and gives the wrong idea.",
+      "makes people ask who came first.",
+      "is already used by another café.",
+      "reminds her of her uncle's shop."
+     ],
+     "a": 0,
+     "e": 2,
+     "x": "It is too long, and they sell coffee.",
+     "w": [
+      "",
+      "Ingrid says this about \"Second\".",
+      "Nobody says this.",
+      "Her uncle has a bookshop."
+     ]
+    },
+    {
+     "q": "Ingrid likes the name Harbour Street Café because it",
+     "o": [
+      "gives useful information.",
+      "reminds people of the past.",
+      "would look good on a cup.",
+      "sounds exciting."
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "It tells people the location.",
+     "w": [
+      "",
+      "That is Postmark.",
+      "Sam says this about Postmark.",
+      "Noor says it is dull."
+     ]
+    },
+    {
+     "q": "When Ingrid says \"we haven't sold a muffin yet\", she means that Noor is",
+     "o": [
+      "not working hard enough.",
+      "thinking too far ahead.",
+      "wrong about the menu.",
+      "spending too much money."
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "It is too early to think about moving or a second café.",
+     "w": [
+      "She does not mean this.",
+      "",
+      "They do not talk about the menu here.",
+      "They do not talk about money."
+     ]
+    },
+    {
+     "q": "Noor's uncle has a problem because his shop",
+     "o": [
+      "had to close when the rent went up.",
+      "is losing customers.",
+      "has the same name as another one.",
+      "is no longer on the street in its name."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "It is called Main Street Books, but it moved to Oak.",
+     "w": [
+      "It moved. It did not close.",
+      "Sam says people remember him.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "The building gives them an idea because it",
+     "o": [
+      "was owned by a law firm.",
+      "is the oldest on the street.",
+      "has a famous clock.",
+      "was once used for mail."
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "The old letter slots are still there.",
+     "w": [
+      "That is Sam's joke about their names.",
+      "Nobody says this.",
+      "Nobody says this.",
+      ""
+     ]
+    },
+    {
+     "q": "The three do not seem worried that the name Postmark",
+     "o": [
+      "is difficult to spell.",
+      "might make people bring parcels.",
+      "is used by a business in another country.",
+      "was suggested by a wedding planner in Ireland."
+     ],
+     "a": 2,
+     "e": 22,
+     "x": "It is a wedding planner in Ireland, so it is not a problem.",
+     "w": [
+      "Nobody says this.",
+      "That was about The Post Office.",
+      "",
+      "Sam suggested it."
+     ]
+    },
+    {
+     "q": "Ingrid wants to wait until the next day because she",
+     "o": [
+      "has not seen the sign yet.",
+      "prefers the name that she suggested.",
+      "knows that she often changes her mind.",
+      "wants to ask her family."
+     ],
+     "a": 2,
+     "e": 23,
+     "x": "She may not like it in the morning.",
+     "w": [
+      "The sign is not made.",
+      "She says Postmark is better.",
+      "",
+      "Nobody says this."
+     ]
+    }
+   ]
+  }
+ ]
+}

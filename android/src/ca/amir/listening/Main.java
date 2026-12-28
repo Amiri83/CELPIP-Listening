@@ -1,6 +1,7 @@
 package ca.amir.listening;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.media.AudioManager;
 import android.net.Uri;
 import android.os.Bundle;
@@ -52,6 +53,13 @@ public class Main extends Activity {
     private class Bridge {
         @JavascriptInterface
         public String media() { return Uri.fromFile(packs.media) + "/"; }
+
+        /** Opens a GitHub page in the phone's browser. */
+        @JavascriptInterface
+        public void open(String url) {
+            if (!url.startsWith("https://github.com/")) return;
+            try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); } catch (Exception e) { /* no browser */ }
+        }
 
         @JavascriptInterface
         public String installed() { return packs.installed(); }

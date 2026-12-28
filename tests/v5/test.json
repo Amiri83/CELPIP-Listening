@@ -1,0 +1,322 @@
+{
+ "id": "v5",
+ "task": 6,
+ "hard": 1,
+ "title": "What to do with an empty mall",
+ "intro": "You will hear a report about an issue on which people have different opinions.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Presenter"
+ ],
+ "secs": [
+  {
+   "dur": 181.3,
+   "lines": [
+    [
+     0,
+     "When the Brookside Mall opened in 1979, twenty thousand people came on the first day.",
+     0.4,
+     7.14
+    ],
+    [
+     0,
+     "Last Christmas, fewer than two hundred did.",
+     7.61,
+     10.17
+    ],
+    [
+     0,
+     "The building, which covers an area the size of nine soccer fields, now has six shops, a dentist, and a fountain that no longer works.",
+     10.52,
+     19.5
+    ],
+    [
+     0,
+     "The town of Kessler has until the summer to decide what to do with it.",
+     19.89,
+     24.2
+    ],
+    [
+     0,
+     "Three proposals are on the table.",
+     24.62,
+     26.43
+    ],
+    [
+     0,
+     "The first, and the most ambitious, comes from developer Craig Whitlock.",
+     26.69,
+     30.95
+    ],
+    [
+     0,
+     "He would tear the mall down, and build nine hundred apartments in its place.",
+     31.45,
+     35.99
+    ],
+    [
+     0,
+     "Whitlock emphasizes that the town is short of housing, and that rents have risen by a quarter in three years.",
+     36.38,
+     43.63
+    ],
+    [
+     0,
+     "He would pay for the project himself.",
+     44.1,
+     46.19
+    ],
+    [
+     0,
+     "Critics have noted, however, that only sixty of the apartments would be offered at a reduced rent, and that the nearest school is already full.",
+     46.56,
+     55.39
+    ],
+    [
+     0,
+     "The second proposal has been drawn up by the architect Mei-Lin Cho.",
+     55.66,
+     60.08
+    ],
+    [
+     0,
+     "Cho regards demolition as a kind of vandalism.",
+     60.37,
+     63.72
+    ],
+    [
+     0,
+     "She calculates that knocking the building down would produce forty thousand tonnes of waste, and she insists that its concrete frame is good for another fifty years.",
+     64.2,
+     74.95
+    ],
+    [
+     0,
+     "Her plan would keep the structure, and fill it with a mixture of things, including two hundred apartments, a clinic, a branch of the college, and workshops for small businesses.",
+     75.26,
+     85.89
+    ],
+    [
+     0,
+     "The weakness of the plan is money.",
+     86.16,
+     87.98
+    ],
+    [
+     0,
+     "Cho estimates the cost at seventy million dollars, and the town would have to find almost half of it.",
+     88.37,
+     94.73
+    ],
+    [
+     0,
+     "The third voice belongs to someone who is neither a builder nor an architect.",
+     95.18,
+     100.19
+    ],
+    [
+     0,
+     "Raymond Oakes has walked in the mall every morning for eleven years, along with about forty other seniors.",
+     100.63,
+     107.48
+    ],
+    [
+     0,
+     "He has no drawings and no budget.",
+     107.91,
+     110.08
+    ],
+    [
+     0,
+     "What he has is a list of names, more than three thousand of them, asking the town not to forget what the building already is.",
+     110.39,
+     118.39
+    ],
+    [
+     0,
+     "For older people in a cold climate, he says, it is the only public space that is warm, flat, and free.",
+     118.88,
+     125.83
+    ],
+    [
+     0,
+     "He does not mind what is built, as long as there is somewhere indoors to walk, and somewhere to sit without having to buy anything.",
+     126.23,
+     134.49
+    ],
+    [
+     0,
+     "It would be easy to treat Oakes as a footnote.",
+     134.96,
+     137.47
+    ],
+    [
+     0,
+     "Yet his request is the only one that could be combined with either of the others.",
+     137.75,
+     142.7
+    ],
+    [
+     0,
+     "Indeed, Cho has already added an indoor walking route to her drawings.",
+     143.11,
+     147.57
+    ],
+    [
+     0,
+     "Whitlock has said that he will consider it, but that every metre of hallway is a metre that cannot be rented.",
+     147.86,
+     154.73
+    ],
+    [
+     0,
+     "Towns in this position often look for the plan with the fewest problems.",
+     155.07,
+     159.46
+    ],
+    [
+     0,
+     "A more useful approach might be to ask what each plan would make impossible.",
+     159.73,
+     164.59
+    ],
+    [
+     0,
+     "An apartment block can always be built next to a public space.",
+     165.03,
+     168.91
+    ],
+    [
+     0,
+     "Once a public space is gone, though, it is rarely built again.",
+     169.18,
+     172.85
+    ],
+    [
+     0,
+     "Kessler has six months to think about that.",
+     173.13,
+     175.59
+    ],
+    [
+     0,
+     "The mall took thirty years to empty, and it would be a pity to fill it in a hurry.",
+     175.93,
+     180.96
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The numbers at the start of the report show that the mall",
+     "o": [
+      "was never a success.",
+      "is too small for the town.",
+      "has lost most of its visitors.",
+      "is popular only at Christmas."
+     ],
+     "a": 2,
+     "e": 1,
+     "x": "It went from 20,000 visitors to fewer than 200.",
+     "w": [
+      "Twenty thousand people came on the first day.",
+      "It is the size of nine soccer fields.",
+      "",
+      "Fewer than 200 came last Christmas."
+     ]
+    },
+    {
+     "q": "One criticism of Whitlock's plan is that",
+     "o": [
+      "it would raise rents by a quarter.",
+      "too few apartments would be built.",
+      "the town would have to pay for it.",
+      "few of the homes would be affordable."
+     ],
+     "a": 3,
+     "e": 9,
+     "x": "Sixty of nine hundred is very few.",
+     "w": [
+      "Rents have already risen by a quarter.",
+      "He would build nine hundred.",
+      "He would pay for it himself.",
+      ""
+     ]
+    },
+    {
+     "q": "Cho is opposed to tearing down the building because",
+     "o": [
+      "it is the oldest in the town.",
+      "it would be wasteful.",
+      "it would take fifty years to replace.",
+      "she designed it herself."
+     ],
+     "a": 1,
+     "e": 12,
+     "x": "The frame is still good, and demolition makes a lot of waste.",
+     "w": [
+      "It opened in 1979. Nobody says it is the oldest.",
+      "",
+      "The frame can last fifty more years.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "The main difficulty with Cho's proposal is that",
+     "o": [
+      "it does not include any housing.",
+      "the town would need to provide a lot of money.",
+      "the concrete is no longer safe.",
+      "the college is not interested in moving there."
+     ],
+     "a": 1,
+     "e": 15,
+     "x": "It costs $70 million, and the town must find almost half.",
+     "w": [
+      "It has two hundred apartments.",
+      "",
+      "It is good for another fifty years.",
+      "Nobody says this."
+     ]
+    },
+    {
+     "q": "Raymond Oakes would accept any plan that",
+     "o": [
+      "is supported by three thousand people.",
+      "keeps the six shops open.",
+      "gives people a free indoor space.",
+      "repairs the old fountain."
+     ],
+     "a": 2,
+     "e": 21,
+     "x": "He wants a warm place to walk and sit without buying anything.",
+     "w": [
+      "That is how many signed his list.",
+      "He does not talk about the shops.",
+      "",
+      "The fountain is only a detail at the start."
+     ]
+    },
+    {
+     "q": "The presenter's view is that the town should",
+     "o": [
+      "be careful not to lose something it cannot replace.",
+      "ignore the request made by Oakes.",
+      "choose the plan with the fewest problems.",
+      "build the new apartments as quickly as possible."
+     ],
+     "a": 0,
+     "e": 29,
+     "x": "A public space does not come back.",
+     "w": [
+      "",
+      "The presenter takes it seriously.",
+      "The presenter suggests a better way to think.",
+      "\"It would be a pity to fill it in a hurry.\""
+     ]
+    }
+   ]
+  }
+ ]
+}
