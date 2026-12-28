@@ -5,98 +5,104 @@
  "title": "Goats on the job",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 83.4,
+   "dur": 83.3,
    "lines": [
     [
      0,
-     "The city of Lakemont has hired eighty new workers to clean up the hills above Highway Nine, and they are being paid in weeds.",
+     "Good evening. Here is the local news.",
      0.4,
-     8.25
+     3.19
+    ],
+    [
+     0,
+     "The city of Lakemont has hired eighty new workers to clean up the hills above Highway Nine, and they are being paid in weeds.",
+     3.64,
+     10.64
     ],
     [
      0,
      "The workers are goats.",
-     8.56,
-     9.71
+     10.77,
+     12.61
     ],
     [
      0,
      "They arrived on Tuesday from a farm in the Arden Valley, and will spend the next five weeks eating dry grass and bushes that could feed a wildfire.",
-     10.12,
-     18.97
+     12.86,
+     21.18
     ],
     [
      0,
      "Fire chief Colleen Marsh said that in past years, the city used crews with machines, but parts of the hillside are too steep, and one worker was injured there last summer.",
-     19.45,
-     29.9
+     21.41,
+     31.12
     ],
     [
      0,
      "She added that machines can also start fires, when a metal blade hits a rock.",
-     30.39,
-     35.45
+     31.37,
+     36.11
     ],
     [
      0,
      "The goats cost about the same as a human crew, but they do not need fuel, and they work seven days a week.",
-     35.72,
-     42.15
+     36.39,
+     42.64
     ],
     [
      0,
      "They are kept inside an electric fence that is moved every three days, and are watched around the clock by a herder, Tomas Rey, who sleeps in a trailer beside them.",
-     42.63,
-     52.95
+     42.83,
+     52.39
     ],
     [
      0,
      "Rey says that the goats are not the problem.",
-     53.24,
-     55.48
+     52.55,
+     55.37
     ],
     [
      0,
      "The problem is people.",
-     55.92,
-     57.2
+     55.51,
+     57.23
     ],
     [
      0,
      "On the first day, visitors fed the goats sandwiches, and two of the animals became ill.",
-     57.58,
-     62.7
+     57.5,
+     62.69
     ],
     [
      0,
      "The city is asking residents to watch from the road, and to keep dogs away from the fence.",
-     63.13,
-     68.55
+     62.96,
+     68.27
     ],
     [
      0,
      "If the project goes well, Marsh hopes to bring back twice as many goats next spring, before the grass has a chance to dry.",
-     68.86,
-     76.22
+     68.49,
+     75.49
     ],
     [
      0,
      "Neighbours seem to be in favour.",
-     76.62,
-     78.07
+     75.65,
+     77.91
     ],
     [
      0,
      "One of them said it was the first time that city workers had made her children laugh.",
-     78.47,
-     83.08
+     78.16,
+     83.0
     ]
    ],
    "qs": [
@@ -109,7 +115,7 @@
       "save the city a lot of money."
      ],
      "a": 2,
-     "e": 2,
+     "e": 3,
      "x": "Dry grass burns easily, so the goats eat it.",
      "w": [
       "They eat the grass.",
@@ -127,7 +133,7 @@
       "they were much more expensive."
      ],
      "a": 2,
-     "e": 3,
+     "e": 4,
      "x": "The hill is too steep, and a worker was hurt.",
      "w": [
       "A blade can hit a rock and start a fire.",
@@ -145,7 +151,7 @@
       "visits the goats once a week."
      ],
      "a": 1,
-     "e": 6,
+     "e": 7,
      "x": "\"Around the clock\" means day and night.",
      "w": [
       "The goats come from there. We don't know who owns it.",
@@ -163,7 +169,7 @@
       "were frightened by dogs."
      ],
      "a": 0,
-     "e": 9,
+     "e": 10,
      "x": "People gave them sandwiches.",
      "w": [
       "",
@@ -181,7 +187,7 @@
       "use more goats earlier in the year."
      ],
      "a": 3,
-     "e": 11,
+     "e": 12,
      "x": "Two changes: more goats, and in spring.",
      "w": [
       "This is not in the report.",

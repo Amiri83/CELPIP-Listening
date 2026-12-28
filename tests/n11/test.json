@@ -5,92 +5,98 @@
  "title": "Lunch by drone",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 81.8,
+   "dur": 83.3,
    "lines": [
     [
      0,
-     "Students at Pine Ridge Secondary School may be the first in the country to have their lunch delivered by air.",
+     "Good evening. Here is the local news.",
      0.4,
-     6.95
+     3.09
+    ],
+    [
+     0,
+     "Students at Pine Ridge Secondary School may be the first in the country to have their lunch delivered by air.",
+     3.54,
+     10.04
     ],
     [
      0,
      "Since the start of the month, a small drone has been carrying meals across the Nechako Inlet to the school, which sits on an island with only two hundred residents.",
-     7.4,
-     16.81
+     10.24,
+     19.16
     ],
     [
      0,
      "Until now, the food came by ferry.",
-     17.09,
-     19.42
+     19.29,
+     22.12
     ],
     [
      0,
      "But the ferry is cancelled about thirty days a year because of rough water, and on those days, the school had nothing to offer but crackers and soup.",
-     19.75,
-     28.47
+     22.35,
+     30.65
     ],
     [
      0,
      "The drone can fly in stronger winds, and makes the trip in six minutes.",
-     28.81,
-     32.99
+     30.79,
+     35.31
     ],
     [
      0,
      "It carries up to twelve meals at a time, so on a normal day, it makes four flights.",
-     33.34,
-     38.1
+     35.56,
+     40.66
     ],
     [
      0,
      "The project is led by Yvette Lamarche, a former pilot, who said the hardest part was not the wind, but the seagulls.",
-     38.49,
-     45.94
+     40.91,
+     47.89
     ],
     [
      0,
      "During the first week, birds attacked the drone twice, and one lunch was lost.",
-     46.4,
-     51.05
+     48.03,
+     52.74
     ],
     [
      0,
      "Her team solved the problem by painting a pair of large eyes on top.",
-     51.38,
-     55.56
+     52.91,
+     57.44
     ],
     [
      0,
      "Principal Dan Whitford said that the kitchen staff on the mainland were worried about losing their jobs, but that more students are now eating school lunches, and a new cook has been hired.",
-     55.92,
-     67.16
+     57.62,
+     67.96
     ],
     [
      0,
      "The trial will run until the end of June, and is being paid for by a phone company.",
-     67.43,
-     72.15
+     68.14,
+     73.09
     ],
     [
      0,
      "After that, the school will have to find its own money.",
-     72.41,
-     75.29
+     73.31,
+     76.53
     ],
     [
      0,
      "If it does, Lamarche says that the next step will not be food at all, but medicine for the island's clinic.",
-     75.57,
-     81.44
+     76.78,
+     83.14
     ]
    ],
    "qs": [
@@ -103,7 +109,7 @@
       "the food arrived cold."
      ],
      "a": 2,
-     "e": 3,
+     "e": 4,
      "x": "Rough water stops the ferry.",
      "w": [
       "The cost of the ferry is not mentioned.",
@@ -121,7 +127,7 @@
       "strong wind."
      ],
      "a": 0,
-     "e": 6,
+     "e": 7,
      "x": "\"Not A, but B\": the answer is B.",
      "w": [
       "",
@@ -139,7 +145,7 @@
       "using a faster drone."
      ],
      "a": 1,
-     "e": 8,
+     "e": 9,
      "x": "Painted eyes scare the birds.",
      "w": [
       "This is not in the report.",
@@ -157,7 +163,7 @@
       "now has more staff."
      ],
      "a": 3,
-     "e": 9,
+     "e": 10,
      "x": "More students eat lunch, so they needed another cook.",
      "w": [
       "The trial ends in June.",
@@ -175,7 +181,7 @@
       "be paid for by a phone company."
      ],
      "a": 2,
-     "e": 12,
+     "e": 13,
      "x": "The next step is medicine.",
      "w": [
       "\"Not food at all, but medicine.\"",

@@ -5,104 +5,110 @@
  "title": "Paint for a warmer planet",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 78.6,
+   "dur": 81.8,
    "lines": [
     [
      0,
-     "Three streets in the city of Verano Heights have been painted pale grey, in an experiment that has already changed the temperature of the neighbourhood.",
+     "Now to the local news.",
      0.4,
-     8.63
+     2.36
+    ],
+    [
+     0,
+     "Three streets in the city of Verano Heights have been painted pale grey, in an experiment that has already changed the temperature of the neighbourhood.",
+     2.81,
+     10.9
     ],
     [
      0,
      "Ordinary roads are nearly black, and soak up heat all day.",
-     8.99,
-     12.53
+     11.13,
+     15.09
     ],
     [
      0,
      "On a sunny afternoon last July, the pavement on Garnet Avenue reached sixty-three degrees.",
-     12.83,
-     18.25
+     15.34,
+     21.1
     ],
     [
      0,
      "After it was coated with a special paint, it measured fifty-one.",
-     18.64,
-     22.16
+     21.33,
+     25.1
     ],
     [
      0,
      "The air above the street was about two degrees cooler as well, and it stayed cooler after dark, which doctors say is when the body most needs to recover.",
-     22.55,
-     31.38
+     25.36,
+     34.17
     ],
     [
      0,
      "Project leader Nadia Haddad said that the neighbourhood was chosen because it has very few trees, and more calls for ambulances during hot weather than any other part of the city.",
-     31.79,
-     42.03
+     34.42,
+     44.51
     ],
     [
      0,
      "Not everyone was pleased at first.",
-     42.5,
-     44.45
+     44.78,
+     47.32
     ],
     [
      0,
      "Some drivers said that the light surface was hard on their eyes, and the first version of the paint became slippery in the rain.",
-     44.75,
-     51.62
+     47.44,
+     54.33
     ],
     [
      0,
      "The city stopped work for a month, and mixed sand into the paint.",
-     51.95,
-     55.38
+     54.59,
+     58.28
     ],
     [
      0,
      "Since then, there have been no accidents.",
-     55.83,
-     57.92
+     58.47,
+     61.07
     ],
     [
      0,
      "The coating costs about the same as normal road repairs, and lasts around seven years.",
-     58.41,
-     63.71
+     61.23,
+     66.62
     ],
     [
      0,
      "Haddad is careful not to promise too much.",
-     64.0,
-     66.33
+     66.83,
+     69.67
     ],
     [
      0,
      "She says that paint is not a replacement for trees, which would cool the area far more.",
-     66.79,
-     71.78
+     69.88,
+     74.87
     ],
     [
      0,
      "But a tree takes twenty years to grow, and a street can be painted in a day.",
-     72.23,
-     76.2
+     75.09,
+     79.25
     ],
     [
      0,
      "The city plans to do both.",
-     76.55,
-     78.24
+     79.52,
+     81.61
     ]
    ],
    "qs": [
@@ -115,7 +121,7 @@
       "make the roads safer at night."
      ],
      "a": 1,
-     "e": 1,
+     "e": 2,
      "x": "Dark roads get hot. Pale roads stay cooler.",
      "w": [
       "The cost is compared to repairs.",
@@ -133,7 +139,7 @@
       "sixty-three degrees."
      ],
      "a": 2,
-     "e": 3,
+     "e": 4,
      "x": "63 minus 51 is 12.",
      "w": [
       "Fifty-one was the new temperature.",
@@ -151,7 +157,7 @@
       "it has the most trees in the city."
      ],
      "a": 0,
-     "e": 5,
+     "e": 6,
      "x": "More ambulance calls means more people get sick from heat.",
      "w": [
       "",
@@ -169,7 +175,7 @@
       "the paint was unsafe when wet."
      ],
      "a": 3,
-     "e": 7,
+     "e": 8,
      "x": "Sand was added to fix it.",
      "w": [
       "They only complained.",
@@ -187,7 +193,7 @@
       "are not worth planting."
      ],
      "a": 0,
-     "e": 13,
+     "e": 14,
      "x": "Trees cool more, but they are slow.",
      "w": [
       "",

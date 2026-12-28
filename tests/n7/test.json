@@ -5,98 +5,104 @@
  "title": "A cooler for medicine",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 81.8,
+   "dur": 85.3,
    "lines": [
     [
      0,
-     "Three students at Wexley College have won a national prize for an invention that could keep medicine cold in places without electricity.",
+     "Good morning. Here are the top stories.",
      0.4,
-     8.57
+     3.0
+    ],
+    [
+     0,
+     "Three students at Wexley College have won a national prize for an invention that could keep medicine cold in places without electricity.",
+     3.45,
+     11.77
     ],
     [
      0,
      "The device looks like an ordinary clay flowerpot.",
-     8.87,
-     11.75
+     11.99,
+     15.42
     ],
     [
      0,
      "It is actually two pots, one inside the other, with wet sand packed between them.",
-     12.22,
-     16.83
+     15.61,
+     20.6
     ],
     [
      0,
      "As the water in the sand dries, it pulls heat out of the inner pot, and keeps it at about eight degrees.",
-     17.25,
-     23.09
+     20.81,
+     26.79
     ],
     [
      0,
      "The basic idea is thousands of years old, and has long been used to store vegetables.",
-     23.46,
-     28.77
+     26.94,
+     32.4
     ],
     [
      0,
      "What the students added was a small sensor, powered by a battery the size of a coin, which sends a text message when the sand needs more water.",
-     29.2,
-     37.92
+     32.59,
+     40.84
     ],
     [
      0,
      "Team leader Hannah Osei said that the idea came from her grandmother, a nurse, who once had to throw away a month's supply of insulin after a power failure.",
-     38.34,
-     48.11
+     40.97,
+     50.08
     ],
     [
      0,
      "Each unit costs about nineteen dollars to make.",
-     48.46,
-     51.07
+     50.35,
+     53.61
     ],
     [
      0,
      "The judges praised the team for keeping the design simple.",
-     51.45,
-     54.72
+     53.86,
+     57.55
     ],
     [
      0,
      "Professor Ian Lund, who supervised the project, admitted that he had tried to talk the students into adding a solar panel.",
-     55.03,
-     62.3
+     57.72,
+     64.89
     ],
     [
      0,
      "They refused, and he now says that they were right, because every extra part is something that can break.",
-     62.78,
-     68.59
+     65.11,
+     71.0
     ],
     [
      0,
      "The prize is worth forty thousand dollars.",
-     68.84,
-     71.19
+     71.28,
+     74.37
     ],
     [
      0,
      "The students plan to spend it on testing two hundred of the coolers in northern communities this summer.",
-     71.45,
-     76.82
+     74.5,
+     80.02
     ],
     [
      0,
      "They have already turned down an offer from a company that wanted to buy the design.",
-     77.1,
-     81.48
+     80.22,
+     85.05
     ]
    ],
    "qs": [
@@ -109,7 +115,7 @@
       "a solar panel."
      ],
      "a": 0,
-     "e": 4,
+     "e": 5,
      "x": "The pot method is ancient. The sensor is new.",
      "w": [
       "",
@@ -127,7 +133,7 @@
       "throw away the medicine."
      ],
      "a": 1,
-     "e": 5,
+     "e": 6,
      "x": "It sends a text when the sand gets dry.",
      "w": [
       "This is not in the report.",
@@ -145,7 +151,7 @@
       "her work as a nurse."
      ],
      "a": 2,
-     "e": 6,
+     "e": 7,
      "x": "Her grandmother lost medicine in a power failure.",
      "w": [
       "The professor wanted a different design.",
@@ -163,7 +169,7 @@
       "the students should accept the offer."
      ],
      "a": 1,
-     "e": 10,
+     "e": 11,
      "x": "He changed his mind.",
      "w": [
       "That was his first opinion.",
@@ -181,7 +187,7 @@
       "buy insulin for northern communities."
      ],
      "a": 0,
-     "e": 12,
+     "e": 13,
      "x": "\"Try out\" means test.",
      "w": [
       "",

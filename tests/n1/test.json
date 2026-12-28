@@ -5,104 +5,110 @@
  "title": "The bridge that sang",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 93.7,
+   "dur": 97.6,
    "lines": [
     [
      0,
-     "Residents of Port Halden are finally getting a good night's sleep, after engineers solved the mystery of the city's singing bridge.",
+     "Good evening. Here is the local news.",
      0.4,
-     8.1
+     3.45
+    ],
+    [
+     0,
+     "Residents of Port Halden are finally getting a good night's sleep, after engineers solved the mystery of the city's singing bridge.",
+     3.9,
+     11.3
     ],
     [
      0,
      "The humming began in late September, shortly after new railings were installed along the Tamarack footbridge.",
-     8.56,
-     14.87
+     11.57,
+     17.97
     ],
     [
      0,
      "On windy nights, the sound could be heard as far as three kilometres away, and the city received more than four hundred complaints.",
-     15.17,
-     22.36
+     18.2,
+     25.68
     ],
     [
      0,
      "At first, officials blamed a nearby water pumping station, which was shut down for two days in October.",
-     22.78,
-     29.16
+     25.88,
+     32.41
     ],
     [
      0,
      "The noise continued.",
-     29.62,
-     30.92
+     32.56,
+     34.52
     ],
     [
      0,
      "It was a retired music teacher, Lorna Beckett, who pointed engineers in the right direction.",
-     31.25,
-     36.86
+     34.7,
+     40.61
     ],
     [
      0,
      "Beckett recognized the sound as a low B flat, and noticed that it rose slightly whenever the wind picked up.",
-     37.24,
-     43.88
+     40.86,
+     47.58
     ],
     [
      0,
      "She recorded it on eleven different nights, and sent the recordings to city hall.",
-     44.3,
-     48.97
+     47.73,
+     52.6
     ],
     [
      0,
      "City engineer Anil Dutta said the notes convinced his team that the thin metal bars in the railings were acting like the strings of a giant instrument.",
-     49.32,
-     58.45
+     52.83,
+     61.64
     ],
     [
      0,
      "Crews have now attached small rubber strips to every second bar, at a cost of nine thousand dollars.",
-     58.74,
-     64.8
+     61.89,
+     68.29
     ],
     [
      0,
      "Replacing the railings would have cost more than thirty times that amount.",
-     65.1,
-     68.85
+     68.46,
+     72.77
     ],
     [
      0,
      "Dutta said the repair has cut the sound by about ninety percent, although a faint hum may still be heard in a strong storm.",
-     69.23,
-     76.21
+     72.97,
+     80.04
     ],
     [
      0,
      "Not everyone is celebrating.",
-     76.69,
-     78.55
+     80.27,
+     82.83
     ],
     [
      0,
      "A local band had already recorded a song using the bridge as background music, and Beckett herself admits she will miss it.",
-     78.89,
-     86.14
+     83.01,
+     90.11
     ],
     [
      0,
      "The city has invited her to officially reopen the bridge on Sunday, by ringing a bell tuned, of course, to B flat.",
-     86.57,
-     93.33
+     90.26,
+     97.43
     ]
    ],
    "qs": [
@@ -115,7 +121,7 @@
       "a band recorded a song there."
      ],
      "a": 0,
-     "e": 1,
+     "e": 2,
      "x": "New railings were put on the bridge, and then the hum started.",
      "w": [
       "",
@@ -133,7 +139,7 @@
       "cost the city nine thousand dollars."
      ],
      "a": 2,
-     "e": 4,
+     "e": 5,
      "x": "The short sentence \"The noise continued\" tells you the first idea was wrong.",
      "w": [
       "It was closed for two days, but the noise went on.",
@@ -151,7 +157,7 @@
       "writing a song about the bridge."
      ],
      "a": 1,
-     "e": 7,
+     "e": 8,
      "x": "She sent her recordings to city hall. They were the evidence.",
      "w": [
       "Crews did the repair.",
@@ -169,7 +175,7 @@
       "could be attached in a single day."
      ],
      "a": 2,
-     "e": 10,
+     "e": 11,
      "x": "New railings would have cost over thirty times more.",
      "w": [
       "A faint hum may stay in a strong storm.",
@@ -187,7 +193,7 @@
       "angry."
      ],
      "a": 1,
-     "e": 13,
+     "e": 14,
      "x": "She helped to stop the noise, but she will miss it.",
      "w": [
       "The reporter says she will miss it.",

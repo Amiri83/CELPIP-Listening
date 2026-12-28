@@ -5,92 +5,98 @@
  "title": "The town that moved its clock",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 82.6,
+   "dur": 80.5,
    "lines": [
     [
      0,
-     "For the past two weeks, people in the village of Sorrel Creek have been arriving late for everything, and it is not their fault.",
+     "Now to the local news.",
      0.4,
-     7.27
+     2.53
+    ],
+    [
+     0,
+     "For the past two weeks, people in the village of Sorrel Creek have been arriving late for everything, and it is not their fault.",
+     2.98,
+     9.75
     ],
     [
      0,
      "The village clock, which stands on top of the old bank, was taken down on the third of the month to be cleaned.",
-     7.77,
-     14.19
+     9.96,
+     16.15
     ],
     [
      0,
      "In its place, workers put up a painted wooden copy, so that the tower would not look empty in tourists' photographs.",
-     14.61,
-     21.46
+     16.37,
+     23.13
     ],
     [
      0,
      "The hands on the copy were painted at ten past ten.",
-     21.75,
-     25.53
+     23.26,
+     26.93
     ],
     [
      0,
      "What nobody expected was how many people still depended on the real one.",
-     25.83,
-     30.82
+     27.11,
+     31.55
     ],
     [
      0,
      "The bakery opened late twice, a bus driver missed his break, and a visiting couple sat in the square for an hour, waiting for a restaurant to open.",
-     31.27,
-     39.97
+     31.71,
+     40.6
     ],
     [
      0,
      "Shop owner Agnes Doyle said that she has a phone and a watch, but that after forty years, her eyes simply go to the tower.",
-     40.27,
-     47.59
+     40.83,
+     48.3
     ],
     [
      0,
      "The village had planned to leave the clock off for three months.",
-     47.88,
-     51.65
+     48.51,
+     51.81
     ],
     [
      0,
      "After a crowded meeting on Thursday, it agreed to have the work done in stages, so that at least one of the four faces will be running at all times.",
-     52.11,
-     60.71
+     52.09,
+     60.33
     ],
     [
      0,
      "The first will go back up on Saturday.",
-     60.97,
-     63.83
+     60.56,
+     62.95
     ],
     [
      0,
      "The change will add about six thousand dollars to the cost, and most of that has already been raised by the bakery, which has been selling cookies shaped like clocks.",
-     64.3,
-     73.71
+     63.1,
+     72.4
     ],
     [
      0,
      "As for the wooden copy, it will not go to waste.",
-     74.14,
-     77.53
+     72.55,
+     75.7
     ],
     [
      0,
      "The village school has asked for it, to teach children to tell the time.",
-     77.92,
-     82.21
+     75.95,
+     80.3
     ]
    ],
    "qs": [
@@ -103,7 +109,7 @@
       "show the correct time."
      ],
      "a": 1,
-     "e": 2,
+     "e": 3,
      "x": "It was for tourists' photographs.",
      "w": [
       "The school will use it later.",
@@ -121,7 +127,7 @@
       "was too small to read."
      ],
      "a": 2,
-     "e": 3,
+     "e": 4,
      "x": "Painted hands do not move.",
      "w": [
       "The bakery opened late twice.",
@@ -139,7 +145,7 @@
       "when tourists ask her the time."
      ],
      "a": 2,
-     "e": 6,
+     "e": 7,
      "x": "She does it without thinking.",
      "w": [
       "She has a phone and a watch.",
@@ -157,7 +163,7 @@
       "buy a new clock."
      ],
      "a": 1,
-     "e": 8,
+     "e": 9,
      "x": "\"In stages\" means step by step.",
      "w": [
       "That was the first plan.",
@@ -175,7 +181,7 @@
       "the sale of cookies."
      ],
      "a": 3,
-     "e": 10,
+     "e": 11,
      "x": "The bakery sold clock-shaped cookies.",
      "w": [
       "Tourists only take photographs.",

@@ -5,104 +5,110 @@
  "title": "Whales change the ferry",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 82.8,
+   "dur": 85.7,
    "lines": [
     [
      0,
-     "Ferry passengers between Tolmie Point and Salter Island should expect a longer trip this summer, and the reason is a family of whales.",
+     "Good afternoon. Here is the news.",
      0.4,
-     9.13
+     3.28
+    ],
+    [
+     0,
+     "Ferry passengers between Tolmie Point and Salter Island should expect a longer trip this summer, and the reason is a family of whales.",
+     3.73,
+     11.86
     ],
     [
      0,
      "Starting on the first of June, ferries will slow down to eleven knots along a six-kilometre stretch of the route.",
-     9.45,
-     16.15
+     12.1,
+     18.47
     ],
     [
      0,
      "The change will add about fourteen minutes to each crossing.",
-     16.43,
-     19.71
+     18.75,
+     22.19
     ],
     [
      0,
      "Researchers have been following a group of nine killer whales, which usually pass through the area in a day or two.",
-     20.04,
-     26.91
+     22.43,
+     28.87
     ],
     [
      0,
      "This year, they have stayed for almost seven weeks.",
-     27.25,
-     29.75
+     29.02,
+     32.09
     ],
     [
      0,
      "Marine biologist Ingrid Solheim said that the whales have found a rich supply of salmon, and that one of them is raising a calf, the first to be born in the group in six years.",
-     30.05,
-     41.23
+     32.35,
+     42.98
     ],
     [
      0,
      "Whales hunt by listening, she explained, and the noise of a fast ship can make it impossible for them to find food.",
-     41.57,
-     48.78
+     43.2,
+     50.35
     ],
     [
      0,
      "At eleven knots, a ferry is about half as loud.",
-     49.09,
-     51.74
+     50.51,
+     54.12
     ],
     [
      0,
      "The ferry company first suggested moving the route to the east, but captains warned that the water there is too shallow at low tide.",
-     52.12,
-     60.24
+     54.26,
+     61.62
     ],
     [
      0,
      "To make up for the lost time, the first ferry of the day will leave at six ten, instead of six thirty.",
-     60.53,
-     66.78
+     61.79,
+     67.87
     ],
     [
      0,
      "The last one will not change.",
-     67.23,
-     68.7
+     68.05,
+     70.43
     ],
     [
      0,
      "Some commuters are unhappy, but tour operators are not.",
-     68.98,
-     72.33
+     70.59,
+     74.47
     ],
     [
      0,
      "Bookings have doubled since the news came out.",
-     72.72,
-     74.98
+     74.65,
+     77.49
     ],
     [
      0,
      "Solheim has a message for them, too.",
-     75.27,
-     77.21
+     77.65,
+     80.4
     ],
     [
      0,
      "Boats of any size must stay four hundred metres away, and she will be watching.",
-     77.71,
-     82.53
+     80.6,
+     85.53
     ]
    ],
    "qs": [
@@ -115,7 +121,7 @@
       "avoid hitting the calf."
      ],
      "a": 0,
-     "e": 7,
+     "e": 8,
      "x": "Whales hunt by listening.",
      "w": [
       "",
@@ -133,7 +139,7 @@
       "have left after a day or two."
      ],
      "a": 0,
-     "e": 4,
+     "e": 5,
      "x": "Normally they stay a day or two.",
      "w": [
       "",
@@ -151,7 +157,7 @@
       "it is the first in several years."
      ],
      "a": 3,
-     "e": 5,
+     "e": 6,
      "x": "No calf was born for six years.",
      "w": [
       "This is not in the report.",
@@ -169,7 +175,7 @@
       "the whales also swim in the east."
      ],
      "a": 2,
-     "e": 8,
+     "e": 9,
      "x": "\"Shallow\" is the opposite of deep.",
      "w": [
       "The slower speed adds time, not the route.",
@@ -187,7 +193,7 @@
       "leave fourteen minutes later."
      ],
      "a": 2,
-     "e": 9,
+     "e": 10,
      "x": "6:30 becomes 6:10.",
      "w": [
       "That is the time now.",

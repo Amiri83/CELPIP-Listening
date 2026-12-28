@@ -44,7 +44,7 @@ Ids: `h` Task 1, `b` Task 2, `c` Task 3, `n` Task 4, `g` Task 5, `v` Task 6. Cha
 On each push to `tests/`, the workflow `publish.yml` runs `pack.py`, which checks every file and stops with the file name and line if something is wrong. It then updates the `packs` branch, which the app reads, and the `gh-pages` branch, which is the website. If a recording changed, the app asks to download that pack again.
 
 ## Other files
-- `content_*.py`: scripts for the voices. `tts.py`: renders them into `tests/`
+- `content_*.py`: scripts for the voices. `tts.py`: renders them into `tests/`. `news.py`: reads Task 4 in a newsreader's voice, run it after `tts.py`
 - `draw_notes.py`: draws the handwritten notes. `fonts/pen.ttf` is Nanum Pen (SIL Open Font License)
 - `pack.py`: builds `dist/` and `assets/data.js`
 - `assets/index.html`: the app. `android/`: WebView shell and downloader. `build.sh`: builds the APK without Gradle

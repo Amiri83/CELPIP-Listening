@@ -5,104 +5,110 @@
  "title": "The last video store",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 86.8,
+   "dur": 87.5,
    "lines": [
     [
      0,
-     "The last video rental store in the region was supposed to close its doors on Saturday.",
+     "Good evening, and welcome to the six o'clock news.",
      0.4,
-     5.82
+     3.79
+    ],
+    [
+     0,
+     "The last video rental store in the region was supposed to close its doors on Saturday.",
+     4.24,
+     9.58
     ],
     [
      0,
      "Instead, it has just signed a lease for five more years.",
-     6.12,
-     9.32
+     9.84,
+     13.23
     ],
     [
      0,
      "Rewind Video, in the town of Colbourne, has been run since 1996 by Frank Delgado, who announced in October that he would retire.",
-     9.7,
-     19.37
+     13.47,
+     22.09
     ],
     [
      0,
      "He had tried to sell the business for two years, without a single offer.",
-     19.78,
-     23.69
+     22.28,
+     26.46
     ],
     [
      0,
      "When customers heard the news, they began lining up to say goodbye, and to buy the films from the shelves.",
-     24.1,
-     30.4
+     26.64,
+     32.79
     ],
     [
      0,
      "But one group of regulars had another plan.",
-     30.8,
-     33.33
+     33.0,
+     35.9
     ],
     [
      0,
      "Led by Tasha Nguyen, who runs the café next door, forty people each put in five hundred dollars, and bought the store together.",
-     33.73,
-     42.01
+     36.06,
+     43.42
     ],
     [
      0,
      "Nguyen said that streaming services have thousands of films, but that nobody there will tell you that you'd hate this one.",
-     42.32,
-     49.62
+     43.62,
+     50.62
     ],
     [
      0,
      "Under the new owners, the store will become a non-profit club.",
-     50.05,
-     53.74
+     50.84,
+     54.83
     ],
     [
      0,
      "Members will pay eight dollars a month, and can take out as many films as they like.",
-     54.17,
-     59.07
+     55.06,
+     60.2
     ],
     [
      0,
      "There will also be a small room at the back, with twenty seats, where people can watch old films together on Friday nights.",
-     59.56,
-     66.88
+     60.42,
+     67.33
     ],
     [
      0,
      "Delgado had only one condition.",
-     67.37,
-     69.5
+     67.54,
+     70.23
     ],
     [
      0,
      "He wanted to keep his own shelf, with the thirty films that he thinks everyone should see.",
-     69.84,
-     74.67
+     70.39,
+     75.53
     ],
     [
      0,
      "The new owners agreed, and gave him something else as well, a job on Sunday afternoons.",
-     74.93,
-     80.67
+     75.77,
+     81.34
     ],
     [
      0,
      "He says that it is the worst-paid job he has ever had, and that he starts this weekend.",
-     81.0,
-     86.31
+     81.57,
+     87.27
     ]
    ],
    "qs": [
@@ -115,7 +121,7 @@
       "had received a good offer."
      ],
      "a": 2,
-     "e": 2,
+     "e": 3,
      "x": "\"Retire\" means stop working.",
      "w": [
       "The lease is mentioned, but not a money problem.",
@@ -133,7 +139,7 @@
       "the owner of a cinema."
      ],
      "a": 0,
-     "e": 6,
+     "e": 7,
      "x": "\"Regulars\" are customers who come often.",
      "w": [
       "",
@@ -151,7 +157,7 @@
       "the staff can give personal advice."
      ],
      "a": 3,
-     "e": 7,
+     "e": 8,
      "x": "A person in the store knows what you like.",
      "w": [
       "Streaming has thousands of films.",
@@ -169,7 +175,7 @@
       "longer hours on Sundays."
      ],
      "a": 0,
-     "e": 10,
+     "e": 11,
      "x": "People can watch films there on Fridays.",
      "w": [
       "",
@@ -187,7 +193,7 @@
       "continue to work at the store."
      ],
      "a": 3,
-     "e": 13,
+     "e": 14,
      "x": "He retired, but he has a small job there.",
      "w": [
       "This is not in the report.",

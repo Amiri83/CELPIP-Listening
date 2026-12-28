@@ -5,104 +5,110 @@
  "title": "The smell on Cedar Street",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 80.8,
+   "dur": 86.6,
    "lines": [
     [
      0,
-     "The fire department in Oakhurst has solved the case of a strange smell that forced sixty people out of their homes on Friday night.",
+     "Good morning. Here are the top stories.",
      0.4,
-     8.27
+     3.3
+    ],
+    [
+     0,
+     "The fire department in Oakhurst has solved the case of a strange smell that forced sixty people out of their homes on Friday night.",
+     3.75,
+     11.6
     ],
     [
      0,
      "The first call came in at nine twenty, from a woman on Cedar Street who said that she could smell gas.",
-     8.71,
-     14.51
+     11.86,
+     17.75
     ],
     [
      0,
      "Within half an hour, there had been fourteen more.",
-     14.97,
-     17.53
+     17.99,
+     21.34
     ],
     [
      0,
      "Crews closed three blocks, turned off the gas, and moved residents to the community centre.",
-     18.02,
-     23.33
+     21.48,
+     27.2
     ],
     [
      0,
      "But their equipment found nothing.",
-     23.79,
-     25.48
+     27.47,
+     29.69
     ],
     [
      0,
      "Captain Leah Strand said that her team checked every basement twice.",
-     25.97,
-     29.77
+     29.81,
+     34.17
     ],
     [
      0,
      "It was a firefighter from Malaysia who finally recognized the smell.",
-     30.06,
-     34.04
+     34.33,
+     39.02
     ],
     [
      0,
      "He followed it to an apartment on the second floor, where he found a durian, a large tropical fruit that is famous for its taste, and even more famous for its smell.",
-     34.44,
-     44.21
+     39.17,
+     48.66
     ],
     [
      0,
      "The owner, who had bought it for a birthday party, had left it on a warm heater and gone to work a night shift.",
-     44.61,
-     50.8
+     48.81,
+     55.06
     ],
     [
      0,
      "When he came home at six in the morning, he found four firefighters standing around his kitchen table.",
-     51.12,
-     56.86
+     55.2,
+     61.38
     ],
     [
      0,
      "Residents were allowed to return at about one thirty.",
-     57.29,
-     60.24
+     61.53,
+     65.24
     ],
     [
      0,
      "Strand said that nobody should feel foolish for calling.",
-     60.5,
-     63.44
+     65.39,
+     69.1
     ],
     [
      0,
      "A real gas leak can smell very much the same to someone who is not used to it, and she would rather come out for a fruit than be too late for a fire.",
-     63.71,
-     72.24
+     69.33,
+     77.73
     ],
     [
      0,
      "There will be no fine.",
-     72.59,
-     73.78
+     77.89,
+     79.83
     ],
     [
      0,
      "The owner has written a letter to all of his neighbours, and has promised that the next party will have a chocolate cake.",
-     74.08,
-     80.29
+     79.97,
+     86.37
     ]
    ],
    "qs": [
@@ -115,7 +121,7 @@
       "there might have been a gas leak."
      ],
      "a": 3,
-     "e": 1,
+     "e": 2,
      "x": "People smelled something like gas.",
      "w": [
       "The fruit was for a party.",
@@ -133,7 +139,7 @@
       "the owner of the apartment."
      ],
      "a": 2,
-     "e": 6,
+     "e": 7,
      "x": "He knew the fruit from his home country.",
      "w": [
       "She thought it was gas.",
@@ -151,7 +157,7 @@
       "cooked for a party."
      ],
      "a": 0,
-     "e": 8,
+     "e": 9,
      "x": "Heat made the smell stronger.",
      "w": [
       "",
@@ -169,7 +175,7 @@
       "was not at home at the time."
      ],
      "a": 3,
-     "e": 8,
+     "e": 9,
      "x": "He came home at six and found firefighters.",
      "w": [
       "He was working at night.",
@@ -187,7 +193,7 @@
       "pay a fine for calling by mistake."
      ],
      "a": 1,
-     "e": 11,
+     "e": 12,
      "x": "She prefers a false alarm to a fire.",
      "w": [
       "She does not say this.",

@@ -4,7 +4,8 @@ tests/<id>/notes.txt   sample notes
 tests/<id>/notes.png   the same notes as a handwritten page, drawn from notes.txt
 tests/<id>/*.mp3       recordings
 dist/data2.json has all texts and notes, dist/t*.zip the recordings of up to 10 tests, dist/notes-*.zip the note pictures."""
-import glob, hashlib, io, json, os, re, shutil, time, zipfile
+import base64, glob, hashlib, io, json, os, re, shutil, time, zipfile
+from PIL import Image
 import draw_notes
 
 MIN_APP = 9  # versionCode of the oldest app that understands this data
@@ -37,6 +38,10 @@ for p in sorted(glob.glob('tests/*/test.json'), key=key):
         if not os.path.exists(f'{d}/{f}.mp3'): raise SystemExit(f'{d}/{f}.mp3 is missing')
     for i in range(3 if s.get('task') == 5 else 0):
         if not os.path.exists(f"{d}/{s['id']}_p{i}.jpg"): raise SystemExit(f"{d}/{s['id']}_p{i}.jpg is missing")
+    if s.get('task') == 5:  # small copies of the photos travel with the texts, so they always show
+        s['pics'] = []
+        for i in range(3):
+            b = io.BytesIO(); Image.open(f"{d}/{s['id']}_p{i}.jpg").convert('RGB').resize((300, 300), Image.LANCZOS).save(b, 'JPEG', quality=80); s['pics'].append('data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode())
     for q in (q for x in s['secs'] for q in x['qs']):
         if len(set(q['o'])) != 4 or not 0 <= q['a'] < 4: raise SystemExit(f"{p}: check the options of {q['q']!r}")
     s['notes'] = notes(s['id'], n)

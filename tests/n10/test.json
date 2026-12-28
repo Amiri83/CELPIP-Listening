@@ -5,110 +5,116 @@
  "title": "The wrong statue",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 77.3,
+   "dur": 86.3,
    "lines": [
     [
      0,
-     "For ninety-four years, a bronze statue in the centre of Aldergate has honoured the town's founder, Captain Edmund Rowe.",
+     "Good afternoon. Here is the news.",
      0.4,
-     6.42
+     3.05
+    ],
+    [
+     0,
+     "For ninety-four years, a bronze statue in the centre of Aldergate has honoured the town's founder, Captain Edmund Rowe.",
+     3.5,
+     10.51
     ],
     [
      0,
      "This week, the town learned that it shows somebody else.",
-     6.89,
-     9.86
+     10.68,
+     14.05
     ],
     [
      0,
      "The discovery was made by Sofia Marchetti, a history student who was writing a paper about old uniforms.",
-     10.15,
-     16.34
+     14.29,
+     21.03
     ],
     [
      0,
      "She noticed that the man in the statue is wearing the buttons of a railway company, not the navy.",
-     16.82,
-     21.77
+     21.17,
+     26.74
     ],
     [
      0,
      "After six weeks of searching through letters, she found the answer.",
-     22.19,
-     25.51
+     26.95,
+     30.77
     ],
     [
      0,
      "The artist, who lived in another country, had been sent the wrong photograph.",
-     25.89,
-     29.73
+     31.03,
+     35.49
     ],
     [
      0,
      "The man in the statue is Harold Pim, a train conductor, who never set foot in Aldergate.",
-     30.14,
-     34.86
+     35.76,
+     41.41
     ],
     [
      0,
      "A letter shows that the mistake was noticed in 1931, only days after the statue arrived.",
-     35.31,
-     41.46
+     41.56,
+     47.83
     ],
     [
      0,
      "But the town had already spent its money, and the mayor of the time asked everyone to say nothing.",
-     41.74,
-     46.9
+     48.1,
+     53.52
     ],
     [
      0,
      "The current mayor, Beatrice Yung, said that she laughed for ten minutes when she heard.",
-     47.21,
-     51.22
+     53.74,
+     58.5
     ],
     [
      0,
      "Some residents would like the statue removed, but Yung does not agree.",
-     51.61,
-     55.43
+     58.7,
+     63.03
     ],
     [
      0,
      "She says that Pim has watched over the town for longer than Rowe ever did.",
-     55.79,
-     59.72
+     63.25,
+     67.65
     ],
     [
      0,
      "The statue will stay where it is, and a new sign will tell the whole story.",
-     60.2,
-     64.11
+     67.9,
+     72.04
     ],
     [
      0,
      "The town has also tracked down Pim's great-granddaughter, who lives in Scotland.",
-     64.59,
-     68.58
+     72.18,
+     76.92
     ],
     [
      0,
      "She has been invited to unveil the sign in June.",
-     68.91,
-     71.81
+     77.08,
+     80.64
     ],
     [
      0,
      "She told Mayor Yung that her family always said Harold would end up somewhere important.",
-     72.2,
-     76.94
+     80.84,
+     86.14
     ]
    ],
    "qs": [
@@ -121,7 +127,7 @@
       "a photograph of the captain."
      ],
      "a": 0,
-     "e": 3,
+     "e": 4,
      "x": "The buttons were wrong for a navy captain.",
      "w": [
       "",
@@ -139,7 +145,7 @@
       "the artist received the wrong picture."
      ],
      "a": 3,
-     "e": 5,
+     "e": 6,
      "x": "The artist worked from a photo of another man.",
      "w": [
       "Their names are Rowe and Pim.",
@@ -157,7 +163,7 @@
       "kept the error a secret."
      ],
      "a": 3,
-     "e": 8,
+     "e": 9,
      "x": "They knew, but they hid it.",
      "w": [
       "They saw it days after the statue arrived.",
@@ -175,7 +181,7 @@
       "be moved to a railway station."
      ],
      "a": 1,
-     "e": 12,
+     "e": 13,
      "x": "A new sign will explain the story.",
      "w": [
       "Pim's relative lives there.",
@@ -193,7 +199,7 @@
       "write a book about him."
      ],
      "a": 2,
-     "e": 14,
+     "e": 15,
      "x": "To unveil a sign is to show it for the first time, at a ceremony.",
      "w": [
       "She will unveil it, not pay for it.",

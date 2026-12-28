@@ -5,92 +5,98 @@
  "title": "The marathon mix-up",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 77.8,
+   "dur": 84.7,
    "lines": [
     [
      0,
-     "Organizers of the Brentwood Half Marathon have apologized, after more than three hundred runners were sent the wrong way on Sunday, and ended up running six kilometres too far.",
+     "Good afternoon. Here is the news.",
      0.4,
-     10.32
+     2.98
+    ],
+    [
+     0,
+     "Organizers of the Brentwood Half Marathon have apologized, after more than three hundred runners were sent the wrong way on Sunday, and ended up running six kilometres too far.",
+     3.43,
+     13.42
     ],
     [
      0,
      "The race started on time, at eight, in cool and sunny weather.",
-     10.76,
-     14.04
+     13.59,
+     17.67
     ],
     [
      0,
      "The trouble began at the ninth kilometre, where the course turns left at a small park.",
-     14.52,
-     18.98
+     17.9,
+     23.08
     ],
     [
      0,
      "According to race director Paul Henning, the volunteer who was supposed to stand there had been moved to a water station, and an arrow on the road had been covered by a delivery van.",
-     19.38,
-     29.49
+     23.24,
+     33.18
     ],
     [
      0,
      "The leaders went straight ahead, and everybody behind them followed.",
-     29.88,
-     33.48
+     33.42,
+     37.41
     ],
     [
      0,
      "The first person to realize the mistake was not a runner, but a dog walker, who recognized her brother and asked him why he was going to the airport.",
-     33.82,
-     42.23
+     37.65,
+     46.14
     ],
     [
      0,
      "By the time a police officer turned the group around, some had covered twenty-seven kilometres, instead of twenty-one.",
-     42.68,
-     48.72
+     46.41,
+     52.91
     ],
     [
      0,
      "Runners at the back of the race, who were slower to reach the park, were sent the right way.",
-     49.08,
-     53.41
+     53.13,
+     58.01
     ],
     [
      0,
      "As a result, the winner was Gail Forsyth, a fifty-eight-year-old dentist who was running her first race.",
-     53.78,
-     59.31
+     58.22,
+     64.68
     ],
     [
      0,
      "She said that she had never been so surprised, and offered to give the medal back.",
-     59.77,
-     63.97
+     64.86,
+     69.72
     ],
     [
      0,
      "Henning said that she would keep it.",
-     64.24,
-     66.23
+     69.98,
+     72.28
     ],
     [
      0,
      "All of the runners who went off course will get free entry next year, and a certificate for the longest half marathon in the country.",
-     66.63,
-     73.5
+     72.47,
+     79.79
     ],
     [
      0,
      "Next time, he added, there will be two volunteers at every turn.",
-     73.87,
-     77.44
+     79.99,
+     84.47
     ]
    ],
    "qs": [
@@ -103,7 +109,7 @@
       "the park was closed."
      ],
      "a": 0,
-     "e": 3,
+     "e": 4,
      "x": "There were two reasons: no volunteer, and a hidden arrow.",
      "w": [
       "",
@@ -121,7 +127,7 @@
       "a police officer."
      ],
      "a": 1,
-     "e": 5,
+     "e": 6,
      "x": "She saw her brother going to the airport.",
      "w": [
       "He explained it afterwards.",
@@ -139,7 +145,7 @@
       "followed the correct course."
      ],
      "a": 3,
-     "e": 7,
+     "e": 8,
      "x": "They got to the park later, after the problem was fixed.",
      "w": [
       "The faster ones did.",
@@ -157,7 +163,7 @@
       "the first winner gave the medal back."
      ],
      "a": 0,
-     "e": 8,
+     "e": 9,
      "x": "The fast runners lost time on the wrong road.",
      "w": [
       "",
@@ -175,7 +181,7 @@
       "get their money back."
      ],
      "a": 2,
-     "e": 11,
+     "e": 12,
      "x": "Free entry means they do not pay.",
      "w": [
       "They get a certificate.",

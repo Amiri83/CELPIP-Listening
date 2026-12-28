@@ -5,98 +5,104 @@
  "title": "Ice road closes early",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 90.1,
+   "dur": 88.4,
    "lines": [
     [
      0,
-     "The winter road to the community of Fallow Lake closed yesterday, almost four weeks earlier than usual, leaving families there with a difficult choice.",
+     "Good evening, and welcome to the six o'clock news.",
      0.4,
-     9.55
+     3.62
+    ],
+    [
+     0,
+     "The winter road to the community of Fallow Lake closed yesterday, almost four weeks earlier than usual, leaving families there with a difficult choice.",
+     4.07,
+     12.6
     ],
     [
      0,
      "The road, which is built on the ice each December, is the only way to bring in heavy goods such as fuel, building materials, and vehicles.",
-     9.9,
-     18.73
+     12.77,
+     20.98
     ],
     [
      0,
      "For the rest of the year, everything has to come by plane, at about five times the cost.",
-     19.02,
-     24.31
+     21.12,
+     26.24
     ],
     [
      0,
      "Road manager Theresa Beaver said that the ice measured sixty-one centimetres on Tuesday, but that it must be at least seventy to carry a loaded truck.",
-     24.65,
-     34.34
+     26.41,
+     35.11
     ],
     [
      0,
      "Two trucks were turned back that afternoon.",
-     34.61,
-     36.77
+     35.24,
+     37.94
     ],
     [
      0,
      "The biggest concern is the community's new health centre.",
-     37.26,
-     40.53
+     38.2,
+     41.59
     ],
     [
      0,
      "The walls and roof arrived in January, but the windows and the heating system are still in a warehouse, three hundred kilometres to the south.",
-     40.89,
-     49.8
+     41.85,
+     50.0
     ],
     [
      0,
      "Chief Alan Moore said that flying them in would use up the money that was meant for equipment.",
-     50.06,
-     55.5
+     50.24,
+     55.47
     ],
     [
      0,
      "The community could also wait until next winter, but it has already been waiting for eleven years.",
-     55.86,
-     61.67
+     55.67,
+     61.04
     ],
     [
      0,
      "Fuel, at least, is not a worry.",
-     62.17,
-     63.89
+     61.26,
+     63.75
     ],
     [
      0,
      "Because last winter was also short, the community had its tanks filled early, in the first two weeks of the season.",
-     64.25,
-     71.38
+     63.97,
+     70.69
     ],
     [
      0,
      "The government has promised an answer about extra money by the end of the month.",
-     71.72,
-     76.26
+     70.81,
+     75.19
     ],
     [
      0,
      "In the long run, Moore says, there is only one solution, and that is a road that does not melt.",
-     76.57,
-     82.31
+     75.42,
+     81.29
     ],
     [
      0,
      "A study of an all-season road was finished in 2022, but construction has not been approved.",
-     82.75,
-     89.7
+     81.46,
+     88.18
     ]
    ],
    "qs": [
@@ -109,7 +115,7 @@
       "leads to a health centre in the south."
      ],
      "a": 1,
-     "e": 1,
+     "e": 2,
      "x": "By plane, it costs about five times more.",
      "w": [
       "Planes also go there.",
@@ -127,7 +133,7 @@
       "not thick enough."
      ],
      "a": 3,
-     "e": 3,
+     "e": 4,
      "x": "It was 61 cm. It needs 70 cm.",
      "w": [
       "Two trucks were turned back.",
@@ -145,7 +151,7 @@
       "is missing important parts."
      ],
      "a": 3,
-     "e": 6,
+     "e": 7,
      "x": "Windows and heating have not arrived.",
      "w": [
       "It is not finished.",
@@ -163,7 +169,7 @@
       "the government sent extra."
      ],
      "a": 2,
-     "e": 10,
+     "e": 11,
      "x": "They learned from last year's short winter.",
      "w": [
       "Last winter was short.",
@@ -181,7 +187,7 @@
       "waiting until next winter."
      ],
      "a": 0,
-     "e": 12,
+     "e": 13,
      "x": "An all-season road does not melt.",
      "w": [
       "",

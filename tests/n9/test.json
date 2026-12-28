@@ -5,98 +5,104 @@
  "title": "Night market returns",
  "intro": "You will hear a news report.",
  "who": [
-  "W"
+  "M"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 89.6,
+   "dur": 88.8,
    "lines": [
     [
      0,
-     "After a two-year break, the Harbour Night Market will return to the city of Pell Bay this May, but not to the harbour.",
+     "Good evening, and welcome to the six o'clock news.",
      0.4,
-     7.74
+     3.88
+    ],
+    [
+     0,
+     "After a two-year break, the Harbour Night Market will return to the city of Pell Bay this May, but not to the harbour.",
+     4.33,
+     11.07
     ],
     [
      0,
      "Organizers announced yesterday that the popular event will move to the parking lot of the former Westgate Mall, about four kilometres from the water.",
-     8.24,
-     18.05
+     11.31,
+     19.93
     ],
     [
      0,
      "The market closed in 2024, after nearby residents complained about traffic, and a storm damaged the pier.",
-     18.38,
-     26.66
+     20.08,
+     27.66
     ],
     [
      0,
      "The pier has since been repaired, but the city decided to keep it for fishing boats.",
-     26.94,
-     32.18
+     27.94,
+     32.95
     ],
     [
      0,
      "Market director Oscar Lim said he was sad to lose the view, but that the new site has room for a hundred and sixty stalls, almost double the old number.",
-     32.5,
-     42.69
+     33.13,
+     42.29
     ],
     [
      0,
      "It also has two thousand parking spaces, and its own train station.",
-     42.96,
-     47.51
+     42.46,
+     47.17
     ],
     [
      0,
      "Food will still be the main attraction, but for the first time, a quarter of the stalls will be set aside for people selling things they have made themselves.",
-     47.94,
-     57.35
+     47.3,
+     55.68
     ],
     [
      0,
      "To keep prices low, no dish can cost more than twelve dollars.",
-     57.65,
-     61.71
+     55.9,
+     60.18
     ],
     [
      0,
      "Lim said that vendors were nervous about that rule until he offered to cut their rent.",
-     62.05,
-     67.36
+     60.45,
+     65.7
     ],
     [
      0,
      "The market will be open Fridays to Sundays, from five until eleven.",
-     67.72,
-     72.33
+     65.92,
+     70.83
     ],
     [
      0,
      "Entry used to be five dollars, but this year, it will be free before seven, in the hope of spreading out the crowds.",
-     72.79,
-     79.91
+     70.98,
+     77.73
     ],
     [
      0,
      "Applications for stalls open on Monday.",
-     80.33,
-     82.98
+     78.0,
+     81.25
     ],
     [
      0,
      "Lim advises people not to wait.",
-     83.3,
-     85.45
+     81.4,
+     84.26
     ],
     [
      0,
      "The last time, every space was gone in under an hour.",
-     85.88,
-     89.18
+     84.46,
+     88.6
     ]
    ],
    "qs": [
@@ -109,7 +115,7 @@
       "the director prefers a quieter place."
      ],
      "a": 0,
-     "e": 3,
+     "e": 4,
      "x": "The pier is fixed, but it is for boats now.",
      "w": [
       "",
@@ -127,7 +133,7 @@
       "has a better view."
      ],
      "a": 0,
-     "e": 4,
+     "e": 5,
      "x": "There is room for 160 stalls.",
      "w": [
       "",
@@ -145,7 +151,7 @@
       "the market will sell food."
      ],
      "a": 2,
-     "e": 6,
+     "e": 7,
      "x": "\"Things they have made themselves\" means handmade goods.",
      "w": [
       "It is free only before seven.",
@@ -163,7 +169,7 @@
       "the limit was raised to twelve dollars."
      ],
      "a": 2,
-     "e": 8,
+     "e": 9,
      "x": "Lower rent made the rule acceptable.",
      "w": [
       "The market has not opened yet.",
@@ -181,7 +187,7 @@
       "apply quickly."
      ],
      "a": 3,
-     "e": 13,
+     "e": 14,
      "x": "Last time the stalls were taken very fast.",
      "w": [
       "This is not in the report.",

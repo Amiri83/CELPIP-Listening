@@ -5,92 +5,98 @@
  "title": "A library without shelves",
  "intro": "You will hear a news report.",
  "who": [
-  "M"
+  "W"
  ],
  "names": [
   "Reporter"
  ],
  "secs": [
   {
-   "dur": 99.4,
+   "dur": 90.3,
    "lines": [
     [
      0,
-     "The town of Easton Falls has opened what it calls a library of things, and there isn't a single book in it.",
+     "Good morning. Here are the top stories.",
      0.4,
-     7.42
+     3.09
+    ],
+    [
+     0,
+     "The town of Easton Falls has opened what it calls a library of things, and there isn't a single book in it.",
+     3.54,
+     9.7
     ],
     [
      0,
      "Instead, residents can borrow items such as ladders, sewing machines, camping stoves, and even a wedding tent.",
-     7.75,
-     15.77
+     9.96,
+     17.17
     ],
     [
      0,
      "The service is run from the basement of the old fire hall, which had been empty for six years.",
-     16.09,
-     21.96
+     17.35,
+     22.86
     ],
     [
      0,
      "It was started by two neighbours, Priti Shah and Glenn Ostrow, who discovered that they had each bought the same carpet cleaner in the same week.",
-     22.43,
-     31.76
+     23.07,
+     31.03
     ],
     [
      0,
      "Shah said that most people use a power drill for less than fifteen minutes in its entire life.",
-     32.22,
-     38.11
+     31.3,
+     36.89
     ],
     [
      0,
      "The town council turned down their first request for money in 2023, so the pair collected donated items in Ostrow's garage for a year to prove that people were interested.",
-     38.37,
-     51.25
+     37.05,
+     48.38
     ],
     [
      0,
      "By last spring, they had more than nine hundred members, and the council changed its mind.",
-     51.56,
-     57.57
+     48.56,
+     53.77
     ],
     [
      0,
      "Membership costs twenty-five dollars a year, and most items can be kept for a week.",
-     57.96,
-     63.57
+     54.02,
+     59.01
     ],
     [
      0,
      "Late items are charged at one dollar a day, but Ostrow said that so far, almost everything has come back on time, and often cleaner than when it left.",
-     63.92,
-     74.67
+     59.18,
+     68.21
     ],
     [
      0,
      "The most popular item is not a tool at all, but a machine for making popcorn, which is reserved until February.",
-     75.11,
-     83.15
+     68.37,
+     75.45
     ],
     [
      0,
      "Volunteers check and repair every item when it is returned.",
-     83.43,
-     87.31
+     75.72,
+     79.64
     ],
     [
      0,
      "Shah says the group now has more volunteers than it can use, but what it badly needs is storage space.",
-     87.6,
-     94.62
+     79.9,
+     85.98
     ],
     [
      0,
      "The service is open on Wednesday evenings and Saturday mornings.",
-     95.1,
-     99.09
+     86.1,
+     90.18
     ]
    ],
    "qs": [
@@ -103,7 +109,7 @@
       "bought identical items."
      ],
      "a": 3,
-     "e": 3,
+     "e": 4,
      "x": "They both bought the same machine and saw that it was a waste.",
      "w": [
       "A wedding tent is only one of the items.",
@@ -121,7 +127,7 @@
       "refused to pay for the project."
      ],
      "a": 3,
-     "e": 5,
+     "e": 6,
      "x": "\"Turned down\" means refused.",
      "w": [
       "It changed its mind later, not in 2023.",
@@ -139,7 +145,7 @@
       "the town library."
      ],
      "a": 1,
-     "e": 5,
+     "e": 6,
      "x": "Now it is in the fire hall, but it started in Ostrow's garage.",
      "w": [
       "That is where it is now.",
@@ -157,7 +163,7 @@
       "keep them for only a day."
      ],
      "a": 0,
-     "e": 8,
+     "e": 9,
      "x": "Items come back on time, and sometimes cleaner.",
      "w": [
       "",
@@ -175,7 +181,7 @@
       "more popcorn machines."
      ],
      "a": 2,
-     "e": 11,
+     "e": 12,
      "x": "The word \"but\" shows the real need: storage space.",
      "w": [
       "The report does not say this.",
