@@ -162,10 +162,10 @@
      "e": 0,
      "x": "She damaged her brother's bike.",
      "w": [
-      "She says she only leaned on a hedge",
+      "She says she only leaned on a hedge.",
       "",
-      "A part is bent, not lost",
-      "She hid the hammer so her father could not use it"
+      "A part is bent, not lost.",
+      "She hid the hammer so her father could not use it."
      ]
     },
     {
@@ -180,9 +180,9 @@
      "e": 7,
      "x": "It happened on Tuesday, and she tells him on Friday.",
      "w": [
-      "Their father knows, but that is not what annoys him",
-      "He does not complain about this",
-      "He says \"ask me\" at the end, but the delay is his main complaint",
+      "Their father knows, but that is not what annoys him.",
+      "He does not complain about this.",
+      "He says \"ask me\" at the end, but the delay is his main complaint.",
       ""
      ]
     },
@@ -199,9 +199,9 @@
      "x": "Her father wanted to fix it with a hammer and might have made it worse.",
      "w": [
       "",
-      "She wanted to save the bike",
-      "It has nothing to do with his anger",
-      "Her brother is happy about it"
+      "She wanted to save the bike.",
+      "It has nothing to do with his anger.",
+      "Her brother is happy about it."
      ]
     },
     {
@@ -216,10 +216,10 @@
      "e": 15,
      "x": "The chain has come off since the spring, so it is partly his fault.",
      "w": [
-      "She gets paid on the fifteenth, so she has a job",
+      "She gets paid on the fifteenth, so she has a job.",
       "",
-      "It costs $60 or $70, but that is not his reason",
-      "Nobody says this"
+      "It costs $60 or $70, but that is not his reason.",
+      "Nobody says this."
      ]
     },
     {
@@ -234,9 +234,9 @@
      "e": 13,
      "x": "They are going to the shop on Ninth now. \"Get your shoes\" means let's go.",
      "w": [
-      "That is her payday. They are not waiting for it",
-      "The tacos come after the shop",
-      "Their father is looking for it",
+      "That is her payday. They are not waiting for it.",
+      "The tacos come after the shop.",
+      "Their father is looking for it.",
       ""
      ]
     }

@@ -114,10 +114,10 @@
      "e": 3,
      "x": "\"I'd like to say..., but...\" cancels the first reason. He was just early for his bus.",
      "w": [
-      "He does not say this",
-      "It is near his work. Nobody recommended it",
+      "He does not say this.",
+      "It is near his work. Nobody recommended it.",
       "",
-      "He says he would like to give this reason, but it is not true"
+      "He says he would like to give this reason, but it is not true."
      ]
     },
     {
@@ -133,9 +133,9 @@
      "x": "The question asks about the letter, not the photographer's opinion. The letter said shadows.",
      "w": [
       "",
-      "Glasses are allowed. This was her opinion",
-      "She says \"the size is right\"",
-      "The photographer noticed this. The letter did not say it"
+      "Glasses are allowed. This was her opinion.",
+      "She says \"the size is right\".",
+      "The photographer noticed this. The letter did not say it."
      ]
     },
     {
@@ -150,10 +150,10 @@
      "e": 10,
      "x": "Glasses are allowed, but photos are safer without them.",
      "w": [
-      "She does not say this",
-      "She says \"They're allowed\"",
+      "She does not say this.",
+      "She says \"They're allowed\".",
       "",
-      "The rule is about reflection, not a doctor"
+      "The rule is about reflection, not a doctor."
      ]
     }
    ]
@@ -259,9 +259,9 @@
      "e": 4,
      "x": "The two-day service needs proof of travel, and he has no ticket yet.",
      "w": [
-      "It costs $50 more",
-      "Both services are at the same office",
-      "She says he would have more than a week to spare",
+      "It costs $50 more.",
+      "Both services are at the same office.",
+      "She says he would have more than a week to spare.",
       ""
      ]
     },
@@ -277,10 +277,10 @@
      "e": 8,
      "x": "\"People talk\" means that her customers tell her things.",
      "w": [
-      "Nobody says this",
+      "Nobody says this.",
       "",
-      "Nobody says this",
-      "She takes forty photos a day. She does not read rules"
+      "Nobody says this.",
+      "She takes forty photos a day. She does not read rules."
      ]
     },
     {
@@ -295,10 +295,10 @@
      "e": 12,
      "x": "Two conditions: known him for two years, and not family.",
      "w": [
-      "Family can't sign",
+      "Family can't sign.",
       "",
-      "He is in Mexico",
-      "It must be two years or more"
+      "He is in Mexico.",
+      "It must be two years or more."
      ]
     }
    ]
@@ -404,9 +404,9 @@
      "e": 6,
      "x": "The date and the address were not on the back.",
      "w": [
-      "The background was the only good thing",
-      "There was no date at all",
-      "Two are enough for a passport",
+      "The background was the only good thing.",
+      "There was no date at all.",
+      "Two are enough for a passport.",
       ""
      ]
     },
@@ -423,9 +423,9 @@
      "x": "His boss is at work and has known him for 11 years. First the signature, then the passport office.",
      "w": [
       "",
-      "This was his first idea, but dentists are often closed on Fridays",
-      "He says he is done with buses",
-      "Someone must sign the photo first"
+      "This was his first idea, but dentists are often closed on Fridays.",
+      "He says he is done with buses.",
+      "Someone must sign the photo first."
      ]
     }
    ]

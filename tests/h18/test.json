@@ -102,10 +102,10 @@
      "e": 3,
      "x": "Gary's directions start from the highway, but she came through the valley.",
      "w": [
-      "It is the right cabin",
+      "It is the right cabin.",
       "",
-      "The attendant talks about the gravel road",
-      "Nobody says this"
+      "The attendant talks about the gravel road.",
+      "Nobody says this."
      ]
     },
     {
@@ -120,9 +120,9 @@
      "e": 4,
      "x": "It burned down years ago, but it is still in the directions.",
      "w": [
-      "It is not there at all",
-      "He was twelve when it burned down",
-      "Nobody says this",
+      "It is not there at all.",
+      "He was twelve when it burned down.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -138,10 +138,10 @@
      "e": 10,
      "x": "The long way is paved, and her car is small and full of children.",
      "w": [
-      "There is no signal after this place",
-      "Nobody says this",
+      "There is no signal after this place.",
+      "Nobody says this.",
       "",
-      "It takes ten minutes more"
+      "It takes ten minutes more."
      ]
     }
    ]
@@ -242,9 +242,9 @@
      "x": "The church only shows that she is on the right road.",
      "w": [
       "",
-      "The bridge comes later, but that is not why he mentions it",
-      "Nobody says this",
-      "He says \"No\". She must not turn there"
+      "The bridge comes later, but that is not why he mentions it.",
+      "Nobody says this.",
+      "He says \"No\". She must not turn there."
      ]
     },
     {
@@ -259,10 +259,10 @@
      "e": 6,
      "x": "It is called Lake Road, but it goes to another lake.",
      "w": [
-      "Nobody says this",
+      "Nobody says this.",
       "",
-      "The rain is about Miller Road",
-      "It has a sign, and that is the problem"
+      "The rain is about Miller Road.",
+      "It has a sign, and that is the problem."
      ]
     },
     {
@@ -278,9 +278,9 @@
      "x": "If she sees the farm with the blue silo, she missed the turn.",
      "w": [
       "",
-      "This is normal. She has not gone wrong",
-      "He mentions only one bridge",
-      "She must turn there"
+      "This is normal. She has not gone wrong.",
+      "He mentions only one bridge.",
+      "She must turn there."
      ]
     }
    ]
@@ -386,10 +386,10 @@
      "e": 9,
      "x": "\"Instead\" means in place of the candles.",
      "w": [
-      "He says no candles, with three kids in a wooden cabin",
-      "The gate is not locked",
+      "He says no candles, with three kids in a wooden cabin.",
+      "The gate is not locked.",
       "",
-      "Nobody says this"
+      "Nobody says this."
      ]
     },
     {
@@ -404,9 +404,9 @@
      "e": 11,
      "x": "The phone at the dock only takes coins.",
      "w": [
-      "The milk is a different thing",
-      "There is a phone at the dock. He does not mention parking",
-      "His sister would help for free",
+      "The milk is a different thing.",
+      "There is a phone at the dock. He does not mention parking.",
+      "His sister would help for free.",
       ""
      ]
     }

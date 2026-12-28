@@ -169,9 +169,9 @@
      "x": "Alicia is tasting cakes.",
      "w": [
       "",
-      "Nobody says this",
-      "Nobody says this",
-      "He lost when they flipped a coin"
+      "Nobody says this.",
+      "Nobody says this.",
+      "He lost when they flipped a coin."
      ]
     },
     {
@@ -186,9 +186,9 @@
      "e": 6,
      "x": "People think they do not want them, but they put them on the wall.",
      "w": [
-      "They are in the eight hours, not the six",
+      "They are in the eight hours, not the six.",
       "\"They don't think they do.\"",
-      "Nobody says this",
+      "Nobody says this.",
       ""
      ]
     },
@@ -204,10 +204,10 @@
      "e": 10,
      "x": "Ask to see one whole wedding, not only the best photos.",
      "w": [
-      "She says anybody can show twenty good ones",
+      "She says anybody can show twenty good ones.",
       "",
-      "That is a different question to ask",
-      "The rainy day shows how good the photographer is"
+      "That is a different question to ask.",
+      "The rainy day shows how good the photographer is."
      ]
     },
     {
@@ -222,10 +222,10 @@
      "e": 14,
      "x": "The best light is from 5:30 to 6:15, and dinner is at 5:30.",
      "w": [
-      "Nobody says this",
-      "She does not complain about three o'clock",
+      "Nobody says this.",
+      "She does not complain about three o'clock.",
       "",
-      "The opposite: the light is golden then"
+      "The opposite: the light is golden then."
      ]
     },
     {
@@ -240,9 +240,9 @@
      "e": 18,
      "x": "\"Round them up\" means bring them together. His sister can do it.",
      "w": [
-      "She needs a list of family groups",
-      "Nobody says this",
-      "His sister teaches gym and has a whistle",
+      "She needs a list of family groups.",
+      "Nobody says this.",
+      "His sister teaches gym and has a whistle.",
       ""
      ]
     },
@@ -258,10 +258,10 @@
      "e": 22,
      "x": "Another couple wants the same day.",
      "w": [
-      "He has not paid a deposit yet",
-      "That is about cancelling later",
+      "He has not paid a deposit yet.",
+      "That is about cancelling later.",
       "",
-      "Nobody says this"
+      "Nobody says this."
      ]
     }
    ]
