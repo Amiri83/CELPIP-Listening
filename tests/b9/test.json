@@ -133,17 +133,17 @@
      "o": [
       "He is moving to Halifax",
       "He has hurt his ankle",
-      "He cannot take part in an event.",
+      "He cannot take part in an event",
       "He has lost one of his clients"
      ],
      "a": 2,
      "e": 1,
-     "x": "به خاطر سفر کاری نمی‌تونه تو مسابقه باشه.",
+     "x": "He has to work, so he can't run the race.",
      "w": [
-      "فقط سفر کاری چند روزه‌ست",
-      "گفت «the ankle's fine»",
+      "It is only a work trip for a few days.",
+      "He says \"the ankle's fine\".",
       "",
-      "برعکس، نمی‌خواد مشتری رو از دست بده"
+      "The opposite: he does not want to lose the client."
      ]
     },
     {
@@ -152,15 +152,15 @@
       "He hoped the date would be changed",
       "He was away on business",
       "He thought that she already knew",
-      "He felt bad about it."
+      "He felt bad about it"
      ],
      "a": 3,
      "e": 5,
-     "x": "«felt sick about it» یعنی عذاب وجدان داشتم، نه مریضی.",
+     "x": "\"Felt sick about it\" means he felt very bad, not ill.",
      "w": [
-      "درخواست کرد یکی دیگه بره، تاریخ نه",
-      "سفر هنوز نشده",
-      "گفته نشد",
+      "He asked if another person could go.",
+      "The trip has not started yet.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -169,35 +169,35 @@
      "o": [
       "He talks too much while running",
       "He started training in February",
-      "He gives her a reason to show up.",
+      "He gives her a reason to show up",
       "He has been slowing her down"
      ],
      "a": 2,
      "e": 8,
-     "x": "چون اون منتظره، صبح بیدار میشه.",
+     "x": "He waits for her, so she gets up.",
      "w": [
-      "درباره Andrea پرسید",
-      "گفت از فوریه جلوتر نمی‌رفتم",
+      "She asks this about Andrea.",
+      "She says she would have stopped in February.",
       "",
-      "این رو خود مرد گفت و زن رد کرد"
+      "The man says this about himself, and she says it is not true."
      ]
     },
     {
      "q": "Why does the woman say \"That's promising\"?",
      "o": [
       "She thinks Andrea is a fast runner",
-      "She expects Andrea to be quiet.",
+      "She expects Andrea to be quiet",
       "She has met Andrea at the library",
       "She would like to borrow some books"
      ],
      "a": 1,
      "e": 11,
-     "x": "شوخی: کتابدارها ساکتن و اون با آدم پرحرف نمی‌تونه بدوه.",
+     "x": "It is a joke: librarians are quiet, and she can't run with a talker.",
      "w": [
-      "سرعت رو مرد قبلاً گفته بود",
+      "He has already told her about the speed.",
       "",
-      "تا حالا ندیدتش",
-      "«librarian» فقط نشونه ساکت بودنه"
+      "She has never met her.",
+      "\"Librarian\" is only a sign of a quiet person."
      ]
     },
     {
@@ -210,11 +210,11 @@
      ],
      "a": 3,
      "e": 13,
-     "x": "منتقلش می‌کنه به مسابقه Victoria تو اکتبر.",
+     "x": "He can move his entry to the race in Victoria in October.",
      "w": [
-      "Andrea خودش ثبت‌نام کرده",
-      "آخر ماه مهلت انتقاله، نه فروش",
-      "گفت پس نمیدن",
+      "Andrea already has her own entry.",
+      "The end of the month is the limit for moving it.",
+      "They will not give the money back.",
       ""
      ]
     }

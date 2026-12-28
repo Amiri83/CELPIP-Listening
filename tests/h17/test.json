@@ -89,55 +89,55 @@
     {
      "q": "Why can't the man find his brother's room?",
      "o": [
-      "It is in the other part of the building.",
+      "It is in the other part of the building",
       "It is on a different floor than he was told",
       "The room number was written incorrectly",
       "His brother has been moved to the basement"
      ],
      "a": 0,
      "e": 4,
-     "x": "ساختمون دو قسمته. طبقه درست، ولی سمت اشتباه.",
+     "x": "There are two buildings. He is on the right floor but on the wrong side.",
      "w": [
       "",
-      "همون طبقه چهاره",
-      "شماره درسته",
-      "زیرزمین رو اشتباهی رفته بود"
+      "It is the right floor.",
+      "The number is correct.",
+      "He went to the basement by mistake."
      ]
     },
     {
      "q": "Why does the woman suggest the sixth floor?",
      "o": [
-      "He is less likely to be held up there.",
+      "He is less likely to be held up there",
       "It has a door that staff can open for him",
       "It is the only floor with a way across",
       "It is closer to his brother's room"
      ],
      "a": 0,
      "e": 8,
-     "x": "طبقه دو از رادیولوژی رد میشه و ممکنه نگهت دارن.",
+     "x": "On two, the X-ray department can stop him.",
      "w": [
       "",
-      "در کارکنان طبقه چهاره",
-      "طبقه دوم هم راه داره",
-      "دو اون‌قدر نزدیکه به نظر میاد، ولی گیر می‌کنی"
+      "That door is on four.",
+      "You can cross on two as well.",
+      "Two sounds closer, but it is slower."
      ]
     },
     {
      "q": "What happened when the man asked for help earlier?",
      "o": [
       "He was told to take the wrong elevator",
-      "He was misunderstood.",
+      "He was misunderstood",
       "He was ignored by a staff member",
       "He was asked to wait in the basement"
      ],
      "a": 1,
      "e": 11,
-     "x": "۴۶ و ۴۲۶ شبیه هم شنیده شدن.",
+     "x": "46 and 426 sound alike.",
      "w": [
-      "آسانسور رو خودش انتخاب کرد",
+      "He chose the elevator himself.",
       "",
-      "جواب داد، ولی اشتباه",
-      "فقط اشتباه رفت اونجا"
+      "The young man answered him, but wrongly.",
+      "He was sent there by mistake."
      ]
     }
    ]
@@ -229,12 +229,12 @@
      ],
      "a": 2,
      "e": 1,
-     "x": "از مغازه و کافه رد شو، نقره‌ای سمت راست.",
+     "x": "Past the gift shop and the café: the silver one, on the right.",
      "w": [
-      "اون تو قسمت شرقیه، مرحله بعد",
-      "اون فقط تا پنج میره",
+      "That one is on the east side, for later.",
+      "That one only goes to five.",
       "",
-      "برای تخته، ولی همه می‌تونن"
+      "It is for beds, but anybody can use it."
      ]
     },
     {
@@ -243,15 +243,15 @@
       "They are usually locked in the evening",
       "They lead to a green floor",
       "They are reserved for people in beds",
-      "They do not open automatically."
+      "They do not open automatically"
      ],
      "a": 3,
      "e": 3,
-     "x": "در اول خودش باز میشه، دومی دکمه می‌خواد.",
+     "x": "The first doors open alone. The second ones need a button.",
      "w": [
-      "گفته نشد",
-      "از سبز به خاکستری میره",
-      "آسانسور مال تخته",
+      "Nobody says this.",
+      "The floor changes from green to grey after them.",
+      "Beds are about the elevator.",
       ""
      ]
     },
@@ -265,12 +265,12 @@
      ],
      "a": 1,
      "e": 5,
-     "x": "با آسانسور سمت چپ، با پله سمت راست.",
+     "x": "With the elevator it is on the left. With the stairs it is on the right.",
      "w": [
-      "درها طبقه ششه",
+      "The two doors are on the sixth floor.",
       "",
-      "این مال وقتیه که از پله بیاد",
-      "میز محل امضاست"
+      "This is right only if he takes the stairs.",
+      "The desk is where he signs."
      ]
     }
    ]
@@ -374,11 +374,11 @@
      ],
      "a": 3,
      "e": 3,
-     "x": "غذا می‌خوره، بعد سه و نیم میره بالا.",
+     "x": "He eats first, and goes up at 3:30.",
      "w": [
-      "فقط برگه پارکینگ مهر می‌خوره",
-      "گفت سوپش رو نخور",
-      "ده دقیقه مونده و توصیه شد صبر کنه",
+      "Only his parking ticket gets a stamp.",
+      "She says not to have the soup.",
+      "There are only ten minutes left, and she says to wait.",
       ""
      ]
     },
@@ -387,17 +387,17 @@
      "o": [
       "He will meet the nurse at the main doors",
       "A doctor from the restaurant will show him",
-      "The woman will take him there.",
+      "The woman will take him there",
       "He will follow her written directions"
      ],
      "a": 2,
      "e": 9,
-     "x": "زن گفت خودم می‌برمت، چون با چرخ کتاب میره همون سمت.",
+     "x": "She will walk him up when she brings the library cart.",
      "w": [
-      "پرستار تو طبقه‌ست",
-      "دکترها فقط اونجا غذا می‌خورن",
+      "The nurse is on his brother's floor.",
+      "The doctors only eat there.",
       "",
-      "چیزی ننوشت"
+      "She does not write anything."
      ]
     }
    ]

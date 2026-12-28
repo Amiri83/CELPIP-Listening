@@ -155,19 +155,19 @@
     {
      "q": "Why does the woman change the man's seat?",
      "o": [
-      "He will be closer to the elevator.",
+      "He will be closer to the elevator",
       "His old seat was already taken",
       "He will be nearer the conductor",
       "His suitcases would not fit"
      ],
      "a": 0,
      "e": 4,
-     "x": "واگن هفت کنار آسانسور می‌ایسته.",
+     "x": "Car seven stops beside the elevator.",
      "w": [
       "",
-      "گفته نشد",
-      "گفته نشد",
-      "گفته نشد"
+      "Nobody says this.",
+      "Nobody says this.",
+      "Nobody says this."
      ]
     },
     {
@@ -180,12 +180,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "صفحه میگه سه، ولی باید چهار، نیمه جلویی.",
+     "x": "The screen says three, but he needs four, the front half.",
      "w": [
-      "یک سکوییه که بهش می‌رسه",
+      "He arrives on platform one.",
       "",
-      "عقب میره Granby",
-      "گفت حرف صفحه رو باور نکن"
+      "The back half goes to Granby.",
+      "She says \"Don't believe it.\""
      ]
     },
     {
@@ -193,17 +193,17 @@
      "o": [
       "That car stops closest to the bridge and elevator",
       "There is extra space for luggage",
-      "That part of the train goes to a different town.",
+      "That part of the train goes to a different town",
       "The train is about to be split"
      ],
      "a": 2,
      "e": 10,
-     "x": "دوچرخه یعنی نیمه عقب، که میره Granby.",
+     "x": "The bicycle means the back half, which goes to Granby.",
      "w": [
-      "گفته نشد",
-      "منطقیه، ولی گفته نشد",
+      "Nobody says this.",
+      "It sounds logical, but nobody says it.",
       "",
-      "تقسیم همیشه هست، دوچرخه نشونه نیمه عقبه"
+      "The train is always split. The bicycle shows which half."
      ]
     },
     {
@@ -216,11 +216,11 @@
      ],
      "a": 3,
      "e": 16,
-     "x": "اگه بدونن کسی قراره عوض کنه، خبر میدن.",
+     "x": "If the conductor knows, they will tell the other train.",
      "w": [
-      "توصیه نکرد",
-      "مأمور خودش بی‌سیم می‌زنه",
-      "گفته نشد",
+      "She does not recommend the bus.",
+      "The conductor calls by radio.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -230,15 +230,15 @@
       "It would cost more than his ticket",
       "It would have to be picked up at Dunmore",
       "It would be sent to Granby",
-      "It would arrive the following day."
+      "It would arrive the following day"
      ],
      "a": 3,
      "e": 18,
-     "x": "با قطار بعدی میره و فردا صبح می‌رسه.",
+     "x": "It goes on the later train and arrives tomorrow.",
      "w": [
-      "دوازده دلار",
-      "Port Ellis تحویل می‌گیره",
-      "گفته نشد",
+      "It costs $12.",
+      "He picks it up at Port Ellis.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -252,12 +252,12 @@
      ],
      "a": 1,
      "e": 20,
-     "x": "کت‌شلوار رو درمیاره و چمدون کتاب‌ها رو تحویل میده.",
+     "x": "He takes out the suit and leaves the books in the suitcase.",
      "w": [
-      "گفت من بودم نمی‌رفتم",
+      "She says she would not take the bus.",
       "",
-      "نظرش عوض شد",
-      "نیمکت برای باز کردن چمدونه"
+      "He changes his mind about this.",
+      "He uses the bench to open his suitcase."
      ]
     }
    ]

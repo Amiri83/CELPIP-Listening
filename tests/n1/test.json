@@ -1,0 +1,202 @@
+{
+ "id": "n1",
+ "task": 4,
+ "hard": 1,
+ "title": "The bridge that sang",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 93.7,
+   "lines": [
+    [
+     0,
+     "Residents of Port Halden are finally getting a good night's sleep, after engineers solved the mystery of the city's singing bridge.",
+     0.4,
+     8.1
+    ],
+    [
+     0,
+     "The humming began in late September, shortly after new railings were installed along the Tamarack footbridge.",
+     8.56,
+     14.87
+    ],
+    [
+     0,
+     "On windy nights, the sound could be heard as far as three kilometres away, and the city received more than four hundred complaints.",
+     15.17,
+     22.36
+    ],
+    [
+     0,
+     "At first, officials blamed a nearby water pumping station, which was shut down for two days in October.",
+     22.78,
+     29.16
+    ],
+    [
+     0,
+     "The noise continued.",
+     29.62,
+     30.92
+    ],
+    [
+     0,
+     "It was a retired music teacher, Lorna Beckett, who pointed engineers in the right direction.",
+     31.25,
+     36.86
+    ],
+    [
+     0,
+     "Beckett recognized the sound as a low B flat, and noticed that it rose slightly whenever the wind picked up.",
+     37.24,
+     43.88
+    ],
+    [
+     0,
+     "She recorded it on eleven different nights, and sent the recordings to city hall.",
+     44.3,
+     48.97
+    ],
+    [
+     0,
+     "City engineer Anil Dutta said the notes convinced his team that the thin metal bars in the railings were acting like the strings of a giant instrument.",
+     49.32,
+     58.45
+    ],
+    [
+     0,
+     "Crews have now attached small rubber strips to every second bar, at a cost of nine thousand dollars.",
+     58.74,
+     64.8
+    ],
+    [
+     0,
+     "Replacing the railings would have cost more than thirty times that amount.",
+     65.1,
+     68.85
+    ],
+    [
+     0,
+     "Dutta said the repair has cut the sound by about ninety percent, although a faint hum may still be heard in a strong storm.",
+     69.23,
+     76.21
+    ],
+    [
+     0,
+     "Not everyone is celebrating.",
+     76.69,
+     78.55
+    ],
+    [
+     0,
+     "A local band had already recorded a song using the bridge as background music, and Beckett herself admits she will miss it.",
+     78.89,
+     86.14
+    ],
+    [
+     0,
+     "The city has invited her to officially reopen the bridge on Sunday, by ringing a bell tuned, of course, to B flat.",
+     86.57,
+     93.33
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The noise began soon after",
+     "o": [
+      "part of the bridge was replaced.",
+      "the city had several storms.",
+      "a pumping station was built nearby.",
+      "a band recorded a song there."
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "New railings were put on the bridge, and then the hum started.",
+     "w": [
+      "",
+      "Wind made it louder, but it did not start it.",
+      "The station was already there. It was only blamed.",
+      "The band used the sound later."
+     ]
+    },
+    {
+     "q": "Shutting down the pumping station",
+     "o": [
+      "reduced the noise for two days.",
+      "led to four hundred complaints.",
+      "made no difference to the sound.",
+      "cost the city nine thousand dollars."
+     ],
+     "a": 2,
+     "e": 4,
+     "x": "The short sentence \"The noise continued\" tells you the first idea was wrong.",
+     "w": [
+      "It was closed for two days, but the noise went on.",
+      "People complained about the hum.",
+      "",
+      "That was the price of the rubber strips."
+     ]
+    },
+    {
+     "q": "Lorna Beckett helped the engineers by",
+     "o": [
+      "repairing the railings herself.",
+      "giving them evidence she had collected.",
+      "playing the same note on a bell.",
+      "writing a song about the bridge."
+     ],
+     "a": 1,
+     "e": 7,
+     "x": "She sent her recordings to city hall. They were the evidence.",
+     "w": [
+      "Crews did the repair.",
+      "",
+      "She will ring a bell on Sunday, after the repair.",
+      "A local band made the song."
+     ]
+    },
+    {
+     "q": "The city decided to use rubber strips because they",
+     "o": [
+      "would remove the sound completely.",
+      "were suggested by a music teacher.",
+      "were much cheaper than new railings.",
+      "could be attached in a single day."
+     ],
+     "a": 2,
+     "e": 10,
+     "x": "New railings would have cost over thirty times more.",
+     "w": [
+      "A faint hum may stay in a strong storm.",
+      "She named the sound, not the solution.",
+      "",
+      "The report does not say how long it took."
+     ]
+    },
+    {
+     "q": "Beckett's feelings about the repair are",
+     "o": [
+      "unknown to the reporter.",
+      "mixed.",
+      "completely positive.",
+      "angry."
+     ],
+     "a": 1,
+     "e": 13,
+     "x": "She helped to stop the noise, but she will miss it.",
+     "w": [
+      "The reporter says she will miss it.",
+      "",
+      "She helped, but she will miss the sound.",
+      "Nobody in the report is angry about the repair."
+     ]
+    }
+   ]
+  }
+ ]
+}

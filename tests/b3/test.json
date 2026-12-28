@@ -150,11 +150,11 @@
      ],
      "a": 3,
      "e": 3,
-     "x": "فکر می‌کرد یکشنبه میاد، ولی عوض شده به شنبه.",
+     "x": "He thought she was coming on Sunday, but she changed it to Saturday.",
      "w": [
-      "ساعت چهار درست گفته شد",
-      "فقط ساعت قطار گفته شد",
-      "گفته نشد",
+      "He is right that it starts at four.",
+      "They only mention the time of the train.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -163,35 +163,35 @@
      "o": [
       "She must catch another train at five",
       "She has never met the man's family",
-      "There is a problem between her and a relative.",
+      "There is a problem between her and a relative",
       "She does not enjoy being around children"
      ],
      "a": 2,
      "e": 6,
-     "x": "Josie بهش یه ماشین فروخته که ظاهراً بد بوده. اولش با هم خوب بودن، بعد خراب شد.",
+     "x": "Josie sold her a car, and it seems it was a bad one. They were friends before that.",
      "w": [
-      "پنج صبح بیدار میشه که به قطار برسه",
-      "گفت «They've met her»",
+      "She gets up at five to make her connection.",
+      "He says they have met her.",
       "",
-      "یک ساعت آرامش می‌خواد، ولی دلیل اصلی این نیست"
+      "She wants an hour of quiet, but that is not the reason."
      ]
     },
     {
      "q": "What do the speakers decide about Saturday?",
      "o": [
-      "The man will go without his wife.",
+      "The man will go without his wife",
       "The whole family will stay at home",
       "The man will go alone, without the children",
       "The woman will go after her mother is settled"
      ],
      "a": 0,
      "e": 10,
-     "x": "مرد با بچه‌ها میره، زن پیش مادرش می‌مونه.",
+     "x": "He goes with the children, and she stays with her mother.",
      "w": [
       "",
-      "مرد پرسید «So we skip it?»، ولی قبول نشد",
-      "گفت بچه‌ها رو هم ببر",
-      "خودش خونه می‌مونه"
+      "He asks \"So we skip it?\" but she says no.",
+      "She tells him to take the children.",
+      "She stays at home."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 1,
      "e": 12,
-     "x": "زن به خاطر زانوش نمی‌تونه، پس مرد مادرش رو می‌بره باغ.",
+     "x": "Her knee hurts, so he takes her mother to the gardens.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "دیدن پسرعمو شنبه‌ست",
-      "زانوش دلیل نرفتن خودشه"
+      "He sees his cousin on Saturday.",
+      "Her knee is why she can't go."
      ]
     },
     {
@@ -218,15 +218,15 @@
       "She always tells the truth",
       "She has been ill recently",
       "She will be offended if they do not bring a cake",
-      "She would come over without being invited."
+      "She would come over without being invited"
      ],
      "a": 3,
      "e": 20,
-     "x": "«turns up» یعنی سر و کله‌ش پیدا بشه. شوخی می‌کنه که از دیدنش مریض میشه.",
+     "x": "\"Turns up\" means arrives without a plan. She jokes that Josie would make her sick.",
      "w": [
-      "«the truth» درباره بهانه بود",
-      "سرماخوردگی بهانه خود زنه",
-      "کیک لیمویی برای Neil هست",
+      "\"The truth\" is about the excuse.",
+      "The cold is the wife's excuse.",
+      "The lemon cake is for Neil's party.",
       ""
      ]
     }

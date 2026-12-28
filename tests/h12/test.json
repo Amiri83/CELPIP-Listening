@@ -89,37 +89,37 @@
     {
      "q": "What is the woman's problem with her class?",
      "o": [
-      "She already knows the material.",
+      "She already knows the material",
       "She finds the lessons too hard",
       "She cannot come on Wednesday nights",
       "She does not get along with the teacher"
      ],
      "a": 0,
      "e": 3,
-     "x": "برعکسه: کلاس براش آسونه. یک سال تو شیلی زندگی کرده.",
+     "x": "\"The other way around\" means the opposite: the class is too easy.",
      "w": [
       "",
-      "گفت «It's the other way around»",
-      "روز مشکلی نداره، سطح داره",
-      "گفت معلم عالیه"
+      "She says \"It's the other way around.\"",
+      "The day is fine. The level is the problem.",
+      "She says the teacher is wonderful."
      ]
     },
     {
      "q": "Why was the woman placed in Level Three?",
      "o": [
-      "She did not complete the test.",
+      "She did not complete the test",
       "She guessed at half of the answers",
       "She had forgotten most of her Spanish",
       "She took the test for the wrong language"
      ],
      "a": 0,
      "e": 5,
-     "x": "صفحه دوم رو ندید و فقط نصف امتحان رو داد.",
+     "x": "She did not see the second page, so she did only half.",
      "w": [
       "",
-      "نصفش رو درست زد چون فقط نصفش رو دید",
-      "برعکس، روان حرف می‌زنه",
-      "گفته نشد"
+      "She got half because she did half. She did not guess.",
+      "She speaks Spanish well.",
+      "Nobody says this."
      ]
     },
     {
@@ -128,15 +128,15 @@
       "It is easier than Level Six",
       "It is taught by the same teacher",
       "It has more conversation",
-      "It will improve her weakest skill."
+      "It will improve her weakest skill"
      ],
      "a": 3,
      "e": 11,
-     "x": "«the one that hurts» یعنی همونی که سخته: نوشتن.",
+     "x": "\"The one that hurts\" is the difficult one: writing.",
      "w": [
-      "مرد گفت Six برای اون راحت‌تره",
-      "گفته نشد",
-      "مکالمه مال Six هست",
+      "He says Six would be easier for her.",
+      "Nobody says this.",
+      "Conversation is in Six.",
       ""
      ]
     }
@@ -235,18 +235,18 @@
      "q": "Why is the Saturday class more expensive?",
      "o": [
       "It began two weeks ago",
-      "Each lesson lasts longer.",
+      "Each lesson lasts longer",
       "It has fewer students",
       "It is at a higher level"
      ],
      "a": 1,
      "e": 2,
-     "x": "سه ساعت به جای دو ساعت.",
+     "x": "Three hours instead of two.",
      "w": [
-      "دیر شروع کردن قیمت رو بالا نمی‌بره",
+      "That is why she would be late, not why it costs more.",
       "",
-      "گفته نشد",
-      "منطقیه، ولی دلیل قیمت ساعت بیشتره"
+      "Nobody says this.",
+      "It is a higher level, but the price is about the longer class."
      ]
     },
     {
@@ -259,11 +259,11 @@
      ],
      "a": 3,
      "e": 5,
-     "x": "لحن سؤالی یعنی اعتراض: ۵۲ دلار برای درس‌هایی که بلد بود.",
+     "x": "Her question shows she is annoyed: $52 for lessons that were too easy.",
      "w": [
-      "مرد همین الان ثبت‌نامش می‌کنه",
-      "این رو راحت قبول کرد",
-      "برای همین دوشنبه رو رد کرد",
+      "He puts her in the class now.",
+      "She accepts this.",
+      "She coaches on Mondays, so she chose Saturday.",
       ""
      ]
     },
@@ -277,12 +277,12 @@
      ],
      "a": 2,
      "e": 12,
-     "x": "اول ثبت‌نام، پول بعداً حل میشه.",
+     "x": "He registers her first, and they fix the money later.",
      "w": [
-      "فقط اگه بعد از جلسه اول میومد",
-      "گفت «I can't change the rule»",
+      "That was only possible after one lesson.",
+      "He says \"I can't change the rule.\"",
       "",
-      "Lucia می‌نویسه"
+      "Lucia writes the letter."
      ]
     }
    ]
@@ -410,12 +410,12 @@
      ],
      "a": 1,
      "e": 2,
-     "x": "«swap» یعنی عوض کردن. هنوز تو پلاستیکه.",
+     "x": "\"Swap\" means exchange. She never opened the book.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "اصلاً بازش نکرده",
-      "اگه توش ننوشته باشه رایگان عوض میشه"
+      "She has not even opened it.",
+      "It is free if she has not written in it."
      ]
     },
     {
@@ -423,17 +423,17 @@
      "o": [
       "The conversation evenings are difficult",
       "The market closes the main street",
-      "The Saturday class is in another building.",
+      "The Saturday class is in another building",
       "The teacher is unfriendly to new students"
      ],
      "a": 2,
      "e": 8,
-     "x": "آخر هفته این ساختمون بسته‌ست. باید بره ساختمون ساعت‌دار، طبقه سوم.",
+     "x": "This building is locked on weekends. She must go to the one with the clock.",
      "w": [
-      "فقط حرف زدنه",
-      "فقط پارکینگ رو گرفته",
+      "She just has to talk.",
+      "The market is only in the parking lot.",
       "",
-      "جوهر سبز رو انتخاب کرده که مهربون‌تر باشه"
+      "He uses green ink because he thinks red is unfriendly."
      ]
     }
    ]

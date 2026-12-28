@@ -186,12 +186,12 @@
      ],
      "a": 0,
      "e": 6,
-     "x": "بخاری زیر میز، نه لپ‌تاپ.",
+     "x": "He means the heater under her desk, not the laptop.",
      "w": [
       "",
-      "این جواب زنه",
-      "صدای بخاری رو توصیف کرد",
-      "گفته نشد"
+      "This is her answer to him.",
+      "He is describing the sound of the heater.",
+      "Nobody says this."
      ]
     },
     {
@@ -200,15 +200,15 @@
       "The heater belongs to the man",
       "Her laptop uses more than a light bulb",
       "The fish tank should be sold",
-      "The man uses a lot of power as well."
+      "The man uses a lot of power as well"
      ],
      "a": 3,
      "e": 11,
-     "x": "آکواریوم با لامپ و پمپ هم برق می‌بره.",
+     "x": "His fish tank has a lamp and a pump, and they use power too.",
      "w": [
-      "مال خودشه",
-      "گفت تقریباً به اندازه یه لامپ",
-      "خودش هم دوستش داره",
+      "The heater is hers.",
+      "She says it uses about the same.",
+      "She likes the fish too.",
       ""
      ]
     },
@@ -222,11 +222,11 @@
      ],
      "a": 3,
      "e": 15,
-     "x": "«call it even» یعنی نصف‌نصف.",
+     "x": "\"Call it even\" means share it 50/50.",
      "w": [
-      "گفته نشد",
-      "پیشنهاد مرد بود. زن گفت شاید ماه بعد",
-      "حدس زن بود",
+      "Nobody says this.",
+      "This was the man's idea. She says maybe next month.",
+      "She guessed this, but he had another idea.",
       ""
      ]
     },
@@ -240,12 +240,12 @@
      ],
      "a": 0,
      "e": 15,
-     "x": "زیرپایی گرم که یک‌دهم برق مصرف می‌کنه.",
+     "x": "A heated mat uses a tenth of the power.",
      "w": [
       "",
-      "مرد این کار رو می‌کنه",
-      "زیرانداز گرم، نه بخاری",
-      "گفته نشد"
+      "The man will get the timer.",
+      "It is a mat, not a heater.",
+      "Nobody says this."
      ]
     },
     {
@@ -253,17 +253,17 @@
      "o": [
       "The bill should have been $90",
       "The bill has already been paid",
-      "The bill is not unusually high.",
+      "The bill is not unusually high",
       "The bill was sent to the wrong address"
      ],
      "a": 2,
      "e": 22,
-     "x": "قبض دو ماهه‌ست، پس عادیه. کل بحث الکی بود!",
+     "x": "The bill is for two months, so $94 a month is normal.",
      "w": [
-      "برای دو ماهه، ماهی ۹۴",
-      "گفته نشد",
+      "It is $94 a month, for two months.",
+      "Nobody says this.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     }
    ]

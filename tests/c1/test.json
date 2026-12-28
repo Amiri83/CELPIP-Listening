@@ -151,17 +151,17 @@
      "o": [
       "The smaller one is already reserved",
       "The yard has a tree in the corner",
-      "The guests plan to do more than eat.",
+      "The guests plan to do more than eat",
       "The smaller one does not hold sixty people"
      ],
      "a": 2,
      "e": 6,
-     "x": "برای رقص جا لازمه.",
+     "x": "They also want to dance, and dancing needs space.",
      "w": [
-      "گفته نشد",
-      "درخت محدودیته، نه دلیل بزرگ‌تر بودن",
+      "Nobody says this.",
+      "The tree is a limit. It is not why she wants a bigger tent.",
       "",
-      "گفت ۲۰ در ۳۰ برای شام شصت نفر کافیه"
+      "The smaller tent holds sixty for dinner."
      ]
     },
     {
@@ -174,11 +174,11 @@
      ],
      "a": 3,
      "e": 8,
-     "x": "بستن طناب به درخت خطرناکه.",
+     "x": "Ropes on a tree are dangerous. If the branch falls, the tent falls.",
      "w": [
-      "گفته نشد",
-      "«Nobody should» درباره اعتماد به هوا بود",
-      "طناب فقط فضا لازم داره",
+      "Nobody says this.",
+      "\"Nobody should\" is about trusting the weather.",
+      "The ropes only need space.",
       ""
      ]
     },
@@ -192,12 +192,12 @@
      ],
      "a": 2,
      "e": 12,
-     "x": "«What you do need» تأکیده: مجوز نه، زنگ به شرکت گاز آره.",
+     "x": "\"What you do need\" is stressed: no permit, but yes, call the gas company.",
      "w": [
-      "کارگرها میخ‌ها رو می‌زنن",
-      "همسایه فقط درباره مجوز چیزی گفته بود",
+      "The crew puts in the stakes.",
+      "His neighbour only talked about a permit.",
       "",
-      "گفت اندازه‌ش زیر حد مجوزه"
+      "She says the tent is just under the size limit."
      ]
     },
     {
@@ -206,15 +206,15 @@
       "He will have to pay for damage to the lines",
       "He will have to unload the truck himself",
       "He will lose only his deposit",
-      "He will pay without getting a tent that day."
+      "He will pay without getting a tent that day"
      ],
      "a": 3,
      "e": 14,
-     "x": "کارگرها برمی‌گردن و پول روز حساب میشه.",
+     "x": "The crew goes home, but he still pays for the day.",
      "w": [
-      "منطقیه، ولی گفته نشد",
-      "گفت کارگرها بار رو خالی نمی‌کنن",
-      "بیعانه مال کنسل کردنه",
+      "It sounds possible, but she does not say it.",
+      "The crew will not unload the truck.",
+      "The deposit is about cancelling.",
       ""
      ]
     },
@@ -222,36 +222,36 @@
      "q": "What does the woman suggest about the walls?",
      "o": [
       "He should pay the sixty dollars now",
-      "He should book them just in case.",
+      "He should book them just in case",
       "He should put them up the night before",
       "He should bring his own"
      ],
      "a": 1,
      "e": 16,
-     "x": "رزرو کنه، اگه بارون نیومد پول نمیده.",
+     "x": "Reserve them, and use them only if it rains.",
      "w": [
-      "فقط اگه نصب کنه پول میده",
+      "He pays only if he uses them.",
       "",
-      "همون روز صبح تصمیم بگیره",
-      "گفته نشد"
+      "She says to decide that morning.",
+      "Nobody says this."
      ]
     },
     {
      "q": "What do we learn about the deposit?",
      "o": [
       "It covers half of the total cost",
-      "It can be applied to a future booking.",
+      "It can be applied to a future booking",
       "It is returned if he cancels early",
       "It must be paid a week before the party"
      ],
      "a": 1,
      "e": 20,
-     "x": "پس داده نمیشه، ولی تا یک سال برای تاریخ دیگه قابل استفاده‌ست.",
+     "x": "It is not returned, but he can use it for another date within the year.",
      "w": [
-      "یک چهارم",
+      "It is a quarter of the total.",
       "",
-      "گفت از دستش میدی",
-      "یک هفته قبل بقیه پول رو میده"
+      "She says you lose the deposit.",
+      "The rest is due a week before."
      ]
     }
    ]

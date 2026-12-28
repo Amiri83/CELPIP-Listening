@@ -89,30 +89,30 @@
      ],
      "a": 3,
      "e": 1,
-     "x": "مهمونی خداحافظی همکاره. «co-worker who is leaving» همون معنی رو میده.",
+     "x": "It is a goodbye party for a colleague.",
      "w": [
-      "۲۶ سال سابقه همکاره، نه عمر کلینیک",
-      "نوه‌ای تو نیوزیلند داره که میره ببینتش",
-      "شوهرش خبر نداره، ولی مهمونی برای اون نیست",
+      "Twenty-six years is how long she has worked there.",
+      "She has a grandson in New Zealand. She is going to visit him.",
+      "Her husband does not know yet, but the party is not for him.",
       ""
      ]
     },
     {
      "q": "Why can't the party be on Friday?",
      "o": [
-      "The guest of honour has other plans.",
+      "The guest of honour has other plans",
       "She is flying to New Zealand that day",
       "The school offers a pasta course then",
       "The clinic stays open late that night"
      ],
      "a": 0,
      "e": 5,
-     "x": "بچه‌هاش جمعه برنامه دارن. هر گزینه غلط دلیل یه روز دیگه‌ست.",
+     "x": "Her children have planned something for Friday.",
      "w": [
       "",
-      "گفت تا دوشنبه تو هواپیماست",
-      "کلاس پاستا پنجشنبه‌هاست",
-      "شبی که دیر می‌بندن چهارشنبه‌ست"
+      "She will be on a plane by Monday.",
+      "The pasta course is on Thursdays.",
+      "The late night at the clinic is Wednesday."
      ]
     },
     {
@@ -125,12 +125,12 @@
      ],
      "a": 2,
      "e": 9,
-     "x": "پنج روز مطرح شد و همه رد شد جز چهارشنبه. «I think it'll have to be» یعنی همون باشه.",
+     "x": "Every other day was rejected. \"I think it'll have to be\" means yes, Wednesday.",
      "w": [
-      "بچه‌های همکارش برنامه دارن",
-      "اول می‌خواست، ولی کلاس پاستاست",
+      "Her children have plans that day.",
+      "She wanted Thursday first, but there is a pasta course.",
       "",
-      "اون موقع مسافره"
+      "She will be on a plane."
      ]
     }
    ]
@@ -236,15 +236,15 @@
       "It is not very popular",
       "It takes longer than the others",
       "It costs more than they have",
-      "It does not suit a social event."
+      "It does not suit a social event"
      ],
      "a": 3,
      "e": 5,
-     "x": "همه ساکت سرشون تو کار خودشونه. «steer you away» یعنی منصرف کردن.",
+     "x": "Everybody goes quiet and looks at their rice. \"Steer you away\" means advise you not to.",
      "w": [
-      "گفت «our most popular one»",
-      "گفت پر جزئیاته، نه طولانی‌تر",
-      "هفتاد دلاره، از همه ارزون‌تر کنار تایلندی",
+      "He says it is the most popular one.",
+      "He says it is fussy. He does not say it is longer.",
+      "It is $70. That is cheaper than the market dinner.",
       ""
      ]
     },
@@ -258,30 +258,30 @@
      ],
      "a": 2,
      "e": 14,
-     "x": "اسمش رو نگفت، گفت «the teams». فقط market dinner تیمی بود.",
+     "x": "She does not say the name. \"The teams\" means the market dinner, because only that one is done in teams.",
      "w": [
-      "کارگاهی که اول مرد فکر کرد برای اون اومده",
-      "همکارش دوست داره، ولی چند نفر تند نمی‌تونن بخورن",
+      "That is the workshop he asked about at the start.",
+      "Her colleague loves it, but some people can't eat spicy food.",
       "",
-      "مرد خودش منصرفش کرد"
+      "The man told her not to choose it."
      ]
     },
     {
      "q": "What does the man point out about the price?",
      "o": [
       "The group has more than enough money",
-      "One guest does not have to pay.",
+      "One guest does not have to pay",
       "The cost is lower for ten people",
       "The woman must pay the difference herself"
      ],
      "a": 1,
      "e": 13,
-     "x": "با ده نفر به بالا یکی مجانیه: ۱۱ × ۸۵ = ۹۳۵.",
+     "x": "One person is free in a group of ten or more: 11 x $85 = $935.",
      "w": [
-      "برای تایلندی کافیه، برای این نه",
+      "It is enough for Thai food, not for this one.",
       "",
-      "ده نفر شرط رایگان شدن یک نفره",
-      "خودش داوطلب شد"
+      "Ten is the number for one free person, not a lower price.",
+      "She offers to pay it herself."
      ]
     }
    ]
@@ -379,30 +379,30 @@
      ],
      "a": 1,
      "e": 4,
-     "x": "بیعانه رو نمیشه عقب انداخت، پس با کارت خودش میده.",
+     "x": "The deposit can't wait, so she pays now with her own card.",
      "w": [
-      "تا یک هفته قبل وقت بود و همین الان هم گفت",
+      "She has until a week before, and she already told him.",
       "",
-      "به خاطر ریسک، از چک منصرف شد",
-      "تا همون شب وقت داره"
+      "A cheque is too slow, so she changes her mind.",
+      "She can decide that night."
      ]
     },
     {
      "q": "Why should the man not call the clinic?",
      "o": [
-      "It could spoil the surprise.",
+      "It could spoil the surprise",
       "The clinic closes before seven",
       "Nobody there answers the phone",
       "The staff are not allowed personal calls"
      ],
      "a": 0,
      "e": 11,
-     "x": "خود همکاری که سورپرایزه تلفن رو جواب میده.",
+     "x": "The guest of honour answers the phone there.",
      "w": [
       "",
-      "هفت ساعت بسته شدنه، ربطی به تماس نداره",
-      "برعکس، خود همکار جواب میده",
-      "همچین چیزی گفته نشد"
+      "Seven is closing time. It is not about the phone.",
+      "The opposite: the guest of honour answers it.",
+      "Nobody says this."
      ]
     }
    ]

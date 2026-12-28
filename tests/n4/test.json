@@ -1,0 +1,208 @@
+{
+ "id": "n4",
+ "task": 4,
+ "hard": 1,
+ "title": "Free buses on hold",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 79.8,
+   "lines": [
+    [
+     0,
+     "Bus riders in the city of Carrow will have to keep paying their fares, at least for now.",
+     0.4,
+     5.22
+    ],
+    [
+     0,
+     "City council voted last night to delay a plan that would have made all buses free, starting in January.",
+     5.67,
+     11.94
+    ],
+    [
+     0,
+     "The vote was seven to four.",
+     12.43,
+     14.1
+    ],
+    [
+     0,
+     "Supporters had argued that free buses would take cars off the road and help families with low incomes.",
+     14.49,
+     20.82
+    ],
+    [
+     0,
+     "A trial on two routes last summer brought a forty percent increase in riders.",
+     21.08,
+     25.52
+    ],
+    [
+     0,
+     "But a report released on Friday showed that most of those new riders had not left their cars at home.",
+     25.95,
+     31.73
+    ],
+    [
+     0,
+     "Instead, they were people who would otherwise have walked or cycled.",
+     32.23,
+     35.64
+    ],
+    [
+     0,
+     "The report also found that buses on the two routes were late nearly twice as often, because of the crowds.",
+     35.91,
+     42.12
+    ],
+    [
+     0,
+     "Councillor Renata Kowal, who first proposed the plan, called the decision disappointing, but said that the numbers could not be ignored.",
+     42.57,
+     50.4
+    ],
+    [
+     0,
+     "She voted for the delay.",
+     50.82,
+     52.37
+    ],
+    [
+     0,
+     "Mayor Jim Ferrant said the city should buy more buses first, and talk about fares afterwards.",
+     52.78,
+     58.34
+    ],
+    [
+     0,
+     "Eleven new buses have been ordered, but they are not expected until the fall.",
+     58.69,
+     63.08
+    ],
+    [
+     0,
+     "In the meantime, council agreed to a smaller step.",
+     63.51,
+     66.41
+    ],
+    [
+     0,
+     "From the first of February, anyone under eighteen will ride free, on every route, seven days a week.",
+     66.86,
+     72.62
+    ],
+    [
+     0,
+     "Until now, that was only for children under twelve.",
+     72.98,
+     75.9
+    ],
+    [
+     0,
+     "Council will look at the larger plan again next November.",
+     76.17,
+     79.41
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Last night, city council decided to",
+     "o": [
+      "postpone making buses free.",
+      "raise the cost of a bus ticket.",
+      "make buses free from January.",
+      "cancel the free bus plan for good."
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "\"Delay\" means postpone, not cancel.",
+     "w": [
+      "",
+      "Fares stay the same.",
+      "That was the old plan.",
+      "The plan is delayed. Council will look at it again."
+     ]
+    },
+    {
+     "q": "The report showed that most new riders on the trial routes",
+     "o": [
+      "were under the age of eighteen.",
+      "used to walk or cycle.",
+      "had low incomes.",
+      "used to drive their cars."
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "They were not drivers, so there were not fewer cars.",
+     "w": [
+      "The age rule is a different part of the story.",
+      "",
+      "That was an argument, not a result.",
+      "Supporters hoped for this, but it did not happen."
+     ]
+    },
+    {
+     "q": "During the trial, the buses were",
+     "o": [
+      "more expensive to ride.",
+      "less reliable.",
+      "used only by children.",
+      "less crowded."
+     ],
+     "a": 1,
+     "e": 7,
+     "x": "They were late more often because of the crowds.",
+     "w": [
+      "They were free.",
+      "",
+      "This is not in the report.",
+      "They were more crowded."
+     ]
+    },
+    {
+     "q": "Councillor Kowal",
+     "o": [
+      "voted against moving ahead with her own idea now.",
+      "refused to believe the report.",
+      "wants to buy fewer buses.",
+      "tried to stop the delay."
+     ],
+     "a": 0,
+     "e": 9,
+     "x": "She proposed the plan, but she voted to delay it.",
+     "w": [
+      "",
+      "She said the numbers could not be ignored.",
+      "The mayor talked about buses, and he wants more.",
+      "She voted for it."
+     ]
+    },
+    {
+     "q": "Starting in February,",
+     "o": [
+      "only children under twelve will ride free.",
+      "eleven new buses will arrive.",
+      "two routes will be free for everyone.",
+      "teenagers will not pay to ride."
+     ],
+     "a": 3,
+     "e": 13,
+     "x": "The age goes from under 12 to under 18.",
+     "w": [
+      "That is the rule until now.",
+      "They are expected in the fall.",
+      "That was the trial last summer.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

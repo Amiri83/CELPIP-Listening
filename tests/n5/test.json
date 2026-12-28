@@ -1,0 +1,208 @@
+{
+ "id": "n5",
+ "task": 4,
+ "hard": 1,
+ "title": "The lost ring",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 86.8,
+   "lines": [
+    [
+     0,
+     "A wedding ring that disappeared in a potato field more than thirty years ago is back on its owner's finger.",
+     0.4,
+     6.93
+    ],
+    [
+     0,
+     "Marjorie Penner lost the ring in the fall of 1992, while helping with the harvest on her family's farm near Dunrobin Lake.",
+     7.43,
+     15.64
+    ],
+    [
+     0,
+     "She and her husband searched for it for days, and even borrowed a metal detector, but found nothing except old nails.",
+     16.09,
+     23.04
+    ],
+    [
+     0,
+     "Eventually, her husband bought her another one.",
+     23.33,
+     26.47
+    ],
+    [
+     0,
+     "The farm was sold in 2010.",
+     26.81,
+     29.73
+    ],
+    [
+     0,
+     "Last month, the new owner's daughter, nine-year-old Ruby Chan, was washing potatoes for dinner when she noticed that one of them had an odd shape.",
+     30.16,
+     38.48
+    ],
+    [
+     0,
+     "The potato had grown right through the ring, and was wearing it like a belt.",
+     38.93,
+     43.56
+    ],
+    [
+     0,
+     "Inside the ring were two sets of initials and a date.",
+     43.83,
+     47.3
+    ],
+    [
+     0,
+     "Ruby's father wanted to post a photograph online, but Ruby had a different idea.",
+     47.68,
+     52.78
+    ],
+    [
+     0,
+     "She took the ring to the oldest person she knew, the owner of the village post office.",
+     53.03,
+     58.26
+    ],
+    [
+     0,
+     "He recognized the initials immediately.",
+     58.53,
+     61.51
+    ],
+    [
+     0,
+     "Penner, who is now eighty-one, lives in a seniors' residence just twelve kilometres away.",
+     61.92,
+     67.45
+    ],
+    [
+     0,
+     "She said she cried when she saw it, partly because the ring no longer fits.",
+     67.91,
+     72.69
+    ],
+    [
+     0,
+     "It now hangs from a chain around her neck, beside the second ring.",
+     73.04,
+     77.14
+    ],
+    [
+     0,
+     "Asked what she would like as a reward, Ruby said that she did not want any money.",
+     77.63,
+     82.7
+    ],
+    [
+     0,
+     "She asked for Penner's recipe for potato soup.",
+     82.96,
+     86.38
+    ]
+   ],
+   "qs": [
+    {
+     "q": "When the ring was lost, the couple",
+     "o": [
+      "decided not to look for it.",
+      "used special equipment to look for it.",
+      "bought a metal detector.",
+      "sold the farm soon after."
+     ],
+     "a": 1,
+     "e": 2,
+     "x": "A metal detector is special equipment. It was borrowed, not bought.",
+     "w": [
+      "They searched for days.",
+      "",
+      "They borrowed one.",
+      "The farm was sold in 2010."
+     ]
+    },
+    {
+     "q": "Ruby found the ring while she was",
+     "o": [
+      "playing with a potato.",
+      "helping with the harvest.",
+      "digging in the field.",
+      "preparing food."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "Washing potatoes is preparing food.",
+     "w": [
+      "She was washing potatoes for dinner.",
+      "Penner was doing that in 1992.",
+      "The potato was already in the kitchen.",
+      ""
+     ]
+    },
+    {
+     "q": "The owner of the ring was found with the help of",
+     "o": [
+      "the date inside the ring.",
+      "a metal detector.",
+      "a photograph on the internet.",
+      "a post office owner."
+     ],
+     "a": 3,
+     "e": 10,
+     "x": "Ruby asked the oldest person she knew.",
+     "w": [
+      "The man knew the initials.",
+      "That was in 1992.",
+      "That was the father's idea. They did not do it.",
+      ""
+     ]
+    },
+    {
+     "q": "Penner does not wear the ring on her finger because",
+     "o": [
+      "she prefers the second ring.",
+      "she is afraid of losing it.",
+      "it is the wrong size now.",
+      "it was damaged by the potato."
+     ],
+     "a": 2,
+     "e": 12,
+     "x": "The first sentence says \"back on its owner's finger\", but later we learn it no longer fits.",
+     "w": [
+      "She wears both on a chain.",
+      "The report does not say this.",
+      "",
+      "The potato grew through it, but it was not damaged."
+     ]
+    },
+    {
+     "q": "As a reward, Ruby",
+     "o": [
+      "asked for cooking instructions.",
+      "received some money.",
+      "was given the second ring.",
+      "had dinner with Penner."
+     ],
+     "a": 0,
+     "e": 15,
+     "x": "A recipe is cooking instructions.",
+     "w": [
+      "",
+      "She did not want money.",
+      "Penner keeps both rings.",
+      "She asked only for a recipe."
+     ]
+    }
+   ]
+  }
+ ]
+}

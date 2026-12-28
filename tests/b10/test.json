@@ -144,30 +144,30 @@
      ],
      "a": 3,
      "e": 0,
-     "x": "هدیه بازنشستگی همکارشون.",
+     "x": "They are choosing a retirement gift.",
      "w": [
-      "گفته نشد",
-      "۳۱۰ دلار جمع شده و کافیه",
-      "درباره جا حرفی نشد",
+      "Nobody says this.",
+      "They have $310, and it is enough.",
+      "They do not talk about the place.",
       ""
      ]
     },
     {
      "q": "Why does the man dislike the idea of a watch?",
      "o": [
-      "It does not suit someone who has stopped working.",
+      "It does not suit someone who has stopped working",
       "The other teachers would not agree to pay for it",
       "It would be too expensive to buy",
       "Mr. Abbott already owns one"
      ],
      "a": 0,
      "e": 4,
-     "x": "«The last thing he needs» یعنی اصلاً لازم نداره، چون بازنشسته میشه.",
+     "x": "\"The last thing he needs\" means he does not need it at all.",
      "w": [
       "",
-      "برعکس، ساعت بیشترین رأی رو داره",
-      "قیمتش مطرح نشد",
-      "گفته نشد"
+      "The opposite: the watch has the most votes.",
+      "They do not talk about the price of a watch.",
+      "Nobody says this."
      ]
     },
     {
@@ -180,12 +180,12 @@
      ],
      "a": 0,
      "e": 6,
-     "x": "تو راه خونه، کل مسیر از پرنده‌ها حرف زده.",
+     "x": "Mr. Abbott talked about birds all the way home.",
      "w": [
       "",
-      "بچه‌ها خبر ندارن",
-      "با هم پرنده می‌بینن، ولی اون نگفت",
-      "فقط ازش شنیده"
+      "The students do not know.",
+      "She watches birds with him, but she did not tell them.",
+      "He only heard about the notebook."
      ]
     },
     {
@@ -193,17 +193,17 @@
      "o": [
       "The book would have no space left",
       "The children cannot keep a secret",
-      "Mr. Abbott wants to keep his hobby private.",
+      "Mr. Abbott wants to keep his hobby private",
       "The children do not know Mr. Abbott very well"
      ],
      "a": 2,
      "e": 10,
-     "x": "خجالت می‌کشه و فکر می‌کنه بچه‌ها می‌خندن.",
+     "x": "He is shy and thinks the kids would laugh.",
      "w": [
-      "گفته نشد",
-      "نگرانی لو رفتن مهمونی نبود",
+      "Nobody says this.",
+      "They are not worried about the party.",
       "",
-      "معلمشونه"
+      "He is their teacher."
      ]
     },
     {
@@ -216,12 +216,12 @@
      ],
      "a": 2,
      "e": 17,
-     "x": "اگه طرفدارهای ساعت بفهمن، باز جلسه و بحث میشه.",
+     "x": "If the people who want a watch find out, there will be another meeting.",
      "w": [
-      "دستگاه کپی شوخی آخره",
-      "والدین کیک رو می‌خرن و مشکلی نیست",
+      "The photocopier is only a joke.",
+      "The parents are making the cake, and that is fine.",
       "",
-      "منطقی به نظر میاد، ولی گفت «the watch people»"
+      "It sounds logical, but she talks about \"the watch people\"."
      ]
     }
    ]

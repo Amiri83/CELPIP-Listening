@@ -150,18 +150,18 @@
      "q": "What do the parents think is the real reason their son wants to quit?",
      "o": [
       "He does not like his teacher",
-      "He is nervous about performing.",
+      "He is nervous about performing",
       "He no longer enjoys music",
       "He would rather play hockey"
      ],
      "a": 1,
      "e": 5,
-     "x": "مشکل اجرا جلوی صد نفره، نه خود پیانو.",
+     "x": "He is afraid to play for a hundred people. He still likes the piano.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "شب‌ها خودش می‌زنه",
-      "هاکی مال بچگی پدره"
+      "He plays at night for himself.",
+      "Hockey is from the father's childhood."
      ]
     },
     {
@@ -174,12 +174,12 @@
      ],
      "a": 1,
      "e": 8,
-     "x": "پدر و مادرش گذاشتن ول کنه و هنوز پشیمونه.",
+     "x": "She was allowed to stop, and she still can't put her face in the water.",
      "w": [
-      "مخالف حذف کامل رسیتاله",
+      "She does not want him to skip everything.",
       "",
-      "پیشنهاد نبود",
-      "برعکس، هنوز می‌ترسه"
+      "She is not suggesting swimming.",
+      "The opposite: she is still afraid."
      ]
     },
     {
@@ -192,12 +192,12 @@
      ],
      "a": 0,
      "e": 11,
-     "x": "دونوازی با دوستش Milo.",
+     "x": "He will play a duet with Milo.",
      "w": [
       "",
-      "برنامه چاپ شده",
-      "گفته نشد",
-      "پیشنهاد اول پدر بود و رد شد"
+      "The program is already printed.",
+      "Nobody says this.",
+      "The father says this first, but she does not agree."
      ]
     },
     {
@@ -206,15 +206,15 @@
       "She prefers an empty chair to a duet",
       "She has already refused the idea",
       "She is upset about a late payment",
-      "She is not as strict as she seems."
+      "She is not as strict as she seems"
      ],
      "a": 3,
      "e": 15,
-     "x": "فقط ظاهرش ترسناکه.",
+     "x": "\"She only looks frightening\" means she is not really strict.",
      "w": [
-      "برعکس",
-      "هنوز نپرسیدن",
-      "این نگرانی مادره",
+      "The opposite: she would rather have a duet.",
+      "They have not asked her yet.",
+      "The mother is worried about this.",
       ""
      ]
     },
@@ -223,17 +223,17 @@
      "o": [
       "He knows Mrs. Hobart better",
       "He is a better cook than the father",
-      "His opinion will influence their son.",
+      "His opinion will influence their son",
       "His mother must give permission"
      ],
      "a": 2,
      "e": 18,
-     "x": "اگه Milo خوشش بیاد، Eli هم قبول می‌کنه.",
+     "x": "If Milo likes the idea, Eli will like it too.",
      "w": [
-      "گفته نشد",
-      "پنکیک رو پدر درست می‌کنه",
+      "Nobody says this.",
+      "The father makes the pancakes.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     }
    ]

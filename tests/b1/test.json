@@ -132,12 +132,12 @@
      ],
      "a": 2,
      "e": 0,
-     "x": "نقشه جدید نشستنه و میز مرد عوض شده.",
+     "x": "The new seating plan moves the man's desk.",
      "w": [
-      "آشپزخونه فقط محل میز جدیده",
-      "مشتری‌ها هنوز شکایتی نکردن، نگرانی آینده‌ست",
+      "The kitchen is only where his new desk is.",
+      "His clients have not complained. He is worried about later.",
       "",
-      "جمعه مهلت نهایی شدن نقشه‌ست"
+      "On Friday the plan becomes final."
      ]
     },
     {
@@ -150,12 +150,12 @@
      ],
      "a": 0,
      "e": 8,
-     "x": "«lead with» یعنی با این شروع کن: تماس تلفنی و سروصدا.",
+     "x": "\"Lead with\" means start with. He should talk about phone calls and noise.",
      "w": [
       "",
-      "گفت مدیر نیستم، نه اینکه می‌خوام بشم",
-      "گفت Elaine نمی‌خواد چیزی درباره پنجره بشنوه",
-      "نه ایمیل درباره پنجره اومده، نه دلیل خوب"
+      "He says he is not a manager, not that he wants to be one.",
+      "Elaine does not want to hear about windows.",
+      "There were nine emails about windows. That is not a good reason."
      ]
     },
     {
@@ -168,30 +168,30 @@
      ],
      "a": 0,
      "e": 11,
-     "x": "«You know what it is?» یعنی اصل موضوع اینه: با ایمیل خبردار شدن.",
+     "x": "\"You know what it is?\" introduces the real problem: he found out by email.",
      "w": [
       "",
-      "اون اتاق تازه پیشنهاد شد",
-      "خودش گفت «I don't really mind the kitchen»",
-      "ناراحته، ولی گفت اصل موضوع چیز دیگه‌ایه"
+      "She has only just told him about that room.",
+      "He says \"I don't really mind the kitchen.\"",
+      "He is not happy about it, but he says something else is worse."
      ]
     },
     {
      "q": "What does the woman imply about the muffins?",
      "o": [
       "They were made in the office kitchen",
-      "They were a kind of apology.",
+      "They were a kind of apology",
       "They were meant for the managers",
       "They were left over from a meeting"
      ],
      "a": 1,
      "e": 12,
-     "x": "Elaine عذاب وجدان داشت، برای همین مافین پخش می‌کرد.",
+     "x": "Elaine felt bad, so she gave people muffins.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "به همه می‌داد",
-      "گفته نشد"
+      "She gave them to everybody.",
+      "Nobody says this."
      ]
     },
     {
@@ -200,15 +200,15 @@
       "He knows she wants the same room",
       "He has decided not to speak to Elaine",
       "He thinks she talks too much",
-      "He would not be able to stay serious."
+      "He would not be able to stay serious"
      ],
      "a": 3,
      "e": 17,
-     "x": "می‌ترسه خنده‌ش بگیره، پس تنها میره.",
+     "x": "He thinks he would laugh, so he goes alone.",
      "w": [
-      "اون میز کنار یخچال رو می‌خواد",
-      "بعد از ناهار باهاش حرف می‌زنه",
-      "همچین چیزی نگفت",
+      "She wants the desk near the fridge.",
+      "He will talk to her after lunch.",
+      "He does not say this.",
       ""
      ]
     }

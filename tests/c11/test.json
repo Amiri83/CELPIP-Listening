@@ -133,35 +133,35 @@
      "o": [
       "It has a door to the harbour",
       "It is the closest to the office",
-      "It becomes too crowded later.",
+      "It becomes too crowded later",
       "It closes at noon"
      ],
      "a": 2,
      "e": 2,
-     "x": "ظهر جای سوزن انداختن نیست.",
+     "x": "By noon it is too crowded to move.",
      "w": [
-      "درسته، ولی دلیل اول رفتن نیست",
-      "دو تا کوچه‌ست، ولی دلیلش این نبود",
+      "This is true, but it is not why she should go first.",
+      "It is close, but that is not the reason.",
       "",
-      "ظهر شلوغ میشه، بسته نمیشه"
+      "At noon it is crowded, not closed."
      ]
     },
     {
      "q": "What does the man say about using a phone for directions?",
      "o": [
-      "It would send her the wrong way.",
+      "It would send her the wrong way",
       "It is easier than using a map",
       "It does not work near the bank",
       "It would lead her to the fountain"
      ],
      "a": 0,
      "e": 4,
-     "x": "گوشی میگه راست، ولی باید چپ بره.",
+     "x": "The phone thinks you can walk through the bank. She must go left.",
      "w": [
       "",
-      "برعکس",
-      "تلفن کار می‌کنه، فقط مسیر اشتباه میده",
-      "مسیر خودش به فواره می‌رسه"
+      "The opposite: he draws it on a map.",
+      "The phone works, but the route is wrong.",
+      "His own route goes to the fountain."
      ]
     },
     {
@@ -174,11 +174,11 @@
      ],
      "a": 3,
      "e": 6,
-     "x": "از ته بازار، کنار ماهی‌فروش‌ها.",
+     "x": "The door is at the other end, by the fish stalls.",
      "w": [
-      "گفت از راهی که اومدی برنگرد",
-      "پله‌ها پایین میرن",
-      "از همون‌جا میاد تو",
+      "He says not to go back that way.",
+      "The stairs go down.",
+      "That is where she comes in.",
       ""
      ]
     },
@@ -187,17 +187,17 @@
      "o": [
       "She would need to pay more",
       "She would have to climb back up",
-      "She could end up on an island.",
+      "She could end up on an island",
       "She could miss the last bus"
      ],
      "a": 2,
      "e": 8,
-     "x": "اسکله اول مال جزیره‌هاست، باید سومی بره.",
+     "x": "The first dock is for the islands. She needs the third.",
      "w": [
-      "گفته نشد",
-      "پله ربطی نداره",
+      "Nobody says this.",
+      "The stairs are not about the ferry.",
       "",
-      "اتوبوس تا ده هست"
+      "The bus runs until ten."
      ]
     },
     {
@@ -210,12 +210,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "از راست، کنار ساحل، یک ربع.",
+     "x": "She goes around to the right, along the beach.",
      "w": [
-      "حصار هست، باید دورش بزنه",
+      "There is a fence, and she must go around it.",
       "",
-      "اتوبوس برای برگشته",
-      "دوازده نفر ظرفیت داخل فانوسه"
+      "The bus is for going back.",
+      "Twelve people can go up at a time."
      ]
     },
     {
@@ -228,12 +228,12 @@
      ],
      "a": 0,
      "e": 16,
-     "x": "فانوس دریایی جدا و فقط نقد.",
+     "x": "The lighthouse is $5 more, and only cash.",
      "w": [
       "",
-      "کل روز معتبره",
-      "شاملش هست",
-      "شاملش هست"
+      "The card is good for the whole day.",
+      "It is included.",
+      "It is included."
      ]
     }
    ]

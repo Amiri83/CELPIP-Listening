@@ -85,35 +85,35 @@
      "o": [
       "Her students have damaged one of the displays",
       "The date of her visit was changed",
-      "Part of her planned visit is not available.",
+      "Part of her planned visit is not available",
       "She wants to bring more students"
      ],
      "a": 2,
      "e": 1,
-     "x": "افلاک‌نما، دلیل اصلی بازدید، بسته‌ست.",
+     "x": "The planetarium is the main reason for the visit, and it is closed.",
      "w": [
-      "پروژکتور خودش خراب شده",
-      "تاریخ همون چهارشنبه‌ست",
+      "The projector failed by itself.",
+      "It is still Wednesday.",
       "",
-      "همون ۲۸ نفر"
+      "She still has twenty-eight."
      ]
     },
     {
      "q": "What does the man suggest about the repair?",
      "o": [
-      "It may take longer than expected.",
+      "It may take longer than expected",
       "It has been cancelled",
       "It will be finished by Wednesday",
       "It was completed last week"
      ],
      "a": 0,
      "e": 6,
-     "x": "قبلاً هم قول دادن و نشد، پس به این تاریخ هم اعتمادی نیست.",
+     "x": "They promised last week too, so she can't be sure.",
      "w": [
       "",
-      "منتظر قطعه از آلمانن",
-      "گفتن آخر ماه",
-      "قرار بود، ولی نشد"
+      "They are waiting for a part from Germany.",
+      "They say the end of the month.",
+      "It was promised, but it did not happen."
      ]
     },
     {
@@ -122,15 +122,15 @@
       "The museum would charge her a fee",
       "The parents have to work in May",
       "The students will have finished the topic",
-      "She would lose money on transportation."
+      "She would lose money on transportation"
      ],
      "a": 3,
      "e": 9,
-     "x": "اتوبوس رزرو شده و ۲۰۰ دلارش برنمی‌گرده.",
+     "x": "The bus is booked, and she would lose $200.",
      "w": [
-      "گفت هزینه‌ای نداره",
-      "والدین فقط پول جمع کردن",
-      "گفته نشد",
+      "He says there is no charge.",
+      "The parents only raised the money.",
+      "Nobody says this.",
       ""
      ]
     }
@@ -228,19 +228,19 @@
     {
      "q": "What is an advantage of the Star Lab, according to the man?",
      "o": [
-      "Children enjoy it more.",
+      "Children enjoy it more",
       "It can be used outdoors",
       "It holds a whole class at once",
       "It has a better projector"
      ],
      "a": 0,
      "e": 0,
-     "x": "چون رو زمین دراز می‌کشن.",
+     "x": "The kids like it more, because they can lie on the floor.",
      "w": [
       "",
-      "راکت تو حیاطه",
-      "حداکثر پانزده نفر",
-      "گفت «It isn't as grand»"
+      "The rockets are outside.",
+      "It holds fifteen at the most.",
+      "He says it is not as grand."
      ]
     },
     {
@@ -249,15 +249,15 @@
       "The class is large enough for a discount",
       "The school has already paid six dollars each",
       "The parents will help to run it",
-      "The museum wants to make up for the problem."
+      "The museum wants to make up for the problem"
      ],
      "a": 3,
      "e": 4,
-     "x": "به خاطر دردسری که پیش اومده.",
+     "x": "It is free \"because of the trouble\".",
      "w": [
-      "گفته نشد",
-      "قیمت عادیشه",
-      "دو کارمند اداره‌ش می‌کنن",
+      "Nobody says this.",
+      "$6 is the normal price.",
+      "Two people from the museum run it.",
       ""
      ]
     },
@@ -271,12 +271,12 @@
      ],
      "a": 2,
      "e": 13,
-     "x": "می‌خواد Theo دکمه پرتاب رو بزنه.",
+     "x": "She wants Theo to press the button.",
      "w": [
-      "خواست دکمه رو بزنه، نه نگه داره",
-      "ورودی پهن داره",
+      "She wants him to press the button, not keep a rocket.",
+      "There is a wide flap for the wheelchair.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     }
    ]
@@ -362,18 +362,18 @@
      "q": "What does the teacher do to avoid the gift shop?",
      "o": [
       "She buys each of them a gift there",
-      "She tells the students something untrue.",
+      "She tells the students something untrue",
       "She keeps them on the bus until three",
       "She lets them in a few at a time"
      ],
      "a": 1,
      "e": 5,
-     "x": "بهشون میگه مغازه بسته‌ست، که راست نیست.",
+     "x": "She tells them it is closed, and this is not true.",
      "w": [
-      "مداد رو خودش تو اتوبوس میده",
+      "She gives them pencils on the bus.",
       "",
-      "سه فقط ساعت دیر شدنه",
-      "گفته نشد"
+      "Three is only how late they would be.",
+      "Nobody says this."
      ]
     },
     {
@@ -386,12 +386,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "پس گرفتن پول یا تبدیل به بلیت: باید از والدین بپرسه.",
+     "x": "A refund or new tickets: she must ask the parents.",
      "w": [
-      "زمان تعمیر معلوم نیست",
+      "Nobody knows when the repair will end.",
       "",
-      "برای هر بچه یکی",
-      "خالی بودنش قطعیه"
+      "One for each child.",
+      "The Blue Room is free."
      ]
     }
    ]

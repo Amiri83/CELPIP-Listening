@@ -92,15 +92,15 @@
       "It is under a different name",
       "It is for the wrong time",
       "It was cancelled two weeks ago",
-      "It is for a smaller vehicle."
+      "It is for a smaller vehicle"
      ],
      "a": 3,
      "e": 2,
-     "x": "بیست فوتی خواسته بود، پانزده فوتی ثبت شده.",
+     "x": "She asked for a 20-foot truck, but the booking says 15.",
      "w": [
-      "اسمش پیدا شد: Kowalski",
-      "ساعت رو خودش عوض کرد و درست ثبت شده",
-      "دو هفته پیش تلفنی رزرو کرد",
+      "He finds her name: Kowalski.",
+      "She changed the time herself, and it is correct.",
+      "She made the booking two weeks ago.",
       ""
      ]
     },
@@ -114,30 +114,30 @@
      ],
      "a": 2,
      "e": 6,
-     "x": "موقع عوض کردن ساعت، رزرو جدید با اندازه اشتباه ثبت شده.",
+     "x": "When she called to change the time, somebody made a new booking with the wrong size.",
      "w": [
-      "امروز فقط اشتباه معلوم شد",
-      "کامیون پانزده دقیقه پیش رفت، ولی اشتباه قبل‌تر بود",
+      "This morning they only found the mistake.",
+      "The last 20-foot truck left 15 minutes ago, but the mistake was earlier.",
       "",
-      "اون بار طرف درست راهنماییش کرد"
+      "That man gave her good advice."
      ]
     },
     {
      "q": "Why is the delay costing the woman money?",
      "o": [
-      "She has to pay people who are waiting.",
+      "She has to pay people who are waiting",
       "She must pay the new owners after four",
       "She has to rent the truck by the hour",
       "She has hired someone to wash the floors"
      ],
      "a": 0,
      "e": 9,
-     "x": "کارگرها چه کار کنن چه نکنن ساعتی پول می‌گیرن.",
+     "x": "The movers are paid by the hour, even when they wait.",
      "w": [
       "",
-      "چهار وقت تحویل کلیده، جریمه‌ای گفته نشد",
-      "کامیون روزانه‌ست، کارگرها ساعتی‌ان",
-      "خودش قول داده تمیز کنه"
+      "Four is when the new owners get the keys.",
+      "The truck is for the day. The movers are by the hour.",
+      "She promised to wash the floors herself."
      ]
     }
    ]
@@ -243,15 +243,15 @@
       "The road to Squamish is too winding",
       "The movers refuse to drive it",
       "The truck needs a special licence",
-      "The distance makes two trips impractical."
+      "The distance makes two trips impractical"
      ],
      "a": 3,
      "e": 2,
-     "x": "دو بار رفت و برگشت، هر راه یک ساعت: تا نصف شب طول می‌کشه.",
+     "x": "One hour each way, twice: she would drive until midnight.",
      "w": [
-      "جاده پیچ‌درپیچ ایراد کامیون بزرگ بود",
-      "درباره کارگرها همچین چیزی گفته نشد",
-      "گفت هیچ گواهی خاصی لازم نیست",
+      "The winding road is a problem for the big truck.",
+      "Nobody says this about the movers.",
+      "He says no special licence is needed.",
       ""
      ]
     },
@@ -265,12 +265,12 @@
      ],
      "a": 2,
      "e": 5,
-     "x": "«My stomach's turning» یعنی از اضطراب حالم بد میشه.",
+     "x": "\"My stomach's turning\" means she feels sick with worry.",
      "w": [
-      "«kiss you» از خوشحالی کمک بود، نه رانندگی",
-      "ناراحتی از کسی نداشت",
+      "She is happy about his help, not about driving.",
+      "Nobody insulted her.",
       "",
-      "هیچ وقت بزرگ‌تر از استیشن نرونده"
+      "She has never driven anything bigger than a station wagon."
      ]
     },
     {
@@ -283,12 +283,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "کامیون رو میاره دم خونه و همونجا گواهی‌نامه رو چک می‌کنه.",
+     "x": "He offers to drive the truck to her house and check the licence there.",
      "w": [
-      "بررسی کرد، ولی یک ساعت وقت می‌برد",
+      "He checked, but it would take an hour.",
       "",
-      "تا خونه‌ش میاره، بعد کارگر می‌رونه",
-      "همون قیمت اعلام‌شده، نه کمتر"
+      "He brings it to her house. The mover drives it to Squamish.",
+      "She pays what she was quoted, not less."
      ]
     }
    ]
@@ -380,18 +380,18 @@
      "q": "What does the man say about fuel?",
      "o": [
       "She has to return the truck full",
-      "She only needs to replace what is used.",
+      "She only needs to replace what is used",
       "She will be charged for half a tank",
       "She should put in regular gas"
      ],
      "a": 1,
      "e": 2,
-     "x": "همون‌قدر که تحویل گرفته، یعنی حدود نصف.",
+     "x": "She must return it with the same amount, about half.",
      "w": [
-      "گفت پر کردنش «a gift to us»، یعنی لازم نیست",
+      "He says filling it is \"a gift to us\", so it is not necessary.",
       "",
-      "نصف باک مقدار تحویله، نه هزینه",
-      "دیزل، نه بنزین معمولی"
+      "Half a tank is the level now, not a charge.",
+      "It takes diesel, not regular gas."
      ]
     },
     {
@@ -404,12 +404,12 @@
      ],
      "a": 0,
      "e": 8,
-     "x": "شب نگهش داره و فردا تا ده تحویل بده.",
+     "x": "She can keep it overnight and return it by ten.",
      "w": [
       "",
-      "برنامه اول بود، عوض شد",
-      "گفت این کار رو نکن",
-      "نود هزینه تحویل در شهر دیگه بود و بخشیده شد"
+      "That was the first plan, but it changed.",
+      "He tells her not to do this.",
+      "Ninety dollars is for leaving it in another town, and he does not charge it."
      ]
     }
    ]

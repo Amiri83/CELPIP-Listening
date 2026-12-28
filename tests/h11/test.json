@@ -114,12 +114,12 @@
      ],
      "a": 2,
      "e": 1,
-     "x": "رنگ می‌خواد که لکه رو قبل از اومدن مهمون‌ها بپوشونه.",
+     "x": "He wants to paint over the stain before Saturday.",
      "w": [
-      "فن رو خودش نصب کرده، شکایتی نداره",
-      "«dinner plate» فقط اندازه لکه رو میگه",
+      "He put in the fan himself. He is not complaining.",
+      "\"Dinner plate\" describes the size of the stain.",
       "",
-      "قبلاً یکی رفته بالا و سقف سالم بوده"
+      "Someone checked the roof, and it was fine."
      ]
     },
     {
@@ -128,34 +128,34 @@
       "He did a beautiful job on the roof",
       "He caused the stain on the ceiling",
       "He should come back when it rains",
-      "His visit was a waste of money."
+      "His visit was a waste of money"
      ],
      "a": 3,
      "e": 3,
-     "x": "با کنایه میگه ۸۰ دلار گرفت که بگه سقفت خیلی هم خوبه.",
+     "x": "He is sarcastic: he paid $80 to hear that nothing was wrong.",
      "w": [
-      "«beautiful shape» وضع سقفه، کاری انجام نداد",
-      "لکه از قبل بود",
-      "گفته نشد",
+      "The roof is in good shape, but the roofer did no work.",
+      "The stain was there before.",
+      "Nobody says this.",
       ""
      ]
     },
     {
      "q": "What is the real cause of the problem?",
      "o": [
-      "Moist air is trapped above the room.",
+      "Moist air is trapped above the room",
       "The pipes in the attic are leaking",
       "The weather has been colder than usual",
       "Rain is getting in through the attic"
      ],
      "a": 0,
      "e": 14,
-     "x": "بخار حموم به جای بیرون میره زیر شیروونی و آب میشه.",
+     "x": "Steam goes into the cold attic, turns to water, and drips down.",
      "w": [
       "",
-      "گفت «You haven't got a leak»",
-      "«weather» شوخیه، یعنی بخار تو اتاقک",
-      "ده روزه بارون نیومده و باز خیس بوده"
+      "She says \"You haven't got a leak.\"",
+      "\"Weather\" is her joke about the steam.",
+      "It has not rained for ten days, and it is still wet."
      ]
     }
    ]
@@ -259,30 +259,30 @@
      ],
      "a": 0,
      "e": 3,
-     "x": "از دیوار کناری، با درپوشی که پرنده نیاد تو.",
+     "x": "Most people go through the side wall.",
      "w": [
       "",
-      "از بالای فن به بیرون میره",
-      "نمی‌خواد سقف سالم رو سوراخ کنه",
-      "گفت حلقه نکن، صاف باشه"
+      "The hose starts at the top of the fan and goes outside.",
+      "He does not want a hole in a good roof.",
+      "She says to keep it straight."
      ]
     },
     {
      "q": "Why does the woman recommend the more expensive hose?",
      "o": [
       "It is longer than the cheaper one",
-      "It will keep the problem from returning.",
+      "It will keep the problem from returning",
       "It comes with a cover for the birds",
       "It is easier to bend around corners"
      ],
      "a": 1,
      "e": 5,
-     "x": "شلنگ ساده باعث میشه بخار دوباره آب بشه و برگردی همین‌جا.",
+     "x": "With the plain hose, the steam turns to water again.",
      "w": [
-      "سه متر، تفاوت طول مطرح نشد",
+      "Length is not the difference.",
       "",
-      "درپوش جداست",
-      "گفت صاف بمونه"
+      "The cover is a separate item.",
+      "She says to keep it straight."
      ]
     },
     {
@@ -290,17 +290,17 @@
      "o": [
       "It costs $22 to buy",
       "It is dangerous for beginners",
-      "It is not worth owning one.",
+      "It is not worth owning one",
       "It will take a whole day to use"
      ],
      "a": 2,
      "e": 13,
-     "x": "یک بار لازم میشه، بعد فقط جا می‌گیره.",
+     "x": "He will use it once, so he should rent it.",
      "w": [
-      "۲۲ دلار کرایه نصف روزه",
-      "گفت از پسش برمیای",
+      "$22 is the price to rent it.",
+      "She thinks he can do it.",
       "",
-      "نصف روز کرایه‌ست"
+      "He needs it for half a day."
      ]
     }
    ]
@@ -398,18 +398,18 @@
      "q": "Why shouldn't the man paint the ceiling right away?",
      "o": [
       "The work would take six days",
-      "The surface is still damp.",
+      "The surface is still damp",
       "The right paint is not in stock",
       "The paint would smell during the party"
      ],
      "a": 1,
      "e": 1,
-     "x": "آب زیر رنگ حبس میشه و باد می‌کنه.",
+     "x": "The ceiling must dry first, or the paint will bubble.",
      "w": [
-      "شش لایه گفت، نه شش روز",
+      "She says \"six coats\", not six days.",
       "",
-      "رنگ هست، قوطی آبی",
-      "گفته نشد"
+      "The paint is in the store.",
+      "Nobody says this."
      ]
     },
     {
@@ -422,11 +422,11 @@
      ],
      "a": 3,
      "e": 11,
-     "x": "شلنگ و درپوش رو می‌خره و مته رو کرایه می‌کنه. رنگ بمونه برای بعد.",
+     "x": "He buys the hose and cover and rents the drill. The paint can wait for the sale.",
      "w": [
-      "شلنگ و درپوش رو الان لازم داره",
-      "رنگ آبی از اول ماه حراج میشه",
-      "مته کرایه‌ایه، باربیکیو شوخی",
+      "He needs the hose and cover now.",
+      "She tells him to leave the paint until the first.",
+      "The drill is a rental, and the barbecue is a joke.",
       ""
      ]
     }

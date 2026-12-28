@@ -102,36 +102,36 @@
      "q": "Why did the woman get on the wrong bus?",
      "o": [
       "She got on at the back of the bus",
-      "She did not notice a small difference.",
+      "She did not notice a small difference",
       "She was told that the route had changed",
       "She was given the wrong number"
      ],
      "a": 1,
      "e": 4,
-     "x": "۹ و ۹A شبیه همن و حرف A رو ندید.",
+     "x": "The 9 and the 9A look the same, and she did not see the letter.",
      "w": [
-      "«from the back» یعنی از پشت شبیه همن",
+      "\"From the back\" is about how the buses look.",
       "",
-      "تازه الان از راننده فهمید",
-      "راننده گفت «She wasn't wrong»"
+      "She learns this only now.",
+      "The driver says \"She wasn't wrong.\""
      ]
     },
     {
      "q": "Why does the woman not want to walk from Fourteenth?",
      "o": [
-      "It would be hard on her body.",
+      "It would be hard on her body",
       "It would make her late",
       "It would be easy to get lost",
       "It would take her uphill"
      ],
      "a": 0,
      "e": 8,
-     "x": "لگنش درد می‌کنه و شیب تنده.",
+     "x": "She has a bad hip, and the hill is steep.",
      "w": [
       "",
-      "راننده گفت وقت هست",
-      "گفته نشد",
-      "سرازیریه، نه سربالایی"
+      "He says she has enough time.",
+      "Nobody says this.",
+      "It is downhill, not uphill."
      ]
     },
     {
@@ -144,11 +144,11 @@
      ],
      "a": 3,
      "e": 11,
-     "x": "Baker پیاده میشه و میره اون طرف خیابون، با اینکه برعکس به نظر میاد.",
+     "x": "She gets off at Baker and crosses the road, although it looks like the wrong way.",
      "w": [
-      "باید از خیابون رد بشه",
-      "اونجا اتوبوس به سمت کالج می‌پیچه",
-      "گفت نه این، نه بعدی، بعدیش",
+      "She must cross the road.",
+      "There the bus turns toward the college.",
+      "He says not this one, not the next one, but the one after.",
       ""
      ]
     }
@@ -253,12 +253,12 @@
      ],
      "a": 0,
      "e": 1,
-     "x": "«I tell a lie» یعنی اشتباه گفتم. یه ایستگاه بسته شده، پس چهار.",
+     "x": "\"I tell a lie\" means \"I made a mistake\". One stop is closed, so it is four.",
      "w": [
       "",
-      "سه مال اتوبوس اوله تا Baker",
-      "گفته نشد",
-      "اول گفت پنج، بعد تصحیح کرد"
+      "Three is for the first bus.",
+      "Nobody says this.",
+      "He says five first, and then corrects it."
      ]
     },
     {
@@ -271,11 +271,11 @@
      ],
      "a": 3,
      "e": 1,
-     "x": "برج رو دید زنگ بزنه، ایستگاه بعدیش پیاده بشه.",
+     "x": "At the tower she rings the bell, and she gets off at the next stop.",
      "w": [
-      "پل قبل از برجه",
-      "اونجا فقط زنگ رو بزنه",
-      "اون ایستگاه بسته شده",
+      "The bridge comes before the tower.",
+      "There she only rings the bell.",
+      "That stop is closed.",
       ""
      ]
     },
@@ -289,12 +289,12 @@
      ],
      "a": 1,
      "e": 7,
-     "x": "از چپ، کنار پارکینگ، تا در شیشه‌ای.",
+     "x": "She goes around to the left, past the parking lot, to the glass door.",
      "w": [
-      "گفت اونجا نرو، فقط دفتره",
+      "He says not to go in there. It is only offices.",
       "",
-      "پرستار همسر راننده‌ست",
-      "راست به رختشوی‌خونه میره"
+      "The nurse is the driver's wife.",
+      "On the right there is only the laundry."
      ]
     }
    ]
@@ -405,17 +405,17 @@
      "o": [
       "It must be bought again for the next bus",
       "It has already run out",
-      "It will not be good for the return trip.",
+      "It will not be good for the return trip",
       "It is good for ninety minutes from now"
      ],
      "a": 2,
      "e": 5,
-     "x": "از یک تا دو و نیم معتبره، پس برگشت بلیت نو می‌خواد.",
+     "x": "Her ticket is good from 1:00 to 2:30, so she needs a new one to go back.",
      "w": [
-      "برای رفتن کافیه",
-      "تا ۲:۳۰ وقت داره",
+      "It is good for the second bus.",
+      "She has until 2:30.",
       "",
-      "از ساعت یک حساب میشه، نه از الان"
+      "It counts from one o'clock, not from now."
      ]
     },
     {
@@ -423,17 +423,17 @@
      "o": [
       "She has to take the plain number nine",
       "She has to walk to the station",
-      "She can go without changing direction.",
+      "She can go without changing direction",
       "She will be driven by her daughter"
      ],
      "a": 2,
      "e": 7,
-     "x": "برگشت با ۹A که پشت کلینیک می‌ایسته و مستقیم میره ایستگاه.",
+     "x": "The 9A stops behind the clinic and goes straight to the station.",
      "w": [
-      "برگشت با ۹A هست",
-      "اتوبوس مستقیم میره ایستگاه",
+      "Going home, she takes the 9A.",
+      "The bus takes her there.",
       "",
-      "دخترش سر کار گیر کرده"
+      "Her daughter is stuck at work."
      ]
     }
    ]

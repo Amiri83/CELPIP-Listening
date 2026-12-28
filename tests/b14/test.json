@@ -139,35 +139,35 @@
      "o": [
       "A volunteer cannot lift heavy things",
       "A volunteer has stopped coming",
-      "A volunteer is working too slowly.",
+      "A volunteer is working too slowly",
       "A volunteer is not reading the labels"
      ],
      "a": 2,
      "e": 2,
-     "x": "«Nothing. That's the problem» یعنی کار جلو نمیره.",
+     "x": "Anthony reads every label, so the shelves are empty.",
      "w": [
-      "تنها کسیه که می‌تونه",
-      "می‌ترسه بره، ولی هنوز هست",
+      "He is the only one who can.",
+      "He is afraid Anthony might leave, but he is still there.",
       "",
-      "برعکس، همه رو می‌خونه"
+      "The opposite: he reads all of them."
      ]
     },
     {
      "q": "Why does the woman feel responsible?",
      "o": [
       "She brought in some bad tuna",
-      "Her instructions were too strict.",
+      "Her instructions were too strict",
       "She asked him to serve forty families",
       "She forgot to train the volunteer"
      ],
      "a": 1,
      "e": 5,
-     "x": "جوری گفت که اون همه قوطی‌ها رو چک می‌کنه.",
+     "x": "She told him to check the dates, and she sounded very serious.",
      "w": [
-      "«that thing with the tuna» یه اتفاق قبلیه",
+      "There was a problem with tuna before.",
       "",
-      "خانواده‌ها منتظر بودن",
-      "آموزش داد، زیادی جدی"
+      "The families were waiting for food.",
+      "She did tell him what to do, but too seriously."
      ]
     },
     {
@@ -180,30 +180,30 @@
      ],
      "a": 3,
      "e": 9,
-     "x": "حسابدار بوده، پس دفترها رو بده به اون.",
+     "x": "He was an accountant, so he could do the books.",
      "w": [
-      "یکشنبه وقت حساب‌کتاب خود مرده",
-      "یازده دلار اختلاف حسابه",
-      "گفت می‌تونه هر دو رو انجام بده",
+      "On Sundays the man does the books himself.",
+      "Eleven dollars is the mistake in the books.",
+      "She says he could do both.",
       ""
      ]
     },
     {
      "q": "What do we learn about Anthony?",
      "o": [
-      "He lost his wife not long ago.",
+      "He lost his wife not long ago",
       "He knits as a hobby",
       "He was fired after forty years",
       "He often talks about his family"
      ],
      "a": 0,
      "e": 15,
-     "x": "زمستون پارسال زنش فوت کرده.",
+     "x": "His wife died last winter.",
      "w": [
       "",
-      "دستکش‌ها رو زنش بافته",
-      "چهل سال سابقه، اخراج گفته نشد",
-      "گفت درباره‌ش حرف نمی‌زنه"
+      "His wife knitted the mittens.",
+      "He worked there for forty years. Nobody says he was fired.",
+      "She says he does not talk about it."
      ]
     },
     {
@@ -216,12 +216,12 @@
      ],
      "a": 1,
      "e": 18,
-     "x": "بعد از شیفت با هم قهوه می‌خورن و پیشنهاد رو میده.",
+     "x": "He will take him for a coffee after the shift.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "از فشار آوردن پشیمون شد",
-      "می‌خواد بسپره به Anthony"
+      "He feels bad about watching the clock.",
+      "He wants to give this job to Anthony."
      ]
     }
    ]

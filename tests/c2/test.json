@@ -143,19 +143,19 @@
     {
      "q": "What does the man say about the green light?",
      "o": [
-      "It comes on before the machine is ready.",
+      "It comes on before the machine is ready",
       "It goes off after twenty-five minutes",
       "It means the machine can be used",
       "It shows that there is a problem"
      ],
      "a": 0,
      "e": 2,
-     "x": "چراغ بعد ده دقیقه سبز میشه، ولی فلز هنوز سرده. باید ۲۵ دقیقه صبر کرد.",
+     "x": "\"That light is a liar.\" It is green after ten minutes, but the metal is still cold.",
      "w": [
       "",
-      "۲۵ دقیقه زمان لازم برای گرم شدنه",
-      "ظاهرش همینه، ولی گفت «that light is a liar»",
-      "چراغ خطا نیست"
+      "25 minutes is the time to wait.",
+      "This is what it seems to mean, but it is not true.",
+      "It is not a warning light."
      ]
     },
     {
@@ -168,11 +168,11 @@
      ],
      "a": 3,
      "e": 8,
-     "x": "باید خودت حساب کنی: ۱۵ ثانیه کمتر از ۲۵ تاست، یعنی سریع، پس ریزتر.",
+     "x": "You must work it out: 15 seconds is less than 25, so it is too fast. Go finer.",
      "w": [
-      "ربطی به سرعت پر شدن نداره",
-      "این برای وقتیه که خیلی کند پر میشه",
-      "بارون فقط روی درشتی قهوه اثر داره",
+      "This has nothing to do with the speed.",
+      "This is for coffee that is too slow.",
+      "Rain only changes the setting.",
       ""
      ]
     },
@@ -186,12 +186,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "آبی برای بخار، سفید برای پیشخون.",
+     "x": "Blue is for steam, and white is for the counter.",
      "w": [
-      "فقط لوله بخار رو تمیز می‌کنه",
+      "It is only for the steam pipe.",
       "",
-      "گفته نشد",
-      "پارچه سفید مال پیشخونه"
+      "Nobody says this.",
+      "The white cloth is for the counter."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 0,
      "e": 12,
-     "x": "«it's the after» یعنی اون یکی که بعدشه. همون باعث تعمیر ۸۰۰ دلاری شد.",
+     "x": "\"It's the after\" means the second time: blow out steam after the milk.",
      "w": [
       "",
-      "گفت، ولی مهم‌ترین نکته نبود",
-      "هر دو لازمه، ولی تأکیدش روی «after» بود",
-      "مال بعد از تنظیم آسیابه"
+      "He says it, but it is not the main point.",
+      "Both are necessary, but he stresses \"after\".",
+      "That is after you change the grinder."
      ]
     },
     {
@@ -222,11 +222,11 @@
      ],
      "a": 3,
      "e": 14,
-     "x": "پودر آخر شب فقط کار سرشیفته.",
+     "x": "Only a shift leader uses the powder.",
      "w": [
-      "باید خودش یاد بگیره",
-      "برعکس، باید بچشه",
-      "گفته نشد",
+      "She must learn to do this.",
+      "The opposite: she must taste it.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -235,17 +235,17 @@
      "o": [
       "She has broken a machine before",
       "She did badly in the interview",
-      "She rarely drinks coffee.",
+      "She rarely drinks coffee",
       "She has written notes about the job"
      ],
      "a": 2,
      "e": 17,
-     "x": "اهل چاییه، پس قهوه نمی‌خوره.",
+     "x": "\"I'm more of a tea person\": she does not really drink coffee.",
      "w": [
-      "تعمیر مارس مال قبل از اونه",
-      "فقط پرسید باید می‌گفتم؟",
+      "The $800 repair was before her time.",
+      "She only asks if she should have said it.",
       "",
-      "گفت می‌خوام کارت درست کنم"
+      "She says she will make a card."
      ]
     }
    ]

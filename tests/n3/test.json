@@ -1,0 +1,196 @@
+{
+ "id": "n3",
+ "task": 4,
+ "hard": 1,
+ "title": "The moose in the pool",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 86.3,
+   "lines": [
+    [
+     0,
+     "Firefighters in the town of Greyling had an unusual call on Monday morning, when a young moose was found standing in the shallow end of the community swimming pool.",
+     0.4,
+     10.0
+    ],
+    [
+     0,
+     "The outdoor pool had been closed since Labour Day, but it had not yet been emptied for the winter.",
+     10.49,
+     15.84
+    ],
+    [
+     0,
+     "Pool manager Denise Arsenault spotted the animal at about six fifteen, when she arrived to read the water meter.",
+     16.12,
+     23.05
+    ],
+    [
+     0,
+     "She said that at first, she thought somebody had thrown a couch into the water.",
+     23.51,
+     27.78
+    ],
+    [
+     0,
+     "Wildlife officers believe the moose came down from the hills in search of food, broke through a wooden fence, and slipped on the wet tiles.",
+     28.13,
+     36.67
+    ],
+    [
+     0,
+     "Because the sides of the pool are steep, it had no way to climb out.",
+     37.15,
+     41.05
+    ],
+    [
+     0,
+     "Officer Marc Tessier said that putting the animal to sleep was considered, but that it might have drowned.",
+     41.38,
+     47.25
+    ],
+    [
+     0,
+     "Instead, the crew lowered the water and built a ramp out of gym mats and picnic tables.",
+     47.62,
+     53.19
+    ],
+    [
+     0,
+     "Then, everybody backed away and waited.",
+     53.48,
+     55.91
+    ],
+    [
+     0,
+     "It took nearly three hours, but at ten past ten, the moose walked calmly up the ramp, stopped to eat a flower bed, and returned to the forest.",
+     56.17,
+     65.37
+    ],
+    [
+     0,
+     "It did not appear to be hurt.",
+     65.79,
+     67.37
+    ],
+    [
+     0,
+     "The pool was slightly damaged, and the town expects repairs to cost about four thousand dollars.",
+     67.81,
+     73.76
+    ],
+    [
+     0,
+     "Arsenault said that the work will be finished long before the pool reopens in May.",
+     74.16,
+     78.75
+    ],
+    [
+     0,
+     "In the meantime, she has ordered a stronger fence, and a sign that says, No Diving, No Running, and No Moose.",
+     79.07,
+     85.92
+    ]
+   ],
+   "qs": [
+    {
+     "q": "When the manager first saw the moose, she",
+     "o": [
+      "was reading the water meter.",
+      "tried to scare it away.",
+      "called the firefighters at once.",
+      "mistook it for something else."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "She thought it was a couch.",
+     "w": [
+      "She arrived to read it. She saw the moose first.",
+      "Nobody tried to scare it.",
+      "The call was made, but the report describes her first thought.",
+      ""
+     ]
+    },
+    {
+     "q": "The moose could not leave the pool because of",
+     "o": [
+      "the wooden fence.",
+      "the depth of the water.",
+      "the shape of the pool.",
+      "a broken leg."
+     ],
+     "a": 2,
+     "e": 5,
+     "x": "The sides were too steep to climb.",
+     "w": [
+      "It had already broken the fence.",
+      "It stood in the shallow end.",
+      "",
+      "It was not hurt."
+     ]
+    },
+    {
+     "q": "The officers did not put the moose to sleep because",
+     "o": [
+      "they did not have the equipment.",
+      "it was already calm.",
+      "it was too young.",
+      "it could have died in the water."
+     ],
+     "a": 3,
+     "e": 6,
+     "x": "A sleeping animal could go under the water.",
+     "w": [
+      "The report does not say this.",
+      "It walked out calmly later.",
+      "It was young, but this was not the reason.",
+      ""
+     ]
+    },
+    {
+     "q": "The moose finally got out by",
+     "o": [
+      "walking up something the crew had made.",
+      "being lifted by firefighters.",
+      "swimming to the shallow end.",
+      "climbing over some picnic tables."
+     ],
+     "a": 0,
+     "e": 9,
+     "x": "The crew built a ramp from mats and tables.",
+     "w": [
+      "",
+      "Everyone backed away.",
+      "It was in the shallow end from the start.",
+      "The tables were part of the ramp."
+     ]
+    },
+    {
+     "q": "The pool will",
+     "o": [
+      "open later than usual.",
+      "be repaired before it opens again.",
+      "be emptied and closed for good.",
+      "get a new set of tiles."
+     ],
+     "a": 1,
+     "e": 12,
+     "x": "Repairs will be done well before May.",
+     "w": [
+      "The work will be done long before May.",
+      "",
+      "It opens in May.",
+      "The report says only \"repairs\" and a stronger fence."
+     ]
+    }
+   ]
+  }
+ ]
+}

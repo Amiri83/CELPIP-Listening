@@ -1,0 +1,202 @@
+{
+ "id": "n20",
+ "task": 4,
+ "hard": 1,
+ "title": "Whales change the ferry",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 82.8,
+   "lines": [
+    [
+     0,
+     "Ferry passengers between Tolmie Point and Salter Island should expect a longer trip this summer, and the reason is a family of whales.",
+     0.4,
+     9.13
+    ],
+    [
+     0,
+     "Starting on the first of June, ferries will slow down to eleven knots along a six-kilometre stretch of the route.",
+     9.45,
+     16.15
+    ],
+    [
+     0,
+     "The change will add about fourteen minutes to each crossing.",
+     16.43,
+     19.71
+    ],
+    [
+     0,
+     "Researchers have been following a group of nine killer whales, which usually pass through the area in a day or two.",
+     20.04,
+     26.91
+    ],
+    [
+     0,
+     "This year, they have stayed for almost seven weeks.",
+     27.25,
+     29.75
+    ],
+    [
+     0,
+     "Marine biologist Ingrid Solheim said that the whales have found a rich supply of salmon, and that one of them is raising a calf, the first to be born in the group in six years.",
+     30.05,
+     41.23
+    ],
+    [
+     0,
+     "Whales hunt by listening, she explained, and the noise of a fast ship can make it impossible for them to find food.",
+     41.57,
+     48.78
+    ],
+    [
+     0,
+     "At eleven knots, a ferry is about half as loud.",
+     49.09,
+     51.74
+    ],
+    [
+     0,
+     "The ferry company first suggested moving the route to the east, but captains warned that the water there is too shallow at low tide.",
+     52.12,
+     60.24
+    ],
+    [
+     0,
+     "To make up for the lost time, the first ferry of the day will leave at six ten, instead of six thirty.",
+     60.53,
+     66.78
+    ],
+    [
+     0,
+     "The last one will not change.",
+     67.23,
+     68.7
+    ],
+    [
+     0,
+     "Some commuters are unhappy, but tour operators are not.",
+     68.98,
+     72.33
+    ],
+    [
+     0,
+     "Bookings have doubled since the news came out.",
+     72.72,
+     74.98
+    ],
+    [
+     0,
+     "Solheim has a message for them, too.",
+     75.27,
+     77.21
+    ],
+    [
+     0,
+     "Boats of any size must stay four hundred metres away, and she will be watching.",
+     77.71,
+     82.53
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The ferries will be slower in order to",
+     "o": [
+      "reduce the noise underwater.",
+      "let passengers see the whales.",
+      "save fuel during the summer.",
+      "avoid hitting the calf."
+     ],
+     "a": 0,
+     "e": 7,
+     "x": "Whales hunt by listening.",
+     "w": [
+      "",
+      "Tour boats do that.",
+      "This is not in the report.",
+      "It sounds logical, but the reason is noise."
+     ]
+    },
+    {
+     "q": "This year, the whales",
+     "o": [
+      "have stayed much longer than usual.",
+      "have had nine calves.",
+      "have come earlier than usual.",
+      "have left after a day or two."
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "Normally they stay a day or two.",
+     "w": [
+      "",
+      "There are nine whales and one calf.",
+      "The report talks about how long, not when.",
+      "That is what they usually do."
+     ]
+    },
+    {
+     "q": "The birth of the calf is important because",
+     "o": [
+      "it happened close to the ferry.",
+      "it brought salmon to the area.",
+      "it was filmed by researchers.",
+      "it is the first in several years."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "No calf was born for six years.",
+     "w": [
+      "This is not in the report.",
+      "Salmon brought the whales.",
+      "This is not in the report.",
+      ""
+     ]
+    },
+    {
+     "q": "The ferry route was not moved because",
+     "o": [
+      "the trip would be too long.",
+      "the captains wanted to see the whales.",
+      "the water is not deep enough in the east.",
+      "the whales also swim in the east."
+     ],
+     "a": 2,
+     "e": 8,
+     "x": "\"Shallow\" is the opposite of deep.",
+     "w": [
+      "The slower speed adds time, not the route.",
+      "They warned about shallow water.",
+      "",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "From June 1st, the first ferry of the day will",
+     "o": [
+      "leave at six thirty.",
+      "be cancelled.",
+      "leave twenty minutes earlier.",
+      "leave fourteen minutes later."
+     ],
+     "a": 2,
+     "e": 9,
+     "x": "6:30 becomes 6:10.",
+     "w": [
+      "That is the time now.",
+      "It leaves earlier.",
+      "",
+      "Fourteen minutes is the extra travel time."
+     ]
+    }
+   ]
+  }
+ ]
+}

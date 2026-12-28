@@ -156,18 +156,18 @@
      "q": "Why does the man recommend digital printing?",
      "o": [
       "The recipes are not typed",
-      "The number of copies is small.",
+      "The number of copies is small",
       "The big press is broken",
       "The book needs to be in colour"
      ],
      "a": 1,
      "e": 4,
-     "x": "چهل نسخه کمتر از دویسته.",
+     "x": "Forty copies is less than two hundred.",
      "w": [
-      "ربطی نداره",
+      "This does not matter.",
       "",
-      "فقط به‌صرفه نیست",
-      "رنگیه، ولی دلیل نیست"
+      "The big press works. It is just not worth it.",
+      "It is in colour, but that is not the reason."
      ]
     },
     {
@@ -180,12 +180,12 @@
      ],
      "a": 1,
      "e": 8,
-     "x": "اول گفت تایپ نکن، بعد کاملش کرد: اسکن کارت و متن تایپی زیرش.",
+     "x": "He says not to type them, and then he adds: put the typed words underneath.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "گفته نشد",
-      "گفت «Don't type those»، بعد هر دو رو خواست"
+      "Nobody says this.",
+      "He wants both, not only the typed text."
      ]
     },
     {
@@ -194,15 +194,15 @@
       "They take too long to arrive",
       "They cannot be opened",
       "They look bad on a screen",
-      "They do not print well."
+      "They do not print well"
      ],
      "a": 3,
      "e": 10,
-     "x": "فشرده میشن و چاپشون خراب میشه.",
+     "x": "A chat makes the picture smaller, so it looks bad on paper.",
      "w": [
-      "گفته نشد",
-      "رو صفحه خوبن",
-      "برعکس: «it looks fine on the screen»",
+      "Nobody says this.",
+      "They look fine on the screen.",
+      "The opposite: \"it looks fine on the screen\".",
       ""
      ]
     },
@@ -211,35 +211,35 @@
      "o": [
       "It takes less time to print",
       "It was used by her grandmother",
-      "It is more practical while cooking.",
+      "It is more practical while cooking",
       "It looks better on a shelf"
      ],
      "a": 2,
      "e": 12,
-     "x": "باز می‌مونه و موقع آشپزی راحته.",
+     "x": "It lies flat, so it is easier to use in the kitchen.",
      "w": [
-      "گفته نشد",
-      "مادربزرگ دفترش رو زیر آرد می‌ذاشت",
+      "Nobody says this.",
+      "Her grandmother kept hers under the flour.",
       "",
-      "خودش گفت قشنگی اون رو نداره"
+      "She says it would not look as nice."
      ]
     },
     {
      "q": "Why is November 10th important?",
      "o": [
-      "The man will be busy with other work after it.",
+      "The man will be busy with other work after it",
       "The family will meet on that day",
       "The books will be delivered to her on that day",
       "The price goes up after it"
      ],
      "a": 0,
      "e": 18,
-     "x": "بعدش شب و روز تقویم چاپ می‌کنه.",
+     "x": "After that he prints calendars day and night.",
      "w": [
       "",
-      "کریسمس جمع میشن",
-      "مهلت تحویل فایل‌هاست",
-      "گفته نشد"
+      "They get the book at Christmas.",
+      "It is when he needs everything from her.",
+      "Nobody says this."
      ]
     },
     {
@@ -252,12 +252,12 @@
      ],
      "a": 0,
      "e": 20,
-     "x": "قاشق غذاخوری به جای چای‌خوری چاپ شده بود.",
+     "x": "A tablespoon was printed instead of a teaspoon.",
      "w": [
       "",
-      "شوخی: هنوز درباره اون عروسی حرف می‌زنن",
-      "گفته نشد",
-      "هنوز چاپ می‌کنه"
+      "They talk about that wedding because of the salt.",
+      "Nobody says this.",
+      "He still prints them."
      ]
     }
    ]

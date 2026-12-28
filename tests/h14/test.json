@@ -114,18 +114,18 @@
      "q": "Why can't the woman's group use Room B?",
      "o": [
       "Their group is too large for it",
-      "Their reservation has ended.",
+      "Their reservation has ended",
       "They arrived too late",
       "They have not paid for the last ten weeks"
      ],
      "a": 1,
      "e": 4,
-     "x": "«ran out» یعنی تموم شد. ده هفته بود، نه دوازده.",
+     "x": "\"Ran out\" means finished. It was ten weeks, not twelve.",
      "w": [
-      "نوزده نفره گروه دیگه‌ست، اینا چهار نفرن",
+      "The brass band has nineteen people. They are four.",
       "",
-      "سر وقت اومدن",
-      "برای ده هفته پول دادن و تموم شد"
+      "They came on time.",
+      "They paid for ten weeks, and the ten weeks are over."
      ]
     },
     {
@@ -138,12 +138,12 @@
      ],
      "a": 1,
      "e": 7,
-     "x": "Simon، نوازنده بیس، قرار بود زنگ بزنه و نزد.",
+     "x": "Simon had to call back, and he did not.",
      "w": [
-      "مرد فقط گزارش داد",
+      "He only reports what happened.",
       "",
-      "مرد فقط شناختش",
-      "اونا درست رزرو کردن"
+      "He only recognizes the drummer.",
+      "They booked and paid correctly."
      ]
     },
     {
@@ -151,17 +151,17 @@
      "o": [
       "She would prefer to use the hallway",
       "She thinks it is too cold to play in",
-      "She is willing to put up with it.",
+      "She is willing to put up with it",
       "She is worried that it is damp"
      ],
      "a": 2,
      "e": 15,
-     "x": "با شوخی میگه مشکلی نیست.",
+     "x": "She jokes, but she accepts the cold room.",
      "w": [
-      "راهرو برای نشون دادن ناچاری بود",
-      "سرده، ولی قبولش کرد",
+      "The hallway shows how much they need a place.",
+      "It is cold, but she says it is fine.",
       "",
-      "پرسید، جواب این بود که خشکه"
+      "She asks, and he says it is dry."
      ]
     }
    ]
@@ -259,11 +259,11 @@
      ],
      "a": 3,
      "e": 3,
-     "x": "ویولن‌سل مال کالجه و اگه ترک بخوره باید پولش رو بده.",
+     "x": "The cello belongs to the college. If it cracks, she must pay.",
      "w": [
-      "منطقیه، ولی گفته نشد",
-      "آمپلی‌فایر موضوع فیوز بود",
-      "گفت، ولی بدترش ویولن‌سله",
+      "This sounds logical, but nobody says it.",
+      "The amp is about the fuse.",
+      "She mentions it, but the cello is worse.",
       ""
      ]
     },
@@ -277,11 +277,11 @@
      ],
      "a": 3,
      "e": 6,
-     "x": "تا یازده می‌تونن بمونن و سخت نمی‌گیره.",
+     "x": "They can stay until eleven, and he will not watch the time.",
      "w": [
-      "پنجاه دلار می‌گیره",
-      "اصطلاحه: به ساعتم نگاه نمی‌کنم",
-      "هنوز سرده",
+      "They pay $50.",
+      "\"Looking at my watch\" is only an expression.",
+      "The room is still cold.",
       ""
      ]
     },
@@ -295,12 +295,12 @@
      ],
      "a": 0,
      "e": 8,
-     "x": "پنجاه برای کل شب.",
+     "x": "Fifty for the whole night.",
      "w": [
       "",
-      "ساعتی اتاق B",
-      "سه ساعت اتاق D میشد نود، ولی تخفیف داد",
-      "ساعتی اتاق D در حالت عادی"
+      "Room B costs this for one hour.",
+      "Three hours of D would be $90, but he asks for less.",
+      "Room D normally costs this for one hour."
      ]
     }
    ]
@@ -409,19 +409,19 @@
     {
      "q": "Why do they not choose Thursday?",
      "o": [
-      "One of the members has to work.",
+      "One of the members has to work",
       "The man will be at a birthday party",
       "The room is used by the brass band",
       "Simon has to look after his children"
      ],
      "a": 0,
      "e": 3,
-     "x": "خواننده‌شون پنجشنبه‌ها درس میده.",
+     "x": "Their singer teaches a night class.",
      "w": [
       "",
-      "تولد یکشنبه چهاردهمه",
-      "گروه برنجی سه‌شنبه‌هاست",
-      "مال یکشنبه‌ست، و قبول کردن"
+      "The birthday is on Sunday the fourteenth.",
+      "The band has Tuesdays.",
+      "His children are on Sundays, and he can bring them."
      ]
     },
     {
@@ -429,17 +429,17 @@
      "o": [
       "Her group used the room for twelve weeks",
       "Her group paid too much for Room B",
-      "Her group missed out on a free session.",
+      "Her group missed out on a free session",
       "Her group was given the wrong receipt"
      ],
      "a": 2,
      "e": 12,
-     "x": "بالای ده هفته، آخری مجانیه. اگه Simon زنگ زده بود، گرفته بودن.",
+     "x": "Over ten weeks, the last one is free. They missed it because nobody called.",
      "w": [
-      "ده هفته بود",
-      "قیمت درست بود",
+      "They had ten weeks, not twelve.",
+      "The price was right.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     }
    ]

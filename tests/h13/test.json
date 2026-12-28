@@ -97,35 +97,35 @@
      "o": [
       "He expects to leave in two minutes",
       "The woman asked him to keep it running",
-      "He is afraid it will not start again.",
+      "He is afraid it will not start again",
       "His wife is cold in the car"
      ],
      "a": 2,
      "e": 3,
-     "x": "«didn't dare» یعنی جرئت نکردم. می‌ترسه دیگه روشن نشه.",
+     "x": "\"I didn't dare\" means he was too afraid to do it.",
      "w": [
-      "دو دقیقه زمان تسته",
-      "گفت «Smart»، ولی خودش تصمیم گرفته بود",
+      "Two minutes is the time for the test.",
+      "She says it was smart, but it was his own decision.",
       "",
-      "زنش تو ماشینه، ولی دلیلش این نیست"
+      "She is in the car, but that is not the reason."
      ]
     },
     {
      "q": "What does the woman think is the likely reason for the problem?",
      "o": [
       "His son left a light on",
-      "The car is not driven enough.",
+      "The car is not driven enough",
       "The battery was faulty when he bought it",
       "The neighbour used the cables incorrectly"
      ],
      "a": 1,
      "e": 7,
-     "x": "«That'll do it» یعنی همین باعثش شده: ماشین کل هفته پارکه.",
+     "x": "\"That'll do it\" means this is the cause: the car sits all week.",
      "w": [
-      "چک کرده، چیزی روشن نبوده",
+      "He checked, and nothing was left on.",
       "",
-      "حدس خود مرد بود، زن گفت «Could be neither»",
-      "با کابل راحت روشن شد"
+      "That is the man's guess.",
+      "The car started easily with the cables."
      ]
     },
     {
@@ -134,15 +134,15 @@
       "It would solve the problem for good",
       "It is no longer covered by the warranty",
       "It should be done every two years",
-      "It may not be necessary."
+      "It may not be necessary"
      ],
      "a": 3,
      "e": 10,
-     "x": "اول تست، شاید فقط شارژش کم باشه.",
+     "x": "If the battery is only low, he does not need a new one.",
      "w": [
-      "برعکس، شش ماه دیگه برمی‌گرده",
-      "سه سال گارانتی داره",
-      "دو سال سن باتریه",
+      "He would be back with the same problem.",
+      "The warranty is for three years.",
+      "Two years is the age of his battery.",
       ""
      ]
     }
@@ -240,19 +240,19 @@
     {
      "q": "What does the test show?",
      "o": [
-      "The battery only needs to be charged.",
+      "The battery only needs to be charged",
       "The battery is covered by the warranty",
       "The battery will last six more months",
       "The battery is too small for the car"
      ],
      "a": 0,
      "e": 0,
-     "x": "«run down» یعنی شارژش خالی شده، خراب نیست.",
+     "x": "\"Run down\" means empty. The battery is not broken.",
      "w": [
       "",
-      "گارانتی فقط اگه خراب باشه",
-      "گفته نشد",
-      "گفته نشد"
+      "The warranty is only for a bad battery.",
+      "She does not say this.",
+      "Nobody says this."
      ]
     },
     {
@@ -260,35 +260,35 @@
      "o": [
       "He would only use it on a boat",
       "He thinks it could start a fire at night",
-      "He has nowhere suitable to plug it in.",
+      "He has nowhere suitable to plug it in",
       "He prefers the cheaper one"
      ],
      "a": 2,
      "e": 7,
-     "x": "پارکینگش سایبونه و پریز نداره، سیم هم تو بارون نمیشه.",
+     "x": "He has a carport with no outlet, and a cord can't stay out in the rain.",
      "w": [
-      "قایق مثال بود",
-      "پرسید، ولی زن خیالش رو راحت کرد",
+      "Boats are only an example.",
+      "He asks, but she says it shuts itself off.",
       "",
-      "مشکل قیمت نبود"
+      "The price is not the problem."
      ]
     },
     {
      "q": "What does the man imply when he says \"The car would\"?",
      "o": [
       "He thinks his car is too old for the trip",
-      "He does not enjoy visiting his mother-in-law.",
+      "He does not enjoy visiting his mother-in-law",
       "He agrees that the drive is a good idea",
       "He would prefer to go to Abbotsford by bus"
      ],
      "a": 1,
      "e": 13,
-     "x": "تأکید روی car یعنی ماشین خوشش میاد، ولی خودم نه.",
+     "x": "He puts the stress on \"car\": the car would like it, but he would not.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "ظاهرش موافقته، ولی تأکید روی «car» کنایه‌ست",
-      "گفته نشد"
+      "It sounds like yes, but the stress shows he is not happy about it.",
+      "Nobody says this."
      ]
     }
    ]
@@ -397,19 +397,19 @@
     {
      "q": "Why does the woman suggest the booster pack?",
      "o": [
-      "He may have trouble leaving his appointment.",
+      "He may have trouble leaving his appointment",
       "It charges the battery faster than driving",
       "He cannot find his cables",
       "It would let him skip the highway for good"
      ],
      "a": 0,
      "e": 4,
-     "x": "بیست دقیقه رانندگی کافی نیست و شاید بعد از دندون‌پزشکی روشن نشه.",
+     "x": "Twenty minutes is not enough, so the car may not start after the dentist.",
      "w": [
       "",
-      "فقط برای روشن کردنه، نه شارژ کامل",
-      "کابل مال همسایه بود",
-      "گفته نشد"
+      "It only starts the car. It does not charge the battery.",
+      "The cables belong to his neighbour.",
+      "She does not say this."
      ]
     },
     {
@@ -418,15 +418,15 @@
       "It has a small defect",
       "It is an older model",
       "It does not come with a charger",
-      "It was returned by another customer."
+      "It was returned by another customer"
      ],
      "a": 3,
      "e": 8,
-     "x": "یکی بازش کرده و پس داده، پس نو حساب نمیشه.",
+     "x": "Somebody opened it and returned it, so it can't be sold as new.",
      "w": [
-      "گفت «There's nothing wrong with it»",
-      "گفته نشد",
-      "فقط جعبه نداره",
+      "She says there is nothing wrong with it.",
+      "Nobody says this.",
+      "Only the box is missing.",
       ""
      ]
     }

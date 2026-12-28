@@ -101,12 +101,12 @@
      ],
      "a": 0,
      "e": 5,
-     "x": "کت خودش راه‌راه نازک داره و شلوار هم کوچیکه. رنگ یکیه، پس «colour» تله‌ست.",
+     "x": "His suit has a thin stripe, and these trousers are too small. The colour is the same, so colour is a trap.",
      "w": [
       "",
-      "هر دو سرمه‌ای‌ان",
-      "شماره بلیت درست بود، مشکل همینه",
-      "برچسب سایز رو نشون می‌داد، نه اسم"
+      "Both suits are navy.",
+      "The ticket number was right. That is the problem.",
+      "The label showed the size, not a name."
      ]
     },
     {
@@ -114,17 +114,17 @@
      "o": [
       "She gave him the wrong ticket on Monday",
       "The suit has not been cleaned yet",
-      "Two orders were mixed up elsewhere.",
+      "Two orders were mixed up elsewhere",
       "Another customer ruined his suit"
      ],
      "a": 2,
      "e": 8,
-     "x": "بلیت‌ها تو کارگاه جابه‌جا شدن. «elsewhere» همون «at the plant» هست.",
+     "x": "The tickets were switched at the cleaning plant. \"Elsewhere\" means in another place.",
      "w": [
-      "گفت «at the plant»، نه تو مغازه",
-      "پیامک آماده شدن اومده",
+      "She says it happened at the plant, not in the shop.",
+      "He got a text that it was ready.",
       "",
-      "حرفی از خراب شدن نبود"
+      "Nobody says it was ruined."
      ]
     },
     {
@@ -137,12 +137,12 @@
      ],
      "a": 1,
      "e": 11,
-     "x": "شام شب قبل از شنبه، یعنی جمعه. باید خودت حساب کنی.",
+     "x": "The dinner is the night before Saturday, so it is Friday. You must work it out.",
      "w": [
-      "امروز چهارشنبه‌ست",
+      "Today is Wednesday.",
       "",
-      "سخنرانی روز عروسیه و اونجا لباس اجاره‌ای می‌پوشه",
-      "برای خود عروسی لباس اجاره کرده"
+      "The speech is at the wedding, and he has rented clothes for that.",
+      "He rented something for the wedding."
      ]
     }
    ]
@@ -224,15 +224,15 @@
       "The woman's son misread a name",
       "A regular customer came too early",
       "Two customers have the same suit",
-      "Two numbers looked alike."
+      "Two numbers looked alike"
      ],
      "a": 3,
      "e": 0,
-     "x": "۶۰۸ و ۶۸۰ شبیه همن. دقیقاً از اون تله‌های شنیداری عددی.",
+     "x": "608 and 680 look alike. This is a typical number trap.",
      "w": [
-      "پسرش پشت پیشخون بود، ولی اشتباه از شماره‌ها بود",
-      "مشتری دائمی دیروز آخر وقت اومد",
-      "یکی راه‌راه بود، یکی ساده",
+      "Her son was at the counter, but the numbers were the problem.",
+      "He came yesterday at closing time.",
+      "One suit has a stripe and one is plain.",
       ""
      ]
     },
@@ -246,11 +246,11 @@
      ],
      "a": 3,
      "e": 5,
-     "x": "کنایه‌ست (sarcasm): خانم گفت مردم سه هفته بعد می‌فهمن، پس خیالش اصلاً راحت نشد.",
+     "x": "He is being sarcastic. She said people find out three weeks later, so he is not calm at all.",
      "w": [
-      "کمکی نگرفته که قدردان باشه",
-      "معنی ظاهری کلمه همینه، ولی با کنایه گفت",
-      "شوخی نمی‌کنه، نگرانه",
+      "Nobody has helped him yet.",
+      "This is the normal meaning of the word, but he means the opposite.",
+      "He is not joking. He is worried.",
       ""
      ]
     },
@@ -259,17 +259,17 @@
      "o": [
       "He was in the store this morning",
       "He always answers his phone",
-      "He does his job at home.",
+      "He does his job at home",
       "He would have packed another suit"
      ],
      "a": 2,
      "e": 8,
-     "x": "از خونه کار می‌کنه، پس احتمالاً سفر نیست.",
+     "x": "He works from home, so he is probably not away.",
      "w": [
-      "دیروز آخر وقت اومده بود",
-      "الان جواب نداد",
+      "He was there yesterday, not this morning.",
+      "He did not answer just now.",
       "",
-      "حرف بسته‌بندی حدس مرد بود"
+      "Packing the suit was the man's idea."
      ]
     }
    ]
@@ -361,18 +361,18 @@
      "q": "Why does the man refuse the woman's first offer?",
      "o": [
       "The suits have not been cleaned for a year",
-      "His mother would notice the difference.",
+      "His mother would notice the difference",
       "He has already rented one",
       "He does not want an old suit"
      ],
      "a": 1,
      "e": 1,
-     "x": "«spot» یعنی متوجه شدن. مادرش روی اون راه‌راه حساسه.",
+     "x": "\"Spot\" means notice. His mother loves that stripe.",
      "w": [
-      "گفته شد کسی دنبالشون نیومده",
+      "She says nobody came back for them.",
       "",
-      "برای عروسی اجاره کرده، ولی این دلیل رو نگفت",
-      "مدل قدیمی بودن رو بهانه نکرد"
+      "He rented one for the wedding, but he does not use this as a reason.",
+      "He does not mention age."
      ]
     },
     {
@@ -385,12 +385,12 @@
      ],
      "a": 0,
      "e": 7,
-     "x": "«swing by» یعنی سر زدن. چهار و نیم تعطیل میشه و مغازه تا شش بازه.",
+     "x": "\"Swing by\" means visit quickly. He finishes at 4:30 and the shop is open until six.",
      "w": [
       "",
-      "ناهارش رو امروز استفاده کرد، فردا وقت نداره",
-      "شماره خونه پدر و مادرش اشتباهی ثبت شده بود",
-      "خودش تنها میره، اون هم فقط اگه لازم بشه"
+      "He used his lunch today. Tomorrow he has clients.",
+      "That number was on the ticket by mistake.",
+      "She would go alone, and only if she needs to."
      ]
     }
    ]

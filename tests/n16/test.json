@@ -1,0 +1,214 @@
+{
+ "id": "n16",
+ "task": 4,
+ "hard": 1,
+ "title": "A school for grandparents",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 95.9,
+   "lines": [
+    [
+     0,
+     "On Thursday afternoons, the students in room twelve at Millbrook Elementary are older than their teachers by about sixty years.",
+     0.4,
+     9.23
+    ],
+    [
+     0,
+     "The school has started a computer class for seniors, and the teachers are ten years old.",
+     9.7,
+     15.2
+    ],
+    [
+     0,
+     "Each senior is paired with a child in grade five, who teaches one skill a week, such as sending a photograph, or spotting a fake email.",
+     15.64,
+     25.56
+    ],
+    [
+     0,
+     "Teacher Carol Nakamura came up with the idea after her father lost nine hundred dollars to somebody pretending to be from his bank.",
+     25.99,
+     34.69
+    ],
+    [
+     0,
+     "She had tried to teach him herself, but, she says, neither of them had the patience.",
+     35.12,
+     40.35
+    ],
+    [
+     0,
+     "The children do.",
+     40.63,
+     41.93
+    ],
+    [
+     0,
+     "They were given two rules.",
+     42.22,
+     43.82
+    ],
+    [
+     0,
+     "They may not touch the keyboard, and they may not say that something is easy.",
+     44.24,
+     48.91
+    ],
+    [
+     0,
+     "Nakamura thought that the seniors would be the ones to benefit.",
+     49.27,
+     53.22
+    ],
+    [
+     0,
+     "But she has seen a change in the students as well.",
+     53.65,
+     56.51
+    ],
+    [
+     0,
+     "Some who rarely speak in class have become confident, and reading scores have gone up, because the children prepare written instructions each week.",
+     56.88,
+     66.25
+    ],
+    [
+     0,
+     "Friendships have formed, too.",
+     66.56,
+     68.46
+    ],
+    [
+     0,
+     "Walter Groves, who is eighty-three, now comes on Mondays as well, to teach his young teacher how to play chess.",
+     68.77,
+     76.37
+    ],
+    [
+     0,
+     "There are twenty-four places, and a waiting list of more than seventy.",
+     76.86,
+     81.28
+    ],
+    [
+     0,
+     "The school would like to add a second class, but it does not have enough computers.",
+     81.74,
+     86.65
+    ],
+    [
+     0,
+     "A local company has offered to give it some used ones.",
+     87.03,
+     90.62
+    ],
+    [
+     0,
+     "Nakamura says that the children have already agreed to check them first.",
+     90.97,
+     95.57
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The class was started because Nakamura's father",
+     "o": [
+      "wanted to become a teacher.",
+      "had bought a new computer.",
+      "was tricked out of some money.",
+      "worked at a bank."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "He was the victim of a scam.",
+     "w": [
+      "The children are the teachers.",
+      "This is not in the report.",
+      "",
+      "A person pretended to be from his bank."
+     ]
+    },
+    {
+     "q": "Nakamura did not teach her father because",
+     "o": [
+      "she did not know enough about computers.",
+      "they both became frustrated.",
+      "he preferred to learn from a child.",
+      "she did not have the time."
+     ],
+     "a": 1,
+     "e": 4,
+     "x": "No patience means they got frustrated.",
+     "w": [
+      "This is not in the report.",
+      "",
+      "This is a guess. She does not say it.",
+      "The report talks about patience, not time."
+     ]
+    },
+    {
+     "q": "The children are not allowed to",
+     "o": [
+      "teach more than one senior.",
+      "speak during the lesson.",
+      "write anything down.",
+      "use the computer for the seniors."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "The seniors must do it themselves.",
+     "w": [
+      "This is not one of the two rules.",
+      "They only may not say \"it's easy\".",
+      "They prepare written instructions.",
+      ""
+     ]
+    },
+    {
+     "q": "One surprising result of the class is that",
+     "o": [
+      "the children's reading has improved.",
+      "the seniors' reading has improved.",
+      "the seniors now teach the class.",
+      "the children speak less in class."
+     ],
+     "a": 0,
+     "e": 10,
+     "x": "They write instructions each week, so they read and write more.",
+     "w": [
+      "",
+      "It is the children who improved.",
+      "One of them teaches chess on Mondays.",
+      "Some speak more now."
+     ]
+    },
+    {
+     "q": "A second class has not started because the school needs",
+     "o": [
+      "more computers.",
+      "more teachers.",
+      "more students.",
+      "a larger room."
+     ],
+     "a": 0,
+     "e": 14,
+     "x": "A company has offered used ones.",
+     "w": [
+      "",
+      "This is not in the report.",
+      "Seventy people are waiting.",
+      "This is not in the report."
+     ]
+    }
+   ]
+  }
+ ]
+}

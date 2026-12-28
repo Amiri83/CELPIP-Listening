@@ -143,19 +143,19 @@
     {
      "q": "Why couldn't the woman exchange her licence?",
      "o": [
-      "It is from a country that does not qualify.",
+      "It is from a country that does not qualify",
       "It was too old to be accepted",
       "It had not been translated",
       "She has not lived here for a full year"
      ],
      "a": 0,
      "e": 3,
-     "x": "برزیل جزو کشورهای مجاز نیست.",
+     "x": "Only some countries are on the list, and Brazil is not.",
      "w": [
       "",
-      "مال ۲۰۱۱ هست و این براش مزیته",
-      "ترجمه شده بود",
-      "یک سال، فاصله بین دو تا امتحانه"
+      "2011 is good for her. It proves her experience.",
+      "She had it translated.",
+      "One year is the time between the two tests."
      ]
     },
     {
@@ -164,15 +164,15 @@
       "She can take the road test the same day",
       "She does not have to take the computer test",
       "She needs fewer correct answers to pass",
-      "She does not have to wait between tests."
+      "She does not have to wait between tests"
      ],
      "a": 3,
      "e": 4,
-     "x": "بقیه یک سال صبر می‌کنن، اون نه.",
+     "x": "Others wait a year, but she does not have to.",
      "w": [
-      "نوبت حدود هفت هفته‌ست",
-      "هر دو امتحان رو باید بده",
-      "چهل از پنجاه برای همه‌ست",
+      "The wait is about seven weeks.",
+      "She must take both tests.",
+      "Everybody needs forty correct answers.",
       ""
      ]
     },
@@ -181,17 +181,17 @@
      "o": [
       "They find computers hard to use",
       "They cannot see the lights clearly",
-      "They rely on what they already know.",
+      "They rely on what they already know",
       "They are nervous after so many years"
      ],
      "a": 2,
      "e": 10,
-     "x": "از روی عادت جواب میدن. «rely on what they already know» همینه.",
+     "x": "They answer from habit.",
      "w": [
-      "گفته نشد",
-      "چراغ سبز چشمک‌زن فقط مثاله",
+      "Nobody says this.",
+      "The flashing green light is only an example.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 0,
      "e": 12,
-     "x": "کنسلی‌ها هفت صبح تو سایت پیدا میشن.",
+     "x": "Cancelled tests appear on the website at seven in the morning.",
      "w": [
       "",
-      "سایت، نه تلفن",
-      "هفت هفته مدت انتظار عادیه",
-      "هفت صبح ساعت نگاه کردن سایته"
+      "It is the website, not the phone.",
+      "Seven weeks is the normal wait.",
+      "Seven o'clock is for the website."
      ]
     },
     {
@@ -217,17 +217,17 @@
      "o": [
       "It matters only at stop signs",
       "It is less important than using both hands",
-      "It must be obvious to the examiner.",
+      "It must be obvious to the examiner",
       "It should be done with a quick glance"
      ],
      "a": 2,
      "e": 16,
-     "x": "باید سرت رو بچرخونی که ممتحن ببینه.",
+     "x": "You must turn your head, so that the examiner sees it.",
      "w": [
-      "علامت ایست یه عادت بد دیگه‌ست",
-      "مقایسه نکرد",
+      "Stop signs are another bad habit.",
+      "He does not compare them.",
       "",
-      "گفت نگاه سریع کافی نیست"
+      "He says a quick glance is not enough."
      ]
     },
     {
@@ -236,15 +236,15 @@
       "It is cheaper than using a friend's car",
       "It comes with a ninety-minute lesson",
       "It is the only car the examiner accepts",
-      "A fault in another car could end the test."
+      "A fault in another car could end the test"
      ],
      "a": 3,
      "e": 20,
-     "x": "اگه چراغ ترمز دوستت خراب باشه امتحان کنسل میشه.",
+     "x": "If a friend's car has a broken light, the test is cancelled.",
      "w": [
-      "۸۵ دلار هزینه داره",
-      "نیم ساعت تمرین؛ ۹۰ دقیقه مال درسه",
-      "گفته نشد",
+      "It costs $85.",
+      "It comes with half an hour of practice.",
+      "Nobody says this.",
       ""
      ]
     }

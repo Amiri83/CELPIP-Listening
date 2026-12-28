@@ -1,0 +1,190 @@
+{
+ "id": "n11",
+ "task": 4,
+ "hard": 1,
+ "title": "Lunch by drone",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 81.8,
+   "lines": [
+    [
+     0,
+     "Students at Pine Ridge Secondary School may be the first in the country to have their lunch delivered by air.",
+     0.4,
+     6.95
+    ],
+    [
+     0,
+     "Since the start of the month, a small drone has been carrying meals across the Nechako Inlet to the school, which sits on an island with only two hundred residents.",
+     7.4,
+     16.81
+    ],
+    [
+     0,
+     "Until now, the food came by ferry.",
+     17.09,
+     19.42
+    ],
+    [
+     0,
+     "But the ferry is cancelled about thirty days a year because of rough water, and on those days, the school had nothing to offer but crackers and soup.",
+     19.75,
+     28.47
+    ],
+    [
+     0,
+     "The drone can fly in stronger winds, and makes the trip in six minutes.",
+     28.81,
+     32.99
+    ],
+    [
+     0,
+     "It carries up to twelve meals at a time, so on a normal day, it makes four flights.",
+     33.34,
+     38.1
+    ],
+    [
+     0,
+     "The project is led by Yvette Lamarche, a former pilot, who said the hardest part was not the wind, but the seagulls.",
+     38.49,
+     45.94
+    ],
+    [
+     0,
+     "During the first week, birds attacked the drone twice, and one lunch was lost.",
+     46.4,
+     51.05
+    ],
+    [
+     0,
+     "Her team solved the problem by painting a pair of large eyes on top.",
+     51.38,
+     55.56
+    ],
+    [
+     0,
+     "Principal Dan Whitford said that the kitchen staff on the mainland were worried about losing their jobs, but that more students are now eating school lunches, and a new cook has been hired.",
+     55.92,
+     67.16
+    ],
+    [
+     0,
+     "The trial will run until the end of June, and is being paid for by a phone company.",
+     67.43,
+     72.15
+    ],
+    [
+     0,
+     "After that, the school will have to find its own money.",
+     72.41,
+     75.29
+    ],
+    [
+     0,
+     "If it does, Lamarche says that the next step will not be food at all, but medicine for the island's clinic.",
+     75.57,
+     81.44
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The school started using a drone because",
+     "o": [
+      "the ferry was too expensive.",
+      "the ferry had been sold.",
+      "the ferry was not always able to run.",
+      "the food arrived cold."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "Rough water stops the ferry.",
+     "w": [
+      "The cost of the ferry is not mentioned.",
+      "It still runs, except on bad days.",
+      "",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "According to Lamarche, the greatest difficulty was",
+     "o": [
+      "attacks by birds.",
+      "the weight of the meals.",
+      "teaching students to fly.",
+      "strong wind."
+     ],
+     "a": 0,
+     "e": 6,
+     "x": "\"Not A, but B\": the answer is B.",
+     "w": [
+      "",
+      "It carries twelve meals with no problem.",
+      "She is the pilot. Students do not fly it.",
+      "She says \"not the wind\"."
+     ]
+    },
+    {
+     "q": "The team solved this problem by",
+     "o": [
+      "flying at a different time.",
+      "changing the drone's appearance.",
+      "carrying fewer meals.",
+      "using a faster drone."
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "Painted eyes scare the birds.",
+     "w": [
+      "This is not in the report.",
+      "",
+      "It still carries up to twelve.",
+      "Six minutes is the normal time."
+     ]
+    },
+    {
+     "q": "The kitchen on the mainland",
+     "o": [
+      "will close in June.",
+      "has moved to the island.",
+      "has lost several workers.",
+      "now has more staff."
+     ],
+     "a": 3,
+     "e": 9,
+     "x": "More students eat lunch, so they needed another cook.",
+     "w": [
+      "The trial ends in June.",
+      "The food still crosses the water.",
+      "They were worried, but it did not happen.",
+      ""
+     ]
+    },
+    {
+     "q": "If the project continues, the drone will",
+     "o": [
+      "bring food to the clinic.",
+      "carry more than twelve meals.",
+      "be used to carry medicine.",
+      "be paid for by a phone company."
+     ],
+     "a": 2,
+     "e": 12,
+     "x": "The next step is medicine.",
+     "w": [
+      "\"Not food at all, but medicine.\"",
+      "This is not in the report.",
+      "",
+      "The company pays only until June."
+     ]
+    }
+   ]
+  }
+ ]
+}

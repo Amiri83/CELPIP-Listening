@@ -143,19 +143,19 @@
     {
      "q": "What does the woman say about keeping bees in a city?",
      "o": [
-      "There are flowers for a longer time.",
+      "There are flowers for a longer time",
       "There is not enough space for a hive",
       "There is less corn, which bees prefer",
       "There are fewer laws about fences"
      ],
      "a": 0,
      "e": 4,
-     "x": "تو شهر از مارس تا اکتبر گل هست.",
+     "x": "City bees have flowers from March to October.",
      "w": [
       "",
-      "گفت «That's plenty»",
-      "ذرت به دردشون نمی‌خوره",
-      "قانون سه متر وجود داره"
+      "She says \"That's plenty.\"",
+      "Corn is no use to bees.",
+      "There is a law: three metres from the fence."
      ]
     },
     {
@@ -168,12 +168,12 @@
      ],
      "a": 1,
      "e": 6,
-     "x": "مانع جلوشون باشه مستقیم میرن بالا.",
+     "x": "With something in front of them, they fly straight up over people's heads.",
      "w": [
-      "قانون درباره فاصله از حصاره",
+      "The law is about the fence.",
       "",
-      "منطقیه، ولی گفته نشد",
-      "موضوع مسیر پروازه، نه دیده شدن"
+      "It sounds logical, but nobody says it.",
+      "The reason is how they fly, not hiding it."
      ]
     },
     {
@@ -182,15 +182,15 @@
       "They spend too little time with the bees",
       "They buy the clothing too early",
       "They leave the lid open overnight",
-      "They disturb the bees too often."
+      "They disturb the bees too often"
      ],
      "a": 3,
      "e": 8,
-     "x": "از هیجان زیاد درش رو باز می‌کنن.",
+     "x": "Beginners open the hive too often.",
      "w": [
-      "برعکس",
-      "گفته نشد",
-      "یک روز، زمان مرتب شدن کندوئه",
+      "The opposite.",
+      "Nobody says this.",
+      "A day is the time the bees need to fix things.",
       ""
      ]
     },
@@ -200,15 +200,15 @@
       "Two would cost about six hundred dollars",
       "Two would produce honey in the first year",
       "One is not allowed in small yards",
-      "One helps you understand the other."
+      "One helps you understand the other"
      ],
      "a": 3,
      "e": 12,
-     "x": "برای مقایسه و کمک گرفتن از ملکه.",
+     "x": "With two hives you can compare, and one can help the other.",
      "w": [
-      "ششصد هزینه یکیه",
-      "سال اول عسل مال خودشونه",
-      "گفته نشد",
+      "Six hundred dollars is for one hive.",
+      "In the first year the honey is for the bees.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -216,18 +216,18 @@
      "q": "What does the woman say about honey in the first year?",
      "o": [
       "There will not be any in the hive",
-      "It should be left for the bees.",
+      "It should be left for the bees",
       "It can be collected in September",
       "It has a weaker taste"
      ],
      "a": 1,
      "e": 14,
-     "x": "عسل هست، ولی غذای زمستونشونه. خودش حرفش رو اصلاح کرد.",
+     "x": "There is honey, but the bees need it for the winter. She corrects herself.",
      "w": [
-      "خودش تصحیح کرد: «Well, there will be, but it's theirs»",
+      "She corrects this: \"Well, there will be, but it's theirs.\"",
       "",
-      "گفت اگه برداری، مارس جعبه خالی داری",
-      "گفته نشد"
+      "If you take it, the box will be empty in March.",
+      "Nobody says this."
      ]
     },
     {
@@ -240,12 +240,12 @@
      ],
      "a": 2,
      "e": 18,
-     "x": "زنبور آوریل میاد، ولی رزروش تا ژانویه‌ست.",
+     "x": "The bees come in April, but he must reserve them by January.",
      "w": [
-      "زنبورها آوریل میان",
-      "الان سفارش بده و رنگ کنه",
+      "They come in April.",
+      "He can do that now.",
       "",
-      "اولین یکشنبه هر ماه، مهلت نداره"
+      "The club meets every month. There is no limit."
      ]
     }
    ]

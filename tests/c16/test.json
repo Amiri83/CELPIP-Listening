@@ -158,15 +158,15 @@
       "It protects them from the snow",
       "It should be finished by Saturday",
       "It keeps the garden free of insects",
-      "It is usually better not to do it."
+      "It is usually better not to do it"
      ],
      "a": 3,
      "e": 2,
-     "x": "بزرگ‌ترین اشتباهه. ساقه‌های خشک برف و کفشدوزک رو نگه می‌دارن.",
+     "x": "It is a mistake to cut everything. The stems hold the snow and protect ladybugs.",
      "w": [
-      "برعکس، برف مثل پتوئه",
-      "برنامه خود زن بود",
-      "حشره‌های مفید رو هم از بین می‌بره",
+      "The opposite: snow is like a blanket.",
+      "Saturday was her plan.",
+      "It also throws out the useful insects.",
       ""
      ]
     },
@@ -180,12 +180,12 @@
      ],
      "a": 2,
      "e": 8,
-     "x": "فقط یک‌سوم، که باد تکونشون نده.",
+     "x": "Only by a third, so the wind does not move them.",
      "w": [
-      "خاک دورشون بریزه",
-      "رز استثناست: «Those you do cut»",
+      "She puts earth around them, not leaves.",
+      "Roses are different: \"Those you do cut.\"",
       "",
-      "برش اصلی بهاره"
+      "The real cutting is in the spring."
      ]
     },
     {
@@ -198,30 +198,30 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "با چمن‌زن خرد کن و بریز رو باغچه.",
+     "x": "Run the mower over them and spread them on the beds.",
      "w": [
-      "گفت این کار رو نکن",
+      "He says not to give them to the city.",
       "",
-      "چمن خفه میشه",
-      "شوخی: شاید دارن می‌دزدن"
+      "The grass can't breathe under them.",
+      "He jokes that the neighbours steal them."
      ]
     },
     {
      "q": "How does the man protect his tulips?",
      "o": [
-      "He covers them with another kind of bulb.",
+      "He covers them with another kind of bulb",
       "He digs them up at night",
       "He plants them near some broccoli",
       "He plants them after the ground freezes"
      ],
      "a": 0,
      "e": 16,
-     "x": "نرگس رو میذاره بالا، چون سنجاب بهش دست نمی‌زنه.",
+     "x": "He plants daffodils on top, because squirrels do not touch them.",
      "w": [
       "",
-      "سنجاب‌ها این کار رو می‌کنن",
-      "بروکلی تشبیهه",
-      "قبل از یخ زدن"
+      "Squirrels dig them up at night.",
+      "Broccoli is only a comparison.",
+      "He plants before the ground freezes."
      ]
     },
     {
@@ -234,12 +234,12 @@
      ],
      "a": 2,
      "e": 18,
-     "x": "داخل بسته، بیرون باز، که آب توش یخ نزنه.",
+     "x": "Inside closed, outside open, so no water freezes in the pipe.",
      "w": [
-      "دقیقاً برعکس",
-      "آوریل وقتیه که می‌فهمی ترکیده",
+      "This is the wrong way round.",
+      "April is when you find the damage.",
       "",
-      "بیرونی باید باز بمونه"
+      "The outside one must stay open."
      ]
     },
     {
@@ -248,15 +248,15 @@
       "Fifty bulbs are too many to plant",
       "The woman should bring back any extra bulbs",
       "Most customers buy only ten",
-      "The woman will be glad if she buys more."
+      "The woman will be glad if she buys more"
      ],
      "a": 3,
      "e": 22,
-     "x": "یعنی هیچ‌کس از زیاد کاشتن پشیمون نشده.",
+     "x": "Nobody ever says they planted too many, so buy more.",
      "w": [
-      "این نگرانی زنه",
-      "گفته نشد",
-      "گفته نشد",
+      "This is her worry.",
+      "Nobody says this.",
+      "Nobody says this.",
       ""
      ]
     }

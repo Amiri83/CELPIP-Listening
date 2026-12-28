@@ -90,12 +90,12 @@
      ],
      "a": 1,
      "e": 2,
-     "x": "با سگ‌های کوچیک بدرفتاری می‌کنه. «It's the small ones» یعنی مشکل اونان.",
+     "x": "\"It's the small ones\" means the problem is with small dogs.",
      "w": [
-      "با کارمندها «a sweetheart» هست",
+      "He is \"a sweetheart\" with the staff.",
       "",
-      "نمی‌ذاره بقیه نزدیک ظرف آب بشن، خودش زیاد نمی‌خوره",
-      "هنوز گازی در کار نیست، فقط هشدار داد"
+      "He keeps others away from the water. He does not drink too much.",
+      "He has not bitten anyone. She is warning him early."
      ]
     },
     {
@@ -108,11 +108,11 @@
      ],
      "a": 3,
      "e": 8,
-     "x": "پسرش رفته دانشگاه و دیگه کسی صبح‌ها نمی‌بردش پیاده‌روی.",
+     "x": "His son used to walk the dog every morning, and now nobody does.",
      "w": [
-      "اسباب‌کشی ماه‌ها پیش بود",
-      "با گربه خوبه، حتی جاش رو بهش میده",
-      "برعکس، پرانرژی میاد",
+      "They moved months ago.",
+      "He is good with the cat.",
+      "The opposite: he arrives with too much energy.",
       ""
      ]
     },
@@ -126,12 +126,12 @@
      ],
      "a": 0,
      "e": 10,
-     "x": "مشکل کوچیکه و می‌خواد همین‌طور بمونه.",
+     "x": "The problem is small, and she wants to stop it now.",
      "w": [
       "",
-      "این فقط اگه گاز بگیره پیش میاد",
-      "گفت «Please don't»",
-      "گفت «I'm not a vet»، ارجاع نداد"
+      "This would happen only if he bites.",
+      "She says \"Please don't\".",
+      "She says she is not a vet."
      ]
     }
    ]
@@ -224,17 +224,17 @@
      "o": [
       "He finds twenty minutes too short",
       "He does not have time after work",
-      "He knows he would not keep it up.",
+      "He knows he would not keep it up",
       "He thinks it would not help the dog"
      ],
      "a": 2,
      "e": 2,
-     "x": "خودش رو می‌شناسه: یک هفته بیشتر دووم نمیاره.",
+     "x": "He knows himself: he would stop after a week.",
      "w": [
-      "مشکل ساعت پنج بیدار شدنه",
-      "حرف صبح بود، نه بعد از کار",
+      "The problem is getting up at five.",
+      "He is talking about the morning.",
       "",
-      "اثرش رو قبول داره"
+      "He agrees that it would help."
      ]
     },
     {
@@ -247,30 +247,30 @@
      ],
      "a": 1,
      "e": 11,
-     "x": "سه روز مهد با پیاده‌روی، دو روز خونه پیش همسرش.",
+     "x": "Three days at daycare with Tess, and two days at home with his wife.",
      "w": [
-      "گفت «with Tess»",
+      "She says \"with Tess\".",
       "",
-      "قیمت کم شد چون روزها کم شد",
-      "هر روز گرون درمیومد"
+      "He pays less because there are fewer days.",
+      "Every day would cost too much."
      ]
     },
     {
      "q": "What do we learn about the man's wife?",
      "o": [
-      "She would be pleased with the plan.",
+      "She would be pleased with the plan",
       "She wanted the dog to go more often",
       "She needs time to decide",
       "She works at home every day"
      ],
      "a": 0,
      "e": 10,
-     "x": "«in a heartbeat» یعنی بدون معطلی.",
+     "x": "\"In a heartbeat\" means right away.",
      "w": [
       "",
-      "برعکس، پنج روز رو زیاد می‌دونست",
-      "گفت بلافاصله قبول می‌کنه",
-      "فقط سه‌شنبه و پنجشنبه"
+      "The opposite: she thought five days was too much.",
+      "She would say yes at once.",
+      "Only on Tuesdays and Thursdays."
      ]
     }
    ]
@@ -374,11 +374,11 @@
      ],
      "a": 3,
      "e": 2,
-     "x": "یه چیز بهتر، مثلاً پنیر، بهش بده.",
+     "x": "Give him something better, like cheese.",
      "w": [
-      "این کاریه که خودشون تو مهد می‌کنن",
-      "گفت دنبالش نکن، براش بازیه",
-      "پیاده‌روی مال قبل از غذاست",
+      "She will do this at the daycare.",
+      "She says not to chase him. For the dog it is a game.",
+      "The walk is before his food.",
       ""
      ]
     },
@@ -392,12 +392,12 @@
      ],
      "a": 2,
      "e": 9,
-     "x": "«Nine it is» یعنی همون نه. فردا شنبه، قبل از کلاس ساعت ده.",
+     "x": "\"Nine it is\" means they agree on nine. Tomorrow is Saturday, before the class at ten.",
      "w": [
-      "شش باید مراسم دخترش باشه",
-      "دوشنبه شروع کارشه، نه ملاقات",
+      "He must be at the recital at six.",
+      "On Monday she starts the walks.",
       "",
-      "ده وقت کلاس آموزششه"
+      "Ten is her training class."
      ]
     }
    ]

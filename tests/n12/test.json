@@ -1,0 +1,196 @@
+{
+ "id": "n12",
+ "task": 4,
+ "hard": 1,
+ "title": "Coins in the wall",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 76.9,
+   "lines": [
+    [
+     0,
+     "A plumber working in a century-old house in Brackley got more than he expected on Wednesday, when he opened a wall and a stream of silver coins poured onto the floor.",
+     0.4,
+     9.38
+    ],
+    [
+     0,
+     "Luis Arroyo had been called to fix a leaking pipe.",
+     9.76,
+     12.68
+    ],
+    [
+     0,
+     "He counted more than eleven hundred coins, most of them from the 1920s, packed into cloth bags that had rotted away.",
+     12.94,
+     20.43
+    ],
+    [
+     0,
+     "Arroyo called the homeowner, Janet Pruitt, right away, although he was alone in the house at the time.",
+     20.85,
+     26.02
+    ],
+    [
+     0,
+     "Pruitt, a retired nurse, said that she had hired him only because her usual plumber was on vacation.",
+     26.46,
+     32.16
+    ],
+    [
+     0,
+     "The coins are thought to have belonged to the first owner, a shopkeeper named Silas Crane.",
+     32.57,
+     37.5
+    ],
+    [
+     0,
+     "Local historian May Tran said that Crane lost his savings when a bank failed, and never trusted banks again.",
+     37.77,
+     43.96
+    ],
+    [
+     0,
+     "An expert from the city museum has valued the coins at about sixty-five thousand dollars.",
+     44.32,
+     49.46
+    ],
+    [
+     0,
+     "By law, they belong to Pruitt.",
+     49.74,
+     51.73
+    ],
+    [
+     0,
+     "She has decided to give a third of the money to Arroyo, and to use the rest to repair the roof.",
+     51.98,
+     57.16
+    ],
+    [
+     0,
+     "She has also donated twenty of the coins to the museum.",
+     57.49,
+     60.73
+    ],
+    [
+     0,
+     "Arroyo, who has two children in college, said that he almost turned the job down because it was so small.",
+     61.09,
+     66.59
+    ],
+    [
+     0,
+     "He has not sent her a bill for the pipe.",
+     66.95,
+     69.28
+    ],
+    [
+     0,
+     "Pruitt says that she now looks at every wall in the house differently, but she has promised her daughter not to touch them until spring.",
+     69.76,
+     76.41
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Arroyo was in the house to",
+     "o": [
+      "paint an old wall.",
+      "do a small repair.",
+      "look for hidden coins.",
+      "repair the roof."
+     ],
+     "a": 1,
+     "e": 1,
+     "x": "A leaking pipe is a small job.",
+     "w": [
+      "He opened the wall to reach a pipe.",
+      "",
+      "He found them by surprise.",
+      "Pruitt will fix the roof with the money."
+     ]
+    },
+    {
+     "q": "The report suggests that Arroyo",
+     "o": [
+      "behaved honestly.",
+      "kept some of the coins.",
+      "knew the first owner.",
+      "was Pruitt's usual plumber."
+     ],
+     "a": 0,
+     "e": 3,
+     "x": "Nobody was watching, but he called her at once.",
+     "w": [
+      "",
+      "He called the owner right away.",
+      "The first owner lived a century ago.",
+      "The usual plumber was on vacation."
+     ]
+    },
+    {
+     "q": "Silas Crane probably hid the coins because he",
+     "o": [
+      "had stolen them from a shop.",
+      "did not trust banks.",
+      "was afraid of a fire.",
+      "wanted to avoid paying tax."
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "He lost his savings when a bank failed.",
+     "w": [
+      "He was a shopkeeper.",
+      "",
+      "This is not in the report.",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "Pruitt plans to spend most of the money on",
+     "o": [
+      "her daughter's education.",
+      "a long vacation.",
+      "her house.",
+      "the city museum."
+     ],
+     "a": 2,
+     "e": 9,
+     "x": "One third goes to Arroyo. Two thirds go to the roof.",
+     "w": [
+      "Arroyo has children in college.",
+      "The other plumber was on vacation.",
+      "",
+      "The museum gets twenty coins."
+     ]
+    },
+    {
+     "q": "For the next few months, Pruitt will",
+     "o": [
+      "open the other walls.",
+      "look for a new plumber.",
+      "live with her daughter.",
+      "leave the walls alone."
+     ],
+     "a": 3,
+     "e": 13,
+     "x": "She wants to look, but she promised to wait.",
+     "w": [
+      "She promised not to.",
+      "This is not in the report.",
+      "She only made her a promise.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

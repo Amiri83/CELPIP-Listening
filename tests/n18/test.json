@@ -1,0 +1,202 @@
+{
+ "id": "n18",
+ "task": 4,
+ "hard": 1,
+ "title": "Paint for a warmer planet",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 78.6,
+   "lines": [
+    [
+     0,
+     "Three streets in the city of Verano Heights have been painted pale grey, in an experiment that has already changed the temperature of the neighbourhood.",
+     0.4,
+     8.63
+    ],
+    [
+     0,
+     "Ordinary roads are nearly black, and soak up heat all day.",
+     8.99,
+     12.53
+    ],
+    [
+     0,
+     "On a sunny afternoon last July, the pavement on Garnet Avenue reached sixty-three degrees.",
+     12.83,
+     18.25
+    ],
+    [
+     0,
+     "After it was coated with a special paint, it measured fifty-one.",
+     18.64,
+     22.16
+    ],
+    [
+     0,
+     "The air above the street was about two degrees cooler as well, and it stayed cooler after dark, which doctors say is when the body most needs to recover.",
+     22.55,
+     31.38
+    ],
+    [
+     0,
+     "Project leader Nadia Haddad said that the neighbourhood was chosen because it has very few trees, and more calls for ambulances during hot weather than any other part of the city.",
+     31.79,
+     42.03
+    ],
+    [
+     0,
+     "Not everyone was pleased at first.",
+     42.5,
+     44.45
+    ],
+    [
+     0,
+     "Some drivers said that the light surface was hard on their eyes, and the first version of the paint became slippery in the rain.",
+     44.75,
+     51.62
+    ],
+    [
+     0,
+     "The city stopped work for a month, and mixed sand into the paint.",
+     51.95,
+     55.38
+    ],
+    [
+     0,
+     "Since then, there have been no accidents.",
+     55.83,
+     57.92
+    ],
+    [
+     0,
+     "The coating costs about the same as normal road repairs, and lasts around seven years.",
+     58.41,
+     63.71
+    ],
+    [
+     0,
+     "Haddad is careful not to promise too much.",
+     64.0,
+     66.33
+    ],
+    [
+     0,
+     "She says that paint is not a replacement for trees, which would cool the area far more.",
+     66.79,
+     71.78
+    ],
+    [
+     0,
+     "But a tree takes twenty years to grow, and a street can be painted in a day.",
+     72.23,
+     76.2
+    ],
+    [
+     0,
+     "The city plans to do both.",
+     76.55,
+     78.24
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The purpose of painting the streets is to",
+     "o": [
+      "repair damaged pavement.",
+      "make the area cooler.",
+      "help drivers see better.",
+      "make the roads safer at night."
+     ],
+     "a": 1,
+     "e": 1,
+     "x": "Dark roads get hot. Pale roads stay cooler.",
+     "w": [
+      "The cost is compared to repairs.",
+      "",
+      "Some drivers said it was hard on their eyes.",
+      "Night is mentioned for heat, not safety."
+     ]
+    },
+    {
+     "q": "After it was painted, the surface of Garnet Avenue was",
+     "o": [
+      "fifty-one degrees cooler.",
+      "two degrees cooler.",
+      "twelve degrees cooler.",
+      "sixty-three degrees."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "63 minus 51 is 12.",
+     "w": [
+      "Fifty-one was the new temperature.",
+      "That was the air, not the road.",
+      "",
+      "That was before the paint."
+     ]
+    },
+    {
+     "q": "This neighbourhood was chosen because",
+     "o": [
+      "its residents suffer more in the heat.",
+      "it is close to a hospital.",
+      "its streets needed repairs.",
+      "it has the most trees in the city."
+     ],
+     "a": 0,
+     "e": 5,
+     "x": "More ambulance calls means more people get sick from heat.",
+     "w": [
+      "",
+      "It has many ambulance calls.",
+      "This is not the reason given.",
+      "It has very few trees."
+     ]
+    },
+    {
+     "q": "Work was stopped for a month because",
+     "o": [
+      "drivers refused to use the streets.",
+      "several accidents had happened.",
+      "the city ran out of money.",
+      "the paint was unsafe when wet."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "Sand was added to fix it.",
+     "w": [
+      "They only complained.",
+      "It says there have been none since. It does not report any before.",
+      "This is not in the report.",
+      ""
+     ]
+    },
+    {
+     "q": "Haddad thinks that trees",
+     "o": [
+      "work better but take a long time.",
+      "cost less than paint.",
+      "should be replaced by paint.",
+      "are not worth planting."
+     ],
+     "a": 0,
+     "e": 13,
+     "x": "Trees cool more, but they are slow.",
+     "w": [
+      "",
+      "She does not compare the cost.",
+      "She says paint is not a replacement.",
+      "The city plans to do both."
+     ]
+    }
+   ]
+  }
+ ]
+}

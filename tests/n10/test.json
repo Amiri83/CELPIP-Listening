@@ -1,0 +1,208 @@
+{
+ "id": "n10",
+ "task": 4,
+ "hard": 1,
+ "title": "The wrong statue",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 77.3,
+   "lines": [
+    [
+     0,
+     "For ninety-four years, a bronze statue in the centre of Aldergate has honoured the town's founder, Captain Edmund Rowe.",
+     0.4,
+     6.42
+    ],
+    [
+     0,
+     "This week, the town learned that it shows somebody else.",
+     6.89,
+     9.86
+    ],
+    [
+     0,
+     "The discovery was made by Sofia Marchetti, a history student who was writing a paper about old uniforms.",
+     10.15,
+     16.34
+    ],
+    [
+     0,
+     "She noticed that the man in the statue is wearing the buttons of a railway company, not the navy.",
+     16.82,
+     21.77
+    ],
+    [
+     0,
+     "After six weeks of searching through letters, she found the answer.",
+     22.19,
+     25.51
+    ],
+    [
+     0,
+     "The artist, who lived in another country, had been sent the wrong photograph.",
+     25.89,
+     29.73
+    ],
+    [
+     0,
+     "The man in the statue is Harold Pim, a train conductor, who never set foot in Aldergate.",
+     30.14,
+     34.86
+    ],
+    [
+     0,
+     "A letter shows that the mistake was noticed in 1931, only days after the statue arrived.",
+     35.31,
+     41.46
+    ],
+    [
+     0,
+     "But the town had already spent its money, and the mayor of the time asked everyone to say nothing.",
+     41.74,
+     46.9
+    ],
+    [
+     0,
+     "The current mayor, Beatrice Yung, said that she laughed for ten minutes when she heard.",
+     47.21,
+     51.22
+    ],
+    [
+     0,
+     "Some residents would like the statue removed, but Yung does not agree.",
+     51.61,
+     55.43
+    ],
+    [
+     0,
+     "She says that Pim has watched over the town for longer than Rowe ever did.",
+     55.79,
+     59.72
+    ],
+    [
+     0,
+     "The statue will stay where it is, and a new sign will tell the whole story.",
+     60.2,
+     64.11
+    ],
+    [
+     0,
+     "The town has also tracked down Pim's great-granddaughter, who lives in Scotland.",
+     64.59,
+     68.58
+    ],
+    [
+     0,
+     "She has been invited to unveil the sign in June.",
+     68.91,
+     71.81
+    ],
+    [
+     0,
+     "She told Mayor Yung that her family always said Harold would end up somewhere important.",
+     72.2,
+     76.94
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Sofia Marchetti became suspicious because of",
+     "o": [
+      "a detail on the clothing.",
+      "a paper about the town's founder.",
+      "a letter from the artist.",
+      "a photograph of the captain."
+     ],
+     "a": 0,
+     "e": 3,
+     "x": "The buttons were wrong for a navy captain.",
+     "w": [
+      "",
+      "Her paper was about old uniforms.",
+      "She read letters later.",
+      "The photograph was the cause of the mistake."
+     ]
+    },
+    {
+     "q": "The mistake happened because",
+     "o": [
+      "two men had the same name.",
+      "the letters were lost for years.",
+      "the artist disliked the captain.",
+      "the artist received the wrong picture."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "The artist worked from a photo of another man.",
+     "w": [
+      "Their names are Rowe and Pim.",
+      "The letters helped to find the answer.",
+      "This is not in the report.",
+      ""
+     ]
+    },
+    {
+     "q": "In 1931, the town's leaders",
+     "o": [
+      "did not know about the error.",
+      "told the residents the truth.",
+      "asked the artist for a new statue.",
+      "kept the error a secret."
+     ],
+     "a": 3,
+     "e": 8,
+     "x": "They knew, but they hid it.",
+     "w": [
+      "They saw it days after the statue arrived.",
+      "The mayor asked people to say nothing.",
+      "They had no money left.",
+      ""
+     ]
+    },
+    {
+     "q": "Mayor Yung believes that the statue should",
+     "o": [
+      "be sent to Scotland.",
+      "remain in the town centre.",
+      "be replaced with one of Rowe.",
+      "be moved to a railway station."
+     ],
+     "a": 1,
+     "e": 12,
+     "x": "A new sign will explain the story.",
+     "w": [
+      "Pim's relative lives there.",
+      "",
+      "She does not agree with removing it.",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "In June, a relative of Harold Pim will",
+     "o": [
+      "pay for a new sign.",
+      "move to Aldergate.",
+      "take part in a ceremony.",
+      "write a book about him."
+     ],
+     "a": 2,
+     "e": 14,
+     "x": "To unveil a sign is to show it for the first time, at a ceremony.",
+     "w": [
+      "She will unveil it, not pay for it.",
+      "She is invited for the event.",
+      "",
+      "This is not in the report."
+     ]
+    }
+   ]
+  }
+ ]
+}

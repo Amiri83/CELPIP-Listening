@@ -1,0 +1,196 @@
+{
+ "id": "n6",
+ "task": 4,
+ "hard": 1,
+ "title": "Goats on the job",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 83.4,
+   "lines": [
+    [
+     0,
+     "The city of Lakemont has hired eighty new workers to clean up the hills above Highway Nine, and they are being paid in weeds.",
+     0.4,
+     8.25
+    ],
+    [
+     0,
+     "The workers are goats.",
+     8.56,
+     9.71
+    ],
+    [
+     0,
+     "They arrived on Tuesday from a farm in the Arden Valley, and will spend the next five weeks eating dry grass and bushes that could feed a wildfire.",
+     10.12,
+     18.97
+    ],
+    [
+     0,
+     "Fire chief Colleen Marsh said that in past years, the city used crews with machines, but parts of the hillside are too steep, and one worker was injured there last summer.",
+     19.45,
+     29.9
+    ],
+    [
+     0,
+     "She added that machines can also start fires, when a metal blade hits a rock.",
+     30.39,
+     35.45
+    ],
+    [
+     0,
+     "The goats cost about the same as a human crew, but they do not need fuel, and they work seven days a week.",
+     35.72,
+     42.15
+    ],
+    [
+     0,
+     "They are kept inside an electric fence that is moved every three days, and are watched around the clock by a herder, Tomas Rey, who sleeps in a trailer beside them.",
+     42.63,
+     52.95
+    ],
+    [
+     0,
+     "Rey says that the goats are not the problem.",
+     53.24,
+     55.48
+    ],
+    [
+     0,
+     "The problem is people.",
+     55.92,
+     57.2
+    ],
+    [
+     0,
+     "On the first day, visitors fed the goats sandwiches, and two of the animals became ill.",
+     57.58,
+     62.7
+    ],
+    [
+     0,
+     "The city is asking residents to watch from the road, and to keep dogs away from the fence.",
+     63.13,
+     68.55
+    ],
+    [
+     0,
+     "If the project goes well, Marsh hopes to bring back twice as many goats next spring, before the grass has a chance to dry.",
+     68.86,
+     76.22
+    ],
+    [
+     0,
+     "Neighbours seem to be in favour.",
+     76.62,
+     78.07
+    ],
+    [
+     0,
+     "One of them said it was the first time that city workers had made her children laugh.",
+     78.47,
+     83.08
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The goats were brought to Lakemont to",
+     "o": [
+      "replace grass along the highway.",
+      "entertain the neighbours.",
+      "lower the risk of fire.",
+      "save the city a lot of money."
+     ],
+     "a": 2,
+     "e": 2,
+     "x": "Dry grass burns easily, so the goats eat it.",
+     "w": [
+      "They eat the grass.",
+      "Children laugh, but that is not the purpose.",
+      "",
+      "They cost about the same."
+     ]
+    },
+    {
+     "q": "One problem with using machines was that",
+     "o": [
+      "they damaged the highway.",
+      "they could not work in the summer.",
+      "some areas were dangerous for workers.",
+      "they were much more expensive."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "The hill is too steep, and a worker was hurt.",
+     "w": [
+      "A blade can hit a rock and start a fire.",
+      "The report does not say this.",
+      "",
+      "The cost is about the same."
+     ]
+    },
+    {
+     "q": "The herder",
+     "o": [
+      "owns a farm in the Arden Valley.",
+      "stays near the goats at night.",
+      "moves the goats every day.",
+      "visits the goats once a week."
+     ],
+     "a": 1,
+     "e": 6,
+     "x": "\"Around the clock\" means day and night.",
+     "w": [
+      "The goats come from there. We don't know who owns it.",
+      "",
+      "The fence is moved every three days.",
+      "He watches them around the clock."
+     ]
+    },
+    {
+     "q": "Two goats got sick because they",
+     "o": [
+      "were given food by the public.",
+      "ate too many dry bushes.",
+      "touched the electric fence.",
+      "were frightened by dogs."
+     ],
+     "a": 0,
+     "e": 9,
+     "x": "People gave them sandwiches.",
+     "w": [
+      "",
+      "That is their job.",
+      "The report does not say this.",
+      "Dogs should stay away, but this did not make them sick."
+     ]
+    },
+    {
+     "q": "Next year, the fire chief would like to",
+     "o": [
+      "move the goats to another highway.",
+      "go back to using machines.",
+      "use the goats for ten weeks.",
+      "use more goats earlier in the year."
+     ],
+     "a": 3,
+     "e": 11,
+     "x": "Two changes: more goats, and in spring.",
+     "w": [
+      "This is not in the report.",
+      "She wants the goats back.",
+      "She wants twice as many goats, not twice the time.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

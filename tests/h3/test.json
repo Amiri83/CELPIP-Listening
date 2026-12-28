@@ -79,15 +79,15 @@
       "He has rented a studio downtown",
       "His landlord does not allow repairs",
       "His garage is too small for thirty guitars",
-      "A relative is going to use the space."
+      "A relative is going to use the space"
      ],
      "a": 3,
      "e": 1,
-     "x": "گاراژ میشه سوئیت مادرزنش. «relative» جایگزین «mother-in-law» شده.",
+     "x": "His mother-in-law will live there. \"A relative\" replaces \"mother-in-law\".",
      "w": [
-      "استودیو رو به خاطر همین اسباب‌کشی گرفته، نه برعکس",
-      "«no working on the premises» حرف یه انباری دیگه بود",
-      "گاراژ کوچیک نبود، کاربریش عوض میشه",
+      "He rented the bench because of the move, not the other way round.",
+      "That rule was at another storage company.",
+      "The garage is not too small. It will be used for something else.",
       ""
      ]
     },
@@ -96,17 +96,17 @@
      "o": [
       "It is different from the other company's",
       "It is unfair to small businesses",
-      "It is not a problem for him.",
+      "It is not a problem for him",
       "It is the reason he left another place"
      ],
      "a": 2,
      "e": 5,
-     "x": "جای کار داره و فقط انبار می‌خواد. «that's all right» یعنی مشکلی نیست.",
+     "x": "He has a place to work already. \"That's all right\" means no problem.",
      "w": [
-      "خانم گفت «We're the same»",
-      "همچین حرفی نزد",
+      "She says \"We're the same.\"",
+      "He does not say this.",
       "",
-      "اونجا اصلاً اجاره نکرده بود"
+      "He never rented there."
      ]
     },
     {
@@ -119,12 +119,12 @@
      ],
      "a": 1,
      "e": 7,
-     "x": "«keeps me up at night» یعنی نگرانم می‌کنه: گیتارها مال مشتری‌هاست.",
+     "x": "\"Keeps me up at night\" means it worries him. The guitars belong to customers.",
      "w": [
-      "چوب داره، ولی نگرانی اصلیش این نبود",
+      "He has wood, but it is not his main worry.",
       "",
-      "بیمه دلیل ممنوعیت کار بود",
-      "زمان محدود مال اسباب‌کشیه"
+      "Insurance is the reason for the rule about work.",
+      "The time limit is for moving out."
      ]
     }
    ]
@@ -210,12 +210,12 @@
      ],
      "a": 2,
      "e": 2,
-     "x": "انبار با دمای کنترل‌شده، اندازه کوچیک: ۱۳۹. چهار عدد شنیدی و باید بفهمی هر کدوم مال چیه.",
+     "x": "The small unit with climate control is $139. You hear four numbers, so note what each one is for.",
      "w": [
-      "قیمت انبار معمولی که به درد چوب نمی‌خوره",
-      "این سقف بودجه‌شونه، نه قیمت",
+      "This is the regular unit. It gets too hot for wood.",
+      "This is his limit, not a price.",
       "",
-      "قیمت اندازه بزرگ‌تر، بالاتر از بودجه"
+      "This is the bigger unit, over his limit."
      ]
     },
     {
@@ -228,11 +228,11 @@
      ],
      "a": 3,
      "e": 6,
-     "x": "انبار بزرگ می‌گیرن، نصفش خالی می‌مونه و دیگه عوضش نمی‌کنن.",
+     "x": "They rent a big unit, fill half of it, and never change it.",
      "w": [
-      "باشگاه شوخی مرد بود",
-      "این پیشنهاد خودش بود",
-      "گفت مشکل برعکسه: «the opposite»",
+      "The gym is the man's joke about himself.",
+      "Moving across the hall is her suggestion.",
+      "She says the mistake is the opposite.",
       ""
      ]
     },
@@ -246,12 +246,12 @@
      ],
      "a": 0,
      "e": 10,
-     "x": "آسانسور ساعت نه خاموش میشه. «plan around it» یعنی کارت رو با اون تنظیم کن.",
+     "x": "The elevator stops at nine. \"Plan around it\" means plan your time with that in mind.",
      "w": [
       "",
-      "گفت پایین اومدن حتی بدتره",
-      "شش فقط ساعت باز شدنه",
-      "یازده وقت بسته شدن دره، ولی توصیه‌ش درباره آسانسور بود"
+      "She says going down is even worse.",
+      "Six is only the opening time.",
+      "Eleven is when the gate closes. Her advice is about the elevator."
      ]
     }
    ]
@@ -342,19 +342,19 @@
     {
      "q": "What does the woman say about her company's insurance?",
      "o": [
-      "It would be of no use to him.",
+      "It would be of no use to him",
       "It must be bought with the unit",
       "It would cover up to $2,000 of guitars",
       "It is cheaper than his own policy"
      ],
      "a": 0,
      "e": 3,
-     "x": "سازها رو پوشش نمیده. نصف اول جمله (دو هزار دلار) تله‌ست.",
+     "x": "Her insurance does not cover instruments. The $2,000 limit is the trap.",
      "w": [
       "",
-      "گفت بیمه خودت رو صدا کن",
-      "سقف دو هزار هست، ولی ساز رو اصلاً پوشش نمیده",
-      "مقایسه قیمت نکرد"
+      "She tells him to call his own company.",
+      "The limit is $2,000, but instruments are not covered at all.",
+      "She does not compare prices."
      ]
     },
     {
@@ -367,12 +367,12 @@
      ],
      "a": 1,
      "e": 8,
-     "x": "برای تخفیف از اول ماه شروع می‌کنه، پس یک شب گیتارها تو پذیرایی می‌مونن.",
+     "x": "To get the discount he starts on the first, so the guitars stay home for one night.",
      "w": [
-      "کارت رو همونجا داد",
+      "He pays at once.",
       "",
-      "اگه سی‌ام شروع کنه تخفیف رو از دست میده",
-      "گفت «I'm not thinking»"
+      "If he starts on the thirtieth, he loses the discount.",
+      "He says \"I'm not thinking.\""
      ]
     }
    ]

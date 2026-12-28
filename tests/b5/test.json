@@ -138,11 +138,11 @@
      ],
      "a": 3,
      "e": 2,
-     "x": "گوجه‌ها غیب شدن.",
+     "x": "All the red tomatoes are gone.",
      "w": [
-      "سوپ وقتی اومد که قبلاً آنفولانزا داشت",
-      "برعکس، در رو هم بسته بودن",
-      "راکون فقط یه حدس بود و رد شد",
+      "The soup came when she already had the flu.",
+      "The person even closed the gate.",
+      "Raccoons were only a guess.",
       ""
      ]
     },
@@ -151,17 +151,17 @@
      "o": [
       "Animals do not eat red tomatoes",
       "She saw a person near the gate",
-      "There was no damage left behind.",
+      "There was no damage left behind",
       "The garden is protected by a lock"
      ],
      "a": 2,
      "e": 6,
-     "x": "راکون‌ها همه جا رو به هم می‌ریزن، ولی اینجا مرتب بوده.",
+     "x": "Raccoons make a mess, and this was neat.",
      "w": [
-      "گفته نشد",
-      "کسی رو ندیده",
+      "Nobody says this.",
+      "She did not see anybody.",
       "",
-      "قفلی نیست، می‌خواست بخره"
+      "There is no lock. She wanted to buy one."
      ]
     },
     {
@@ -169,35 +169,35 @@
      "o": [
       "They were away in Seattle at the time",
       "They already have a garden of their own",
-      "They may not know who owns the garden.",
+      "They may not know who owns the garden",
       "They have been kind to the woman"
      ],
      "a": 2,
      "e": 11,
-     "x": "شاید فکر کردن مال کل ساختمونه، چون تابلویی نیست.",
+     "x": "There is no sign, so they may think it belongs to the building.",
      "w": [
-      "خود مرد سیاتل بود",
-      "گفته نشد",
+      "The man was in Seattle.",
+      "Nobody says this.",
       "",
-      "این رو خود زن گفت"
+      "The woman says this, not the man."
      ]
     },
     {
      "q": "How has the woman been behaving toward her new neighbour?",
      "o": [
       "She has been helping with her children",
-      "She has been acting suspicious of her.",
+      "She has been acting suspicious of her",
       "She has been avoiding her completely",
       "She has been bringing her soup"
      ],
      "a": 1,
      "e": 14,
-     "x": "«funny looks» یعنی نگاه مشکوک، نه خنده‌دار.",
+     "x": "\"Funny looks\" are looks of suspicion.",
      "w": [
-      "فقط گفت سه تا بچه دارن",
+      "She only says they have three children.",
       "",
-      "گفت نگاه‌های عجیب می‌کنم، نه فرار",
-      "همسایه برای اون سوپ آورده بود"
+      "She looks at her in a strange way, but she does not avoid her.",
+      "The neighbour brought her soup."
      ]
     },
     {
@@ -210,11 +210,11 @@
      ],
      "a": 3,
      "e": 15,
-     "x": "یه ردیف خالی رو به همسایه‌های جدید میدن.",
+     "x": "They will offer the new neighbours a row at the back.",
      "w": [
-      "فکر قبلی زن بود که کنار گذاشت",
-      "نمی‌خوان متهم کنن",
-      "فقط گفتن تابلو نیست",
+      "She was going to buy a lock, but she changes her mind.",
+      "They do not want to accuse anyone.",
+      "They only notice that there is no sign.",
       ""
      ]
     }

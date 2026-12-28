@@ -92,15 +92,15 @@
       "The day of the week is incorrect",
       "The colours are not what she wanted",
       "The name of the festival is misspelled",
-      "The date is incorrect."
+      "The date is incorrect"
      ],
      "a": 3,
      "e": 8,
-     "x": "جشن شنبه دومه. پس «third» غلطه، نه «Saturday». اول مکالمه عمداً گولت می‌زنه.",
+     "x": "The festival is on Saturday the second. The day is right and the number is wrong. The start of the talk makes you think the opposite.",
      "w": [
-      "اول این‌طور به نظر میاد، ولی شنبه درسته و عدد غلطه",
-      "گفت از انتظارش هم بهتره",
-      "غلط املایی مال یه مدرسه بود",
+      "It sounds like this at first, but Saturday is right.",
+      "She says the colours are better than she hoped.",
+      "The spelling mistake was at a school.",
       ""
      ]
     },
@@ -110,34 +110,34 @@
       "The printer misread her file",
       "The committee gave her the wrong date",
       "The city changed the day of the event",
-      "The woman reused an old design."
+      "The woman reused an old design"
      ],
      "a": 3,
      "e": 5,
-     "x": "از طرح پارسال کپی کرده و کامل عوضش نکرده.",
+     "x": "She copied last year's banner and did not change everything.",
      "w": [
-      "فایل خودش همین بود",
-      "کمیته فقط متوجه نشد",
-      "شهرداری فقط نصبش می‌کنه",
+      "The printer used her file.",
+      "The committee just did not notice.",
+      "The city only hangs it up.",
       ""
      ]
     },
     {
      "q": "What does the woman say about her role on the committee?",
      "o": [
-      "She does not feel suited to it.",
+      "She does not feel suited to it",
       "She was hoping to be in charge of it",
       "She is responsible only for the food",
       "She has done it for several years"
      ],
      "a": 0,
      "e": 9,
-     "x": "«not cut out for» یعنی به درد این کار نمی‌خورم.",
+     "x": "\"Not cut out for\" means not the right person for a job.",
      "w": [
       "",
-      "فقط برای ساندویچ اومده بود",
-      "به این خاطر وارد شد، ولی الان بنر هم گردنشه",
-      "گفته نشد"
+      "She only came to bring sandwiches.",
+      "She joined for that, but now she does more.",
+      "Nobody says this."
      ]
     }
    ]
@@ -240,19 +240,19 @@
     {
      "q": "Why don't the speakers choose to print a new banner?",
      "o": [
-      "It would not be finished in time.",
+      "It would not be finished in time",
       "It would be too heavy for the truck",
       "It would need a different colour",
       "It would not survive the rain"
      ],
      "a": 0,
      "e": 1,
-     "x": "پنجشنبه ظهر آماده میشه، ولی نصب صبحه.",
+     "x": "It would be ready on Thursday at noon, but the city hangs it in the morning.",
      "w": [
       "",
-      "کامیون فقط برای نصبه",
-      "رنگ مشکلی نداره",
-      "بارون درباره چسب وصله مطرح شد"
+      "The truck is only for hanging it.",
+      "The colour is fine.",
+      "The rain question is about the glue."
      ]
     },
     {
@@ -260,17 +260,17 @@
      "o": [
       "It will look the same up close",
       "It will last only until Friday",
-      "It will hardly be noticeable.",
+      "It will hardly be noticeable",
       "It will have to be painted"
      ],
      "a": 2,
      "e": 4,
-     "x": "از خیابون معلوم نیست، فقط از خیلی نزدیک.",
+     "x": "From the street nobody can see it. Only up close can you see the edge.",
      "w": [
-      "از نزدیک لبه‌ش معلومه",
-      "چسبش از خود بنر هم بیشتر دووم میاره",
+      "Up close, you can see the edge.",
+      "The glue will last longer than the banner.",
       "",
-      "گفت «Please, no paint»"
+      "He says \"Please, no paint.\""
      ]
     },
     {
@@ -283,12 +283,12 @@
      ],
      "a": 1,
      "e": 11,
-     "x": "می‌خواست خودش پول بده که کسی نفهمه.",
+     "x": "She wanted to pay herself, so nobody would find out.",
      "w": [
-      "می‌خواست از جیب خودش بده",
+      "She wanted to use her own money.",
       "",
-      "بهش فکر کرد، ولی ترسید",
-      "این پیشنهاد مرد بود"
+      "She thought about it, but she was afraid.",
+      "That was the man's idea."
      ]
     }
    ]
@@ -404,30 +404,30 @@
      ],
      "a": 2,
      "e": 4,
-     "x": "تا عصر Whistler هست، پس بعد از بسته شدن از در کناری میاد.",
+     "x": "She is away until the evening, so she will come after closing and use the side door.",
      "w": [
-      "از ده آماده‌ست، ولی اون تا شب Whistler هست",
-      "این ساعت بستنه و اون هنوز نرسیده",
+      "It is ready then, but she is in Whistler.",
+      "That is closing time, and she will not be back yet.",
       "",
-      "بعدازظهر وصله رو می‌زنه و باید بمونه"
+      "He makes the patch today, and it needs time to set."
      ]
     },
     {
      "q": "What does the man imply about the posters?",
      "o": [
       "They should be taken down",
-      "They contain the same error.",
+      "They contain the same error",
       "They were badly printed by the school",
       "They cost more than the banner"
      ],
      "a": 1,
      "e": 8,
-     "x": "از همون متن استفاده شده، پس همون اشتباه رو دارن.",
+     "x": "Her nephew used the same text, so the posters have the same mistake.",
      "w": [
-      "گفت برچسب بزنن، نه جمعشون کنن",
+      "He says to put stickers on them.",
       "",
-      "کیفیت چاپ مطرح نبود",
-      "حرف قیمت نشد"
+      "Print quality is not the topic.",
+      "They do not talk about the price."
      ]
     }
    ]

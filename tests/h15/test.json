@@ -102,12 +102,12 @@
      ],
      "a": 2,
      "e": 1,
-     "x": "«run out» یعنی تموم کردم. یک رول دیگه می‌خواد.",
+     "x": "\"Run out\" means he has no more. He needs one more roll.",
      "w": [
-      "زنش کمک می‌کنه",
-      "می‌خواد همون رو ادامه بده",
+      "His wife is helping him.",
+      "He wants to finish with the same one.",
       "",
-      "پس نمیده"
+      "He wants more, not a refund."
      ]
     },
     {
@@ -116,15 +116,15 @@
       "He was sold fewer rolls than he ordered",
       "He made mistakes when cutting it",
       "He measured the walls incorrectly",
-      "Some paper is lost when matching the design."
+      "Some paper is lost when matching the design"
      ],
      "a": 3,
      "e": 8,
-     "x": "برای جور شدن طرح پرنده‌ها هر بار یه تیکه دور ریخته میشه.",
+     "x": "You must match the birds, so you throw away a piece each time.",
      "w": [
-      "هشت تا خرید و هشت تا گرفت",
-      "خودش فکر می‌کرد بد بریده، ولی طبیعیه",
-      "زن گفت «It's not your measuring»",
+      "He bought eight and got eight.",
+      "He thought so, but it is normal.",
+      "She says \"It's not your measuring.\"",
       ""
      ]
     },
@@ -138,12 +138,12 @@
      ],
      "a": 0,
      "e": 12,
-     "x": "آبی هر سری کمی فرق داره و خط روی دیوار می‌افته.",
+     "x": "The blue is a little different in each batch.",
      "w": [
       "",
-      "شماره طرح جداست",
-      "گفته نشد",
-      "گفته نشد"
+      "The pattern number is different.",
+      "Nobody says this.",
+      "Nobody says this."
      ]
     }
    ]
@@ -247,18 +247,18 @@
      "q": "Why can't the woman see the number on the man's photo?",
      "o": [
       "The photo was taken by his brother",
-      "The photo shows the wrong side.",
+      "The photo shows the wrong side",
       "The photo shows only the ceiling",
       "The photo is too blurry"
      ],
      "a": 1,
      "e": 7,
-     "x": "شماره پشت کاغذه و عکس از روئه.",
+     "x": "The number is on the back, and the photo shows the front.",
      "w": [
-      "برای نشون دادن به برادرش گرفته بود",
+      "He took it to show his brother.",
       "",
-      "سقف هم معلومه، ولی مشکل این نبود",
-      "زوم کرد و پرنده‌ها رو دید"
+      "You can see the ceiling, but that is not the problem.",
+      "She can see the birds clearly."
      ]
     },
     {
@@ -271,12 +271,12 @@
      ],
      "a": 0,
      "e": 9,
-     "x": "بار سوم رسیده و بعدش چیزی نیومده، خرید هم هفتم بوده.",
+     "x": "The delivery came on the third, and he bought it on the seventh.",
      "w": [
       "",
-      "فروش فقط شماره طرح رو نشون میده",
-      "بسته‌بندی پاره دلیل کنار گذاشتنه",
-      "پیشنهاد داد، ولی دستش بند بود"
+      "The sale only shows the pattern.",
+      "The torn wrapping is why she put them aside.",
+      "She suggests it, but his wife's hands are full."
      ]
     },
     {
@@ -285,15 +285,15 @@
       "They are cheaper as a pair",
       "He plans to cover the ceiling",
       "His brother wants one",
-      "He wants to be safe."
+      "He wants to be safe"
      ],
      "a": 3,
      "e": 14,
-     "x": "سقف کجه و شاید بیشتر لازم بشه.",
+     "x": "The ceiling is not straight, so he may need more.",
      "w": [
-      "هر کدوم چهل",
-      "سقف کجه، نمی‌خواد کاغذش کنه",
-      "گفته نشد",
+      "Each one is $40.",
+      "He is not papering the ceiling.",
+      "Nobody says this.",
       ""
      ]
     }
@@ -404,12 +404,12 @@
      ],
      "a": 1,
      "e": 0,
-     "x": "یه نوار خوب از گوشه میره بالای شومینه و رول جدید میره گوشه.",
+     "x": "He moves a good strip to the fireplace, and the new one goes in the corner.",
      "w": [
-      "چهار ساعت زمان خشک شدن چسبه",
+      "Four hours is for the glue.",
       "",
-      "رول رو لازم داره",
-      "اونجا جای خالیه، ولی جلوی چشمه"
+      "He needs it now.",
+      "That is the empty place, but everybody looks there."
      ]
     },
     {
@@ -417,17 +417,17 @@
      "o": [
       "His wife is about to leave",
       "The sun will damage the colours",
-      "The glue will soon be too dry.",
+      "The glue will soon be too dry",
       "The shop closes at noon"
      ],
      "a": 2,
      "e": 6,
-     "x": "از نه صبح تا یک. بعدش کاغذ پاره میشه.",
+     "x": "The glue sets in four hours: from nine until one.",
      "w": [
-      "گفته نشد",
-      "آفتاب فقط خشک شدن رو سریع‌تر می‌کنه",
+      "Nobody says this.",
+      "The sun only makes the glue dry faster.",
       "",
-      "ساعت یک ربع به دوازدهه، ولی حرف بسته شدن نشد"
+      "It is a quarter to twelve, but nobody says the shop closes."
      ]
     }
    ]

@@ -102,12 +102,12 @@
      ],
      "a": 0,
      "e": 5,
-     "x": "یک روز اضافه رو قبول داره، ولی ۱۱۲ دلار اضافه رو نه.",
+     "x": "He agrees to pay for one more day, but not $112 more.",
      "w": [
       "",
-      "گفت این رو قبول داره: «I'm not trying to get out of that»",
-      "فقط گفت از قبل پرداخت کرده",
-      "پرواز کنسل شد، ولی شکایتش درباره اون نیست"
+      "He says \"I'm not trying to get out of that.\"",
+      "He only says that he paid in advance.",
+      "His flight was cancelled, but he is not complaining about that."
      ]
     },
     {
@@ -116,15 +116,15 @@
       "He stayed eight days instead of seven",
       "He arrived before the lot had opened",
       "He lost his online booking",
-      "He parked in a different area."
+      "He parked in a different area"
      ],
      "a": 3,
      "e": 8,
-     "x": "تو پارکینگ روزانه (آبی) پارک کرده، نه اکونومی (سبز).",
+     "x": "He parked in the daily lot (blue), not in economy (green).",
      "w": [
-      "یک روز اضافه هست، ولی اختلاف اصلی از اون نیست",
-      "پنج صبح رسید، ولی دلیل نبود",
-      "رزرو دستشه",
+      "He did stay one more day, but that is only $12.",
+      "He came at five in the morning, but that is not the reason.",
+      "He has the booking with him.",
       ""
      ]
     },
@@ -134,15 +134,15 @@
       "He told drivers which lot they were entering",
       "He should have closed the gate",
       "He was not an airport employee",
-      "He caused other drivers the same trouble."
+      "He caused other drivers the same trouble"
      ],
      "a": 3,
      "e": 12,
-     "x": "«You're not the first» یعنی بقیه هم همین‌طور هدایت شدن.",
+     "x": "\"You're not the first\" means other drivers had the same problem.",
      "w": [
-      "برعکس: «nobody told you»",
-      "در به خاطر آسفالت بسته بود",
-      "حرفی از کارمند نبودنش نزد",
+      "The opposite: nobody told the drivers.",
+      "The gate was closed for repaving.",
+      "She does not say this.",
       ""
      ]
     }
@@ -235,18 +235,18 @@
      "q": "Why can't the woman charge the economy rate?",
      "o": [
       "Her supervisor told her not to",
-      "Another business operates that lot.",
+      "Another business operates that lot",
       "The roadwork has raised the price",
       "The man did not use his booking"
      ],
      "a": 1,
      "e": 1,
-     "x": "شرکت جداییه. «run by» یعنی اداره شدن توسط.",
+     "x": "\"Run by\" means managed by. The daily lot belongs to another company.",
      "w": [
-      "سرپرست رفته خونه و چیزی نگفته",
+      "Her supervisor has gone home and said nothing.",
       "",
-      "آسفالت باعث اشتباه شد، نه گرونی",
-      "به همین دلیل ۸۴ رو کم کرد"
+      "The roadwork caused the mistake, not the price.",
+      "That is why she takes off the $84."
      ]
     },
     {
@@ -259,12 +259,12 @@
      ],
      "a": 0,
      "e": 5,
-     "x": "«less» یعنی منهای. فقط ۱۲ دلار برای روز اضافه می‌مونه.",
+     "x": "\"Less\" means minus. He pays only $12 for the extra day.",
      "w": [
       "",
-      "مبلغیه که پس می‌گیره (۱۱۲ منهای ۱۲)",
-      "پول رزرو اولیه‌ست",
-      "مبلغیه که الان باید بده و بیشترش برمی‌گرده"
+      "This is what he gets back (112 - 12).",
+      "This was the first booking.",
+      "He pays this now, and gets most of it back."
      ]
     },
     {
@@ -272,17 +272,17 @@
      "o": [
       "They are often turned down at first",
       "They are too much trouble for most people",
-      "They have a good chance of success.",
+      "They have a good chance of success",
       "They normally take a full month"
      ],
      "a": 2,
      "e": 5,
-     "x": "تا حالا نشنیده یکیش رد بشه، یعنی شانس بالاست.",
+     "x": "She has not heard of one being refused, so his chance is good.",
      "w": [
-      "حتی یکی هم رد نشده",
-      "خودش بیشتر فرم رو پر می‌کنه",
+      "She says none was turned down.",
+      "She fills in most of the form for him.",
       "",
-      "رسماً تا ۳۰ روز، ولی معمولاً حدود ده روز"
+      "Officially up to 30 days, but usually about ten."
      ]
     }
    ]
@@ -381,17 +381,17 @@
      "o": [
       "She will fill out the rest of the form",
       "He does not have an email account",
-      "He might miss a message sent to his.",
+      "He might miss a message sent to his",
       "She made the original booking"
      ],
      "a": 2,
      "e": 5,
-     "x": "اونقدر پیام نخونده داره که ممکنه ایمیل رو نبینه و پرونده بسته بشه.",
+     "x": "He has 4,000 unread messages, so he could miss the email.",
      "w": [
-      "کارمند بیشترش رو پر کرد",
-      "داره، با چهار هزار پیام نخونده",
+      "The woman fills in the form.",
+      "He has an account, but it is full of unread mail.",
       "",
-      "همچین چیزی گفته نشد"
+      "Nobody says this."
      ]
     },
     {
@@ -404,12 +404,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "برگه رو جلوی دوربین درِ دورتر، سمت چپ، نشون میده.",
+     "x": "He shows a paper pass to the camera at the far gate, on the left.",
      "w": [
-      "شماره رزرو برای فرم بود",
+      "The booking number is for the form.",
       "",
-      "گفت سراغ دستگاه نرو",
-      "این ساعت کسی اونجا نیست"
+      "She says \"Don't go back to the machine.\"",
+      "Nobody is there at this hour."
      ]
     }
    ]

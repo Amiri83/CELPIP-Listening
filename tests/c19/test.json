@@ -146,15 +146,15 @@
       "Customers will begin to arrive in August",
       "The knives are only rented until August",
       "The workers leave at the end of July",
-      "Later trimming would harm next year's growth."
+      "Later trimming would harm next year's growth"
      ],
      "a": 3,
      "e": 4,
-     "x": "اگه تا اوت صبر کنن جوانه سال بعد رو نمی‌زنه.",
+     "x": "In August it is too late: there would be no buds for next year.",
      "w": [
-      "مشتری کریسمس میاد",
-      "گفته نشد",
-      "گفته نشد",
+      "Customers come at Christmas.",
+      "Nobody says this.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -168,12 +168,12 @@
      ],
      "a": 2,
      "e": 6,
-     "x": "زرد: امسال فروخته میشن. چهار حالت روبان رو باید جدا نگه داری.",
+     "x": "Yellow trees are sold this year. Note all four ribbon rules.",
      "w": [
-      "زیادی جوونن، دست نزن",
-      "سال بعد، اگه وقت شد",
+      "White is too young. Do not touch them.",
+      "These are next year's, if there is time.",
       "",
-      "قرمز یعنی زنبور"
+      "Red means wasps."
      ]
     },
     {
@@ -186,11 +186,11 @@
      ],
      "a": 3,
      "e": 10,
-     "x": "چپ‌دسته، پس پای راست.",
+     "x": "He is left-handed, so the guard goes on the opposite leg.",
      "w": [
-      "چپ‌دسته، پس پای مخالف",
-      "فقط یکی",
-      "«arm» فقط اندازه چاقو بود",
+      "It is always the other leg.",
+      "Only one leg.",
+      "\"Arm\" is about the length of the knife.",
       ""
      ]
     },
@@ -199,17 +199,17 @@
      "o": [
       "That is where the customers stand",
       "He must count how many are finished",
-      "Mistakes are easier to see from there.",
+      "Mistakes are easier to see from there",
       "He can rest in the shade there"
      ],
      "a": 2,
      "e": 12,
-     "x": "از نزدیک همه خوبن، از دور کجی معلوم میشه.",
+     "x": "Up close they all look fine. From far away you see mistakes.",
      "w": [
-      "گفته نشد",
-      "گفته نشد",
+      "Nobody says this.",
+      "Nobody says this.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     },
     {
@@ -222,12 +222,12 @@
      ],
      "a": 0,
      "e": 14,
-     "x": "امروز بیست تا کافیه.",
+     "x": "Twenty is enough today.",
      "w": [
       "",
-      "اگه بخواد صدتا بزنه مچش آسیب می‌بینه",
-      "هدف ماه جولای",
-      "گفته نشد"
+      "If he does a hundred, he will hurt his wrist.",
+      "Two hundred is for July.",
+      "Nobody says this."
      ]
     },
     {
@@ -240,12 +240,12 @@
      ],
      "a": 1,
      "e": 18,
-     "x": "روبان قرمز می‌بنده و Walter میاد.",
+     "x": "Tie a red ribbon and walk away. Walter comes.",
      "w": [
-      "تکون دادن فقط برای فهمیدنه",
+      "You shake it only to check.",
       "",
-      "مال سرگیجه‌ست",
-      "گفته نشد"
+      "That is for feeling dizzy.",
+      "Nobody says this."
      ]
     }
    ]

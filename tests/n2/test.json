@@ -1,0 +1,190 @@
+{
+ "id": "n2",
+ "task": 4,
+ "hard": 1,
+ "title": "A library without shelves",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 99.4,
+   "lines": [
+    [
+     0,
+     "The town of Easton Falls has opened what it calls a library of things, and there isn't a single book in it.",
+     0.4,
+     7.42
+    ],
+    [
+     0,
+     "Instead, residents can borrow items such as ladders, sewing machines, camping stoves, and even a wedding tent.",
+     7.75,
+     15.77
+    ],
+    [
+     0,
+     "The service is run from the basement of the old fire hall, which had been empty for six years.",
+     16.09,
+     21.96
+    ],
+    [
+     0,
+     "It was started by two neighbours, Priti Shah and Glenn Ostrow, who discovered that they had each bought the same carpet cleaner in the same week.",
+     22.43,
+     31.76
+    ],
+    [
+     0,
+     "Shah said that most people use a power drill for less than fifteen minutes in its entire life.",
+     32.22,
+     38.11
+    ],
+    [
+     0,
+     "The town council turned down their first request for money in 2023, so the pair collected donated items in Ostrow's garage for a year to prove that people were interested.",
+     38.37,
+     51.25
+    ],
+    [
+     0,
+     "By last spring, they had more than nine hundred members, and the council changed its mind.",
+     51.56,
+     57.57
+    ],
+    [
+     0,
+     "Membership costs twenty-five dollars a year, and most items can be kept for a week.",
+     57.96,
+     63.57
+    ],
+    [
+     0,
+     "Late items are charged at one dollar a day, but Ostrow said that so far, almost everything has come back on time, and often cleaner than when it left.",
+     63.92,
+     74.67
+    ],
+    [
+     0,
+     "The most popular item is not a tool at all, but a machine for making popcorn, which is reserved until February.",
+     75.11,
+     83.15
+    ],
+    [
+     0,
+     "Volunteers check and repair every item when it is returned.",
+     83.43,
+     87.31
+    ],
+    [
+     0,
+     "Shah says the group now has more volunteers than it can use, but what it badly needs is storage space.",
+     87.6,
+     94.62
+    ],
+    [
+     0,
+     "The service is open on Wednesday evenings and Saturday mornings.",
+     95.1,
+     99.09
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The library of things was created after two people",
+     "o": [
+      "needed a tent for a wedding.",
+      "found an empty building.",
+      "lost their jobs at a library.",
+      "bought identical items."
+     ],
+     "a": 3,
+     "e": 3,
+     "x": "They both bought the same machine and saw that it was a waste.",
+     "w": [
+      "A wedding tent is only one of the items.",
+      "The fire hall came later.",
+      "The report does not say this.",
+      ""
+     ]
+    },
+    {
+     "q": "In 2023, the town council",
+     "o": [
+      "agreed to support the project.",
+      "gave the group a building.",
+      "asked for a list of members.",
+      "refused to pay for the project."
+     ],
+     "a": 3,
+     "e": 5,
+     "x": "\"Turned down\" means refused.",
+     "w": [
+      "It changed its mind later, not in 2023.",
+      "The council helped only after last spring.",
+      "The group had members later, but nobody asked for a list.",
+      ""
+     ]
+    },
+    {
+     "q": "The project was first run from",
+     "o": [
+      "the basement of a fire hall.",
+      "a private garage.",
+      "a school gym.",
+      "the town library."
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "Now it is in the fire hall, but it started in Ostrow's garage.",
+     "w": [
+      "That is where it is now.",
+      "",
+      "This is not in the report.",
+      "It has no connection with the town library."
+     ]
+    },
+    {
+     "q": "According to Ostrow, people who borrow items usually",
+     "o": [
+      "return them in good condition.",
+      "pay the late charge.",
+      "ask for help with repairs.",
+      "keep them for only a day."
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "Items come back on time, and sometimes cleaner.",
+     "w": [
+      "",
+      "He says almost everything comes back on time.",
+      "Volunteers check the items after they come back.",
+      "They can keep them for a week."
+     ]
+    },
+    {
+     "q": "What the group needs most is",
+     "o": [
+      "more money from the council.",
+      "more volunteers.",
+      "more room.",
+      "more popcorn machines."
+     ],
+     "a": 2,
+     "e": 11,
+     "x": "The word \"but\" shows the real need: storage space.",
+     "w": [
+      "The report does not say this.",
+      "It has more volunteers than it can use.",
+      "",
+      "The machine is popular, but this is not the main need."
+     ]
+    }
+   ]
+  }
+ ]
+}

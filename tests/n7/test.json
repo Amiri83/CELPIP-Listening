@@ -1,0 +1,196 @@
+{
+ "id": "n7",
+ "task": 4,
+ "hard": 1,
+ "title": "A cooler for medicine",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 81.8,
+   "lines": [
+    [
+     0,
+     "Three students at Wexley College have won a national prize for an invention that could keep medicine cold in places without electricity.",
+     0.4,
+     8.57
+    ],
+    [
+     0,
+     "The device looks like an ordinary clay flowerpot.",
+     8.87,
+     11.75
+    ],
+    [
+     0,
+     "It is actually two pots, one inside the other, with wet sand packed between them.",
+     12.22,
+     16.83
+    ],
+    [
+     0,
+     "As the water in the sand dries, it pulls heat out of the inner pot, and keeps it at about eight degrees.",
+     17.25,
+     23.09
+    ],
+    [
+     0,
+     "The basic idea is thousands of years old, and has long been used to store vegetables.",
+     23.46,
+     28.77
+    ],
+    [
+     0,
+     "What the students added was a small sensor, powered by a battery the size of a coin, which sends a text message when the sand needs more water.",
+     29.2,
+     37.92
+    ],
+    [
+     0,
+     "Team leader Hannah Osei said that the idea came from her grandmother, a nurse, who once had to throw away a month's supply of insulin after a power failure.",
+     38.34,
+     48.11
+    ],
+    [
+     0,
+     "Each unit costs about nineteen dollars to make.",
+     48.46,
+     51.07
+    ],
+    [
+     0,
+     "The judges praised the team for keeping the design simple.",
+     51.45,
+     54.72
+    ],
+    [
+     0,
+     "Professor Ian Lund, who supervised the project, admitted that he had tried to talk the students into adding a solar panel.",
+     55.03,
+     62.3
+    ],
+    [
+     0,
+     "They refused, and he now says that they were right, because every extra part is something that can break.",
+     62.78,
+     68.59
+    ],
+    [
+     0,
+     "The prize is worth forty thousand dollars.",
+     68.84,
+     71.19
+    ],
+    [
+     0,
+     "The students plan to spend it on testing two hundred of the coolers in northern communities this summer.",
+     71.45,
+     76.82
+    ],
+    [
+     0,
+     "They have already turned down an offer from a company that wanted to buy the design.",
+     77.1,
+     81.48
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The students' device is based on",
+     "o": [
+      "a very old method.",
+      "a new kind of battery.",
+      "a type of refrigerator.",
+      "a solar panel."
+     ],
+     "a": 0,
+     "e": 4,
+     "x": "The pot method is ancient. The sensor is new.",
+     "w": [
+      "",
+      "The battery is small, but it is not the main idea.",
+      "It does not use electricity to cool.",
+      "They refused to add one."
+     ]
+    },
+    {
+     "q": "The sensor tells people when to",
+     "o": [
+      "move the pot indoors.",
+      "add water.",
+      "change the battery.",
+      "throw away the medicine."
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "It sends a text when the sand gets dry.",
+     "w": [
+      "This is not in the report.",
+      "",
+      "The message is about the sand.",
+      "That happened to the grandmother."
+     ]
+    },
+    {
+     "q": "Hannah Osei was inspired by",
+     "o": [
+      "a professor at her college.",
+      "a visit to a northern community.",
+      "something that happened to a relative.",
+      "her work as a nurse."
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "Her grandmother lost medicine in a power failure.",
+     "w": [
+      "The professor wanted a different design.",
+      "They will test it there this summer.",
+      "",
+      "Her grandmother was the nurse."
+     ]
+    },
+    {
+     "q": "Professor Lund now believes that",
+     "o": [
+      "the design should have a solar panel.",
+      "the students made a good decision.",
+      "the device has too many parts.",
+      "the students should accept the offer."
+     ],
+     "a": 1,
+     "e": 10,
+     "x": "He changed his mind.",
+     "w": [
+      "That was his first opinion.",
+      "",
+      "He says extra parts can break, so simple is good.",
+      "The offer came from a company."
+     ]
+    },
+    {
+     "q": "The prize money will be used to",
+     "o": [
+      "try out the invention.",
+      "pay for the students' studies.",
+      "start a company.",
+      "buy insulin for northern communities."
+     ],
+     "a": 0,
+     "e": 12,
+     "x": "\"Try out\" means test.",
+     "w": [
+      "",
+      "This sounds normal, but it is not what they plan.",
+      "This is not in the report.",
+      "They will test coolers there."
+     ]
+    }
+   ]
+  }
+ ]
+}

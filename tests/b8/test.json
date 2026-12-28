@@ -143,19 +143,19 @@
     {
      "q": "What does the woman think of the book?",
      "o": [
-      "She found it very exciting.",
+      "She found it very exciting",
       "She found it too long",
       "She found it hard to follow",
       "She thought the ending was weak"
      ],
      "a": 0,
      "e": 1,
-     "x": "«can't put it down» یعنی اونقدر جذابه که نمیشه ولش کرد.",
+     "x": "\"Can't put it down\" means it is so good that you can't stop.",
      "w": [
       "",
-      "چهارصد صفحه رو به عنوان تعداد گفت، نه شکایت",
-      "این مشکل مرده",
-      "گفت همه می‌خوان درباره پایانش حرف بزنن"
+      "She says 400 pages, but she does not complain.",
+      "This is the man's problem.",
+      "She says everybody will want to talk about the ending."
      ]
     },
     {
@@ -164,34 +164,34 @@
       "He began reading in the middle",
       "Some of the pages are missing",
       "He keeps falling asleep over it",
-      "Two characters share a name."
+      "Two characters share a name"
      ],
      "a": 3,
      "e": 6,
-     "x": "پدر و پسر هر دو Thomas ان. شجره‌نامه هم زیر برچسب کتابخونه‌ست.",
+     "x": "A father and a son are both called Thomas.",
      "w": [
-      "از اول خونده تا صفحه نود",
-      "صفحه‌ای کم نیست، برچسب روی شجره‌نامه‌ست",
-      "گفته نشد",
+      "He started at the beginning and is on page 90.",
+      "No pages are missing. A sticker covers the family tree.",
+      "Nobody says this.",
       ""
      ]
     },
     {
      "q": "Why does the woman want the man to come to the meeting?",
      "o": [
-      "A different opinion would help the discussion.",
+      "A different opinion would help the discussion",
       "Nobody else in the club is bringing any food",
       "The others would be offended",
       "He could explain the family tree"
      ],
      "a": 0,
      "e": 13,
-     "x": "ماه پیش همه موافق بودن و حرفی نموند. نظر مخالف لازمه.",
+     "x": "Last month everybody agreed, and there was nothing to discuss.",
      "w": [
       "",
-      "پنیر رو به شوخی گفت، دلیل اصلی بحثه",
-      "گفته نشد",
-      "خودش اصلاً ندیدتش"
+      "The cheese is her joke. The discussion is the real reason.",
+      "Nobody says this.",
+      "He has not even seen the family tree."
      ]
     },
     {
@@ -199,17 +199,17 @@
      "o": [
       "She enjoyed the book very much",
       "She is a wealthy woman",
-      "She has not really read the book.",
+      "She has not really read the book",
       "She has already told people the ending"
      ],
      "a": 2,
      "e": 15,
-     "x": "وقتی فقط پشت جلد رو خونده میگه «very rich».",
+     "x": "She says \"very rich\" when she has read only the back cover.",
      "w": [
-      "«very rich» ظاهراً تعریفه، ولی کنایه‌ست",
-      "«rich» اینجا درباره کتابه، نه پول",
+      "It sounds like praise, but the woman is being sarcastic.",
+      "\"Rich\" is about the book, not money.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     },
     {
@@ -222,12 +222,12 @@
      ],
      "a": 2,
      "e": 17,
-     "x": "برای اینکه پایان داستان لو نره، میره ظرف بشوره.",
+     "x": "He does not want to hear the ending, so he will do the dishes.",
      "w": [
-      "انتخاب بعدی نوبت اونه، ولی این زمان نه",
-      "ظرف می‌شوره، خونه نمیره",
+      "It is his turn to choose, but not at that moment.",
+      "He stays to do the dishes.",
       "",
-      "امشب صد صفحه می‌خونه، نه اونجا"
+      "He may read more tonight, not there."
      ]
     }
    ]

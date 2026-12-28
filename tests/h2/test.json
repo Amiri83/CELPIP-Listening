@@ -82,37 +82,37 @@
     {
      "q": "What problem is the man having with his new glasses?",
      "o": [
-      "He misjudges where things are.",
+      "He misjudges where things are",
       "He cannot read small print",
       "He sees everything as blurry",
       "He finds that they have cracked"
      ],
      "a": 0,
      "e": 3,
-     "x": "زمین اونجایی که فکر می‌کنه نیست، یعنی فاصله رو اشتباه تشخیص میده.",
+     "x": "The floor is not where he expects it, so he judges distance badly.",
      "w": [
       "",
-      "برعکس: حالا ریزترین نوشته رو می‌خونه",
-      "پرسید تاره؟ گفت «No»",
-      "عینک قدیمیش ترک داره"
+      "The opposite: he can read tiny print now.",
+      "She asks if things are blurry, and he says no.",
+      "His old glasses have a crack."
      ]
     },
     {
      "q": "Why is the man unwilling to wait longer?",
      "o": [
-      "His job depends on his eyesight.",
+      "His job depends on his eyesight",
       "He was told to come back in a week",
       "He was hurt when he fell at the bank",
       "His old glasses are broken"
      ],
      "a": 0,
      "e": 5,
-     "x": "راننده سرویس مدرسه‌ست و کارش با چشم و ایمنی بچه‌ها سروکار داره.",
+     "x": "He drives a school bus, so he must see well.",
      "w": [
       "",
-      "گفته بودن چند روز عادت لازم داره",
-      "فقط «my pride»، یعنی آسیبی ندید",
-      "ترک دارن، ولی باهاشون رانندگی می‌کنه"
+      "He was told to get used to them. Nobody said a week.",
+      "Only his pride was hurt.",
+      "They have a crack, but he still uses them to drive."
      ]
     },
     {
@@ -125,12 +125,12 @@
      ],
      "a": 1,
      "e": 8,
-     "x": "اگه بار اولش بود، سردرد طبیعی بود. چون سال‌ها استفاده کرده، پس مشکل از عینکه.",
+     "x": "A first pair often causes headaches. He has used this type for years, so the glasses are the problem.",
      "w": [
-      "شش هفت سال مدت استفاده از این نوعه",
+      "Six or seven years is how long he has used this type.",
       "",
-      "حرف فروش نبود",
-      "«reading part» قسمتی از عدسیه"
+      "She is not selling anything here.",
+      "The \"reading part\" is a part of the lens."
      ]
     }
    ]
@@ -211,35 +211,35 @@
      "o": [
       "The lenses are not strong enough",
       "The frames are too tight on his nose",
-      "The lenses were not positioned correctly.",
+      "The lenses were not positioned correctly",
       "The doctor wrote down the wrong numbers"
      ],
      "a": 2,
      "e": 2,
-     "x": "«off» یعنی سر جاش نیست. نسخه و قدرت درسته، جای مرکز عدسی اشتباهه.",
+     "x": "\"Off\" means in the wrong place. The strength is right, but the centres are too low.",
      "w": [
-      "گفت «The strength is right»",
-      "اون یه فریم دیگه بود که انتخابش نکرد",
+      "She says \"The strength is right\".",
+      "That was a different pair, and he did not choose it.",
       "",
-      "نسخه «perfect» بود"
+      "The prescription is perfect."
      ]
     },
     {
      "q": "What does the man say in defence of the employee?",
      "o": [
       "The holidays made everyone busy",
-      "The late change was his own decision.",
+      "The late change was his own decision",
       "The paperwork had taken too long",
       "The first pair had also been comfortable"
      ],
      "a": 1,
      "e": 7,
-     "x": "«To be fair» یعنی منصف باشیم: خودش لحظه آخر فریم رو عوض کرد.",
+     "x": "\"To be fair\" means he wants to be honest: he changed the frames himself.",
      "w": [
-      "خانم گفت، و درباره زمان ساخت بود",
+      "The woman says this about the first order.",
       "",
-      "فقط گفت کاغذها قبلاً پر شده بود",
-      "برعکس، بینی‌ش رو اذیت می‌کرد"
+      "He says the paperwork was already done.",
+      "The opposite: they pinched his nose."
      ]
     },
     {
@@ -247,17 +247,17 @@
      "o": [
       "It depends on the holidays",
       "It might become three weeks",
-      "It could be sooner.",
+      "It could be sooner",
       "It would cost extra"
      ],
      "a": 2,
      "e": 10,
-     "x": "زمان محتاطانه میده و ترجیح میده زودتر زنگ بزنه.",
+     "x": "She gives a safe number and hopes to call him earlier.",
      "w": [
-      "تعطیلات تموم شده",
-      "سه هفته مال دفعه قبل تو تعطیلات بود",
+      "The holidays are finished.",
+      "Three weeks was the last time, over the holidays.",
       "",
-      "گفت «at no charge»"
+      "She says \"at no charge\"."
      ]
     }
    ]
@@ -355,11 +355,11 @@
      ],
      "a": 3,
      "e": 3,
-     "x": "«lend» یعنی قرض دادن. یک ساعته از روی نسخه‌ش می‌سازه.",
+     "x": "\"Lend\" means give for a short time. She makes them in an hour.",
      "w": [
-      "گفت اون عدسی دیگه تولید نمیشه",
-      "ابزارفروشی فقط جاییه که تو این یک ساعت میره",
-      "برای رانندگی خطرناکه و عدسیش عوض میشه",
+      "That lens is not made any more.",
+      "He only goes there while he waits.",
+      "They are not safe for driving, and the lenses will be changed.",
       ""
      ]
     },
@@ -373,11 +373,11 @@
      ],
      "a": 3,
      "e": 9,
-     "x": "باید همونجا امتحان کنه و از پله بالا پایین بره.",
+     "x": "He must try them on and use the stairs before he leaves.",
      "w": [
-      "دقیقاً برعکس: «not a week later»",
-      "گفت «Nothing. Just bring them back»",
-      "همین الان اندازه گرفت",
+      "The opposite: \"not a week later\".",
+      "She says \"Nothing. Just bring them back.\"",
+      "She measures him right now.",
       ""
      ]
     }

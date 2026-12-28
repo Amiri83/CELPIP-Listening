@@ -162,30 +162,30 @@
      ],
      "a": 2,
      "e": 1,
-     "x": "اسمش «night market» هست، ولی از یازده صبح بازه.",
+     "x": "It is called a night market, but it opens at eleven.",
      "w": [
-      "جمعه، مشکلی نیست",
-      "دامپلینگ، روشنه",
+      "They agree on Friday.",
+      "It is dumplings, and that is clear.",
       "",
-      "وقت دکترش رو خودش می‌دونه"
+      "She knows her appointment."
      ]
     },
     {
      "q": "What does the man say about Heron Lane?",
      "o": [
       "It is named after a swan",
-      "It does not look like a real street.",
+      "It does not look like a real street",
       "It comes just before the theatre",
       "It is on the left side of Main"
      ],
      "a": 1,
      "e": 6,
-     "x": "شبیه ورودی پارکینگ خونه‌ست.",
+     "x": "It looks like a driveway.",
      "w": [
-      "اول گفت Swan، بعد تصحیح کرد",
+      "He says Swan first and then corrects it to Heron.",
       "",
-      "بعد از تئاتره",
-      "سمت راست"
+      "It is after the theatre.",
+      "It is on the right."
      ]
     },
     {
@@ -198,11 +198,11 @@
      ],
      "a": 3,
      "e": 12,
-     "x": "از صفی که جلوش هست.",
+     "x": "There is no sign, so look for the line.",
      "w": [
-      "گفته نشد",
-      "گاراژ ته کوچه‌ست، نه کنار تئاتر",
-      "گفت تابلو نداره",
+      "Nobody says this.",
+      "The garage is at the end of the lane.",
+      "He says it has no sign.",
       ""
      ]
     },
@@ -216,30 +216,30 @@
      ],
      "a": 0,
      "e": 16,
-     "x": "زودتر میره تو صف.",
+     "x": "He goes early and stands in line for both of them.",
      "w": [
       "",
-      "خودش تنها پیاده میاد",
-      "همون‌جا می‌خورن",
-      "تماس Denver مال زنه"
+      "She walks there alone.",
+      "They eat at the restaurant.",
+      "The call with Denver is hers."
      ]
     },
     {
      "q": "What does the man imply at the end?",
      "o": [
-      "The woman often says that she will pay.",
+      "The woman often says that she will pay",
       "He will lend her some cash",
       "He does not want to pay for lunch again",
       "The woman paid the last time"
      ],
      "a": 0,
      "e": 22,
-     "x": "یعنی هر دفعه میگه من میدم، ولی نمیشه.",
+     "x": "She always says \"I'll pay\", but it does not happen.",
      "w": [
       "",
-      "گفته نشد",
-      "داره می‌پردازه، فقط شوخی می‌کنه",
-      "برعکس، مرد پول داد"
+      "He does not offer this.",
+      "He is joking. He pays again.",
+      "He paid last time."
      ]
     }
    ]

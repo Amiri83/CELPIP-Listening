@@ -17,7 +17,7 @@ import java.util.zip.ZipInputStream;
 class Packs {
     static final String BASE = "https://raw.githubusercontent.com/Amiri83/CELPIP-Listening/packs/";
     private static final String PACK = "[a-z0-9-]{1,60}\\.zip";
-    private static final String MEDIA = "[a-z0-9_]{1,40}\\.(mp3|mp4)";
+    private static final String MEDIA = "[a-z0-9_]{1,40}\\.(mp3|mp4|png)";
 
     interface Progress { void at(long done); }
 
@@ -42,7 +42,7 @@ class Packs {
     }
 
     String savedData() throws IOException {
-        File f = new File(root, "data.json");
+        File f = new File(root, "data2.json");
         if (!f.exists()) return "";
         try (InputStream in = new FileInputStream(f)) {
             ByteArrayOutputStream out = new ByteArrayOutputStream();
@@ -53,8 +53,8 @@ class Packs {
 
     void fetchData() throws IOException {
         File tmp = new File(root, "data.tmp");
-        get("data.json", tmp, null, null);
-        rename(tmp, new File(root, "data.json"));
+        get("data2.json", tmp, null, null);
+        rename(tmp, new File(root, "data2.json"));
     }
 
     void install(String pack, String sha, Progress p) throws Exception {
@@ -80,13 +80,13 @@ class Packs {
         }
     }
 
-    /** Removes a pack; ids are the tests in it, separated by commas. */
+    /** Removes a pack; ids are the tests in it, separated by commas. Note pictures and recordings are separate packs. */
     synchronized void remove(String pack, String ids) {
         if (!pack.matches(PACK)) return;
         new File(root, pack + ".ok").delete();
         File[] all = media.listFiles();
         if (all != null) for (File f : all) for (String id : ids.split(","))
-            if (!id.isEmpty() && f.getName().startsWith(id + "_")) f.delete();
+            if (!id.isEmpty() && f.getName().startsWith(id + "_") && f.getName().endsWith(".png") == pack.startsWith("notes")) f.delete();
     }
 
     private static void get(String name, File to, MessageDigest md, Progress p) throws IOException {

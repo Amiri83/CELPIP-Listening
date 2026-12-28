@@ -152,70 +152,70 @@
       "The dog became very ill",
       "The dog damaged the bathtub",
       "The dog ran away while she was in the shower",
-      "The dog ate something he should not have."
+      "The dog ate something he should not have"
      ],
      "a": 3,
      "e": 5,
-     "x": "یه نون کامل خورد.",
+     "x": "He ate a whole loaf of bread.",
      "w": [
-      "گفت «Not at all»",
-      "شوخی: از تشنگی کل وان رو خورد",
-      "گفته نشد",
+      "She says \"Not at all.\"",
+      "\"He drank the bathtub\" is a joke about how thirsty he was.",
+      "Nobody says this.",
       ""
      ]
     },
     {
      "q": "Why did the woman call the vet?",
      "o": [
-      "She was worried about an ingredient.",
+      "She was worried about an ingredient",
       "She wanted to know what to feed him",
       "The dog would not drink any water",
       "The dog had fallen in the shower"
      ],
      "a": 0,
      "e": 7,
-     "x": "کشمش برای سگ خطرناکه، ولی نون نداشت.",
+     "x": "Raisins are dangerous for dogs, but there were none.",
      "w": [
       "",
-      "گفته نشد",
-      "برعکس، خیلی تشنه بود",
-      "خودش حموم بود"
+      "Nobody says this.",
+      "The opposite: he was very thirsty.",
+      "She was in the shower."
      ]
     },
     {
      "q": "Why does the woman blame herself?",
      "o": [
       "She fed the dog too much",
-      "She did not follow her friend's advice.",
+      "She did not follow her friend's advice",
       "She stayed in the shower too long",
       "She let the dog sleep on the bed"
      ],
      "a": 1,
      "e": 9,
-     "x": "دوستش گفته بود چیزی رو کانتر نذار.",
+     "x": "He told her not to leave food on the counter.",
      "w": [
-      "خودش برداشت",
+      "He took the bread himself.",
       "",
-      "پنج دقیقه بود",
-      "این مشکلی نبود"
+      "She was there for only five minutes.",
+      "This was not a problem."
      ]
     },
     {
      "q": "What does the woman imply about her husband?",
      "o": [
-      "He enjoyed having the dog there.",
+      "He enjoyed having the dog there",
       "He has agreed to get a dog",
       "He is afraid of dogs",
       "He refused to take the dog out"
      ],
      "a": 0,
      "e": 15,
-     "x": "خودش میگه صبر کنیم، ولی رفتارش نشون میده خوشش اومده.",
+     "x": "He says they should wait, but he walked the dog three times a day.",
      "w": [
       "",
-      "میگه صبر کنیم",
-      "فقط رفت رو مبل چون جا نبود",
-      "روزی سه بار برد"
+      "He says they should wait.",
+      "He moved to the couch because there was no room.",
+      "The opposite: he went three times a day."
      ]
     },
     {
@@ -228,12 +228,12 @@
      ],
      "a": 2,
      "e": 19,
-     "x": "جانونی قفل‌دار خریده، پس تصمیمش رو گرفته.",
+     "x": "She bought a bread box with a lock, so she has already decided.",
      "w": [
-      "فقط داره فکر می‌کنه",
-      "مرد می‌خواست این کار رو بکنه",
+      "She is only thinking about it.",
+      "The man was planning to do that.",
       "",
-      "گفت هنوز نگفتم"
+      "She says she has not told him yet."
      ]
     }
    ]

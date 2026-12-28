@@ -181,17 +181,17 @@
      "o": [
       "He is planning to buy the hotel",
       "He has taken something from the window",
-      "He is secretly judging the hotel.",
+      "He is secretly judging the hotel",
       "He is unhappy with his breakfast"
      ],
      "a": 2,
      "e": 0,
-     "x": "فکر می‌کنه منتقد هتله و مخفیانه نمره میده.",
+     "x": "She thinks he is a reviewer who writes about hotels.",
      "w": [
-      "پرسید چند ساله صاحبشین، ولی حدس زن چیز دیگه‌ست",
-      "فقط انگشت کشید",
+      "He asked how long they had owned it, but she thinks of something else.",
+      "He only ran his finger along it.",
       "",
-      "سه تا سفارش داد"
+      "He ordered three breakfasts."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 0,
      "e": 8,
-     "x": "فقط آخر هفته‌ها خونگیه و امروز سه‌شنبه‌ست.",
+     "x": "The bread is homemade only on weekends, and today is Tuesday.",
      "w": [
       "",
-      "گفته نشد",
-      "فقط سؤالش رو نقل کرد",
-      "گفت اتاق خوب رو می‌دادم"
+      "Nobody says this.",
+      "She only repeats his question.",
+      "She says what she would do, not that a room is free."
      ]
     },
     {
@@ -218,15 +218,15 @@
       "Reviewers should get the best room",
       "The bread is better than the toast",
       "The hotel does not need reviews",
-      "All guests should be treated the same."
+      "All guests should be treated the same"
      ],
      "a": 3,
      "e": 15,
-     "x": "باید با همه یکسان رفتار کرد.",
+     "x": "Every guest gets the same smile and the same coffee.",
      "w": [
-      "این حرف زنه",
-      "گفته نشد",
-      "گفته نشد",
+      "This is the woman's idea.",
+      "Nobody says this.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -240,30 +240,30 @@
      ],
      "a": 2,
      "e": 19,
-     "x": "نون سوخته رو جبران می‌کنه.",
+     "x": "He burned the toast, so he gives jam to say sorry.",
      "w": [
-      "گفته نشد",
-      "گفت «That's not for the reviewer»",
+      "Nobody says this.",
+      "He says \"That's not for the reviewer.\"",
       "",
-      "مربا مال پارساله، دلیل نبود"
+      "The jam is from last summer, but that is not the reason."
      ]
     },
     {
      "q": "What does the woman imply in her last remark?",
      "o": [
       "The painting should be sold to the guest who likes it",
-      "Nobody with good taste would like the painting.",
+      "Nobody with good taste would like the painting",
       "Reviewers never talk about paintings",
       "The guest has lied about his job"
      ],
      "a": 1,
      "e": 26,
-     "x": "یعنی کسی که از اون نقاشی خوشش بیاد نمی‌تونه منتقد باشه.",
+     "x": "She means a reviewer could never like that painting.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "گفته نشد",
-      "برعکس، حالا باور کرد"
+      "Nobody says this.",
+      "The opposite: now she believes him."
      ]
     }
    ]

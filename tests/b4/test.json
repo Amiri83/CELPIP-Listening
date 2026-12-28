@@ -156,11 +156,11 @@
      ],
      "a": 3,
      "e": 0,
-     "x": "۲۶ دقیقه شده و ۱۵ دقیقه وقت دارن.",
+     "x": "The talk was 26 minutes, and they have 15.",
      "w": [
-      "نظرسنجی قبلاً انجام شده",
-      "موضوع ارائه سایته، نه کارشون الان",
-      "بخش خنده‌دار رو باید کم کنن",
+      "The survey is finished.",
+      "The website is the topic of the talk.",
+      "They must cut the funny part.",
       ""
      ]
     },
@@ -174,30 +174,30 @@
      ],
      "a": 2,
      "e": 7,
-     "x": "سازش کردن: فقط یک نمودار، بقیه تو جزوه.",
+     "x": "They agree on one chart, and the rest goes in the handout.",
      "w": [
-      "گفته نشد",
-      "درباره ترتیب حرفی نشد",
+      "Nobody says this.",
+      "They do not talk about the order.",
       "",
-      "پیشنهاد اول زن بود، مرد مخالفت کرد"
+      "That was her first idea, but he did not agree."
      ]
     },
     {
      "q": "What does the woman think about the handout?",
      "o": [
       "It should have more charts in it",
-      "It probably will not be needed.",
+      "It probably will not be needed",
       "It will take too long to prepare",
       "It is the best way to answer Helen"
      ],
      "a": 1,
      "e": 9,
-     "x": "مرد گفت شاید کسی بپرسه. زن: کسی نمی‌پرسه، ولی باشه.",
+     "x": "He says somebody may ask. She says nobody will.",
      "w": [
-      "نمودارهای اضافی قراره بره اونجا، نظر مرد بود",
+      "The extra charts go there. That was his idea.",
       "",
-      "گفته نشد",
-      "Helen درباره هزینه می‌پرسه"
+      "Nobody says this.",
+      "Helen will ask about the cost."
      ]
     },
     {
@@ -210,30 +210,30 @@
      ],
      "a": 2,
      "e": 17,
-     "x": "«let's say so» یعنی همین رو بگیم: هنوز قیمت قطعی نداریم.",
+     "x": "\"Let's say so\" means tell the truth: they have no firm price yet.",
      "w": [
-      "کریسمس شوخی درباره عواقب حدس زدنه",
-      "قبلاً دو بار زنگ زده",
+      "Christmas is her joke about what happens if they guess.",
+      "He has already called twice.",
       "",
-      "گفت اگه حدس بزنیم گیر می‌افتیم"
+      "She says guessing will cause trouble."
      ]
     },
     {
      "q": "What does the woman suggest about Helen?",
      "o": [
-      "She enjoys the woman's stories.",
+      "She enjoys the woman's stories",
       "She does not like the man",
       "She usually misses presentations",
       "She is related to the woman"
      ],
      "a": 0,
      "e": 19,
-     "x": "یعنی Helen از داستان‌های عموش خوشش میاد، نه خود عمو.",
+     "x": "Helen likes the stories about her uncle.",
      "w": [
       "",
-      "گفت «She likes you»، نه اینکه از مرد بدش میاد",
-      "همیشه سؤال سخت می‌پرسه",
-      "«uncle» عموی زنه"
+      "He says \"She likes you.\" He does not say she dislikes him.",
+      "She always asks a hard question.",
+      "He is the woman's uncle."
      ]
     }
    ]

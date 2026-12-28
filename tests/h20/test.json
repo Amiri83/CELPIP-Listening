@@ -98,15 +98,15 @@
       "The guide failed to find any whales",
       "The boat was too crowded",
       "The guide was rude to a child",
-      "The guide was not honest."
+      "The guide was not honest"
      ],
      "a": 3,
      "e": 3,
-     "x": "مشکلش ندیدن نهنگ نیست، دروغ گفتنه.",
+     "x": "He does not mind that there was no whale. He minds the lie.",
      "w": [
-      "گفت این برام مهم نیست",
-      "همه رفتن یه طرف، ولی شکایت نبود",
-      "برعکس، با بچه‌ها خوب بود",
+      "He says he does not mind that.",
+      "Everyone rushed to one side, but he does not complain about it.",
+      "The guide was good with the kids.",
       ""
      ]
     },
@@ -115,35 +115,35 @@
      "o": [
       "He was afraid of the guide",
       "He had not read the small print",
-      "He did not want to upset a child.",
+      "He did not want to upset a child",
       "He was not sure what he had seen"
      ],
      "a": 2,
      "e": 7,
-     "x": "دختر کوچولو از خوشحالی گریه می‌کرد و دلش نیومد.",
+     "x": "A little girl was crying with happiness, and he did not want to hurt her.",
      "w": [
-      "گفته نشد",
-      "خونده بود",
+      "Nobody says this.",
+      "He read the small print.",
       "",
-      "با دوربین دید که تنه درخته"
+      "He used binoculars and saw a log."
      ]
     },
     {
      "q": "What does the man say in the guide's favour?",
      "o": [
       "He was an excellent captain",
-      "He was entertaining.",
+      "He was entertaining",
       "He apologized afterwards",
       "He knew a lot about whales"
      ],
      "a": 1,
      "e": 11,
-     "x": "انصاف داد: بامزه بود و با بچه‌ها خوب.",
+     "x": "He is fair: the guide was funny and good with children.",
      "w": [
-      "اصلاً کاپیتان نیست",
+      "He is not a captain at all.",
       "",
-      "چشمک زد",
-      "تنه درخت رو نهنگ معرفی کرد"
+      "He only winked.",
+      "He called a log a whale."
      ]
     }
    ]
@@ -240,19 +240,19 @@
     {
      "q": "Why does the woman want a written statement?",
      "o": [
-      "It would help the guide understand the problem.",
+      "It would help the guide understand the problem",
       "It would allow her to dismiss the guide",
       "It must be sent to the other passengers",
       "It is needed before she can give a refund"
      ],
      "a": 0,
      "e": 4,
-     "x": "اگه با کلمات خود مرد بخونه، متوجه اصل قضیه میشه.",
+     "x": "In the man's own words, the guide will understand the real problem.",
      "w": [
       "",
-      "گفت «You won't»",
-      "به بقیه فقط بلیت میده",
-      "مرد پول نمی‌خواد"
+      "She says \"You won't\" get him fired.",
+      "The others only get a free pass.",
+      "He does not want his money back."
      ]
     },
     {
@@ -261,15 +261,15 @@
       "It returns the price of the ticket",
       "It extends the trip by an hour",
       "It sends an email to apologize",
-      "It offers a second trip at no charge."
+      "It offers a second trip at no charge"
      ],
      "a": 3,
      "e": 10,
-     "x": "اگه نهنگ نبینی، دوباره مجانی میای.",
+     "x": "If there is no whale, you can come again for free.",
      "w": [
-      "پیشنهاد جداگانه برای همین مرد بود",
-      "گفته نشد",
-      "گفته نشد",
+      "She offers a refund only to him.",
+      "Nobody says this.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -278,17 +278,17 @@
      "o": [
       "He thinks it is completely honest",
       "He thinks it is too expensive",
-      "He accepts it, with some doubt.",
+      "He accepts it, with some doubt",
       "He wants her to explain the reason"
      ],
      "a": 2,
      "e": 13,
-     "x": "هر دو طرف رو گفت: مهربانانه‌ست، ولی نه صد در صد صادقانه.",
+     "x": "He sees both sides: it is kind, but not completely honest.",
      "w": [
-      "گفت کاملاً صادقانه نیست",
-      "گفته نشد",
+      "He says it is not completely honest.",
+      "Nobody says this.",
       "",
-      "سؤال کرد، ولی قبول کرد"
+      "He asks about it, but he agrees."
      ]
     }
    ]
@@ -398,18 +398,18 @@
      "q": "Why can't the man take the morning tour?",
      "o": [
       "The water is not calm at that time",
-      "He has agreed to watch a child compete.",
+      "He has agreed to watch a child compete",
       "He is leaving town in the morning",
       "His sister does not feel well on boats"
      ],
      "a": 1,
      "e": 5,
-     "x": "مسابقه شنای خواهرزاده هشت ساله‌ش.",
+     "x": "He promised to go to his nephew's swim meet.",
      "w": [
-      "برعکس، صبح آروم‌تره",
+      "The water is calmer in the morning.",
       "",
-      "یکشنبه صبح میره، نه شنبه",
-      "دلیل نیومدن خواهره"
+      "He leaves on Sunday morning.",
+      "His sister is not coming for this reason."
      ]
     },
     {
@@ -422,12 +422,12 @@
      ],
      "a": 0,
      "e": 8,
-     "x": "دو تا: خودش و پسر هشت ساله.",
+     "x": "Two passes: one for him and one for the eight-year-old.",
      "w": [
       "",
-      "فقط دو تا بلیت",
-      "شنبه خود زن راهنماست",
-      "خواهرش دریازده میشه"
+      "There are only two passes.",
+      "On Saturday the woman is the guide.",
+      "His sister gets seasick."
      ]
     }
    ]

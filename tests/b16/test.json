@@ -174,36 +174,36 @@
      "q": "What is the woman's problem?",
      "o": [
       "She does not like her new haircut",
-      "She is not dressed for the occasion.",
+      "She is not dressed for the occasion",
       "She has missed her turn",
       "She has left her scarf at home"
      ],
      "a": 1,
      "e": 2,
-     "x": "روز عکسه و پلیور گوزنی با دماغ چراغ‌دار پوشیده.",
+     "x": "It is photo day, and she has a reindeer sweater with a light-up nose.",
      "w": [
-      "عکس جدید می‌خواد چون موهاش عوض شده",
+      "She wants a new photo because her hair is different.",
       "",
-      "نوبتشون بعد از ناهاره",
-      "شال آبی همراهشه"
+      "Their turn is after lunch.",
+      "She has the blue scarf with her."
      ]
     },
     {
      "q": "Why won't the woman borrow a jacket from Bev?",
      "o": [
-      "They recently had a disagreement.",
+      "They recently had a disagreement",
       "The jacket is only for funerals",
       "Bev is away in Toronto",
       "The jacket is the wrong size"
      ],
      "a": 0,
      "e": 12,
-     "x": "«had words» یعنی دعوا کردیم. و همین دوشنبه بوده.",
+     "x": "\"Had words\" means they argued. It was on Monday.",
      "w": [
       "",
-      "اسمیه که خودش گذاشته، شوخی",
-      "زن Derek تورنتوئه",
-      "گفته نشد"
+      "That is only Bev's joke name for it.",
+      "The man's wife is in Toronto.",
+      "Nobody says this."
      ]
     },
     {
@@ -216,30 +216,30 @@
      ],
      "a": 1,
      "e": 17,
-     "x": "پلیور رو برعکس می‌کنه و شال می‌ندازه روش.",
+     "x": "She turns the sweater inside out and wears the scarf over it.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "هشت سال پیشه و نمی‌خوادش",
-      "چهل دقیقه راهه"
+      "It is eight years old, and she does not want it.",
+      "Home is forty minutes away."
      ]
     },
     {
      "q": "Why did the man look unhappy in his last photo?",
      "o": [
-      "Something bad had happened to him that day.",
+      "Something bad had happened to him that day",
       "He had argued with the photographer",
       "He does not like having his picture taken",
       "He had spilled soup on his tie"
      ],
      "a": 0,
      "e": 21,
-     "x": "زن به شوخی گفت انگار ماشینت رو دزدیدن. واقعاً دزدیده بودن!",
+     "x": "She jokes about a stolen car, and it was true!",
      "w": [
       "",
-      "گفته نشد",
-      "گفته نشد",
-      "سوپ مال امروزه"
+      "Nobody says this.",
+      "Nobody says this.",
+      "The soup is today."
      ]
     },
     {
@@ -247,17 +247,17 @@
      "o": [
       "The soup is too hot to eat",
       "His tie is the wrong colour",
-      "His own clothes are dirty.",
+      "His own clothes are dirty",
       "The time of the photo has changed"
      ],
      "a": 2,
      "e": 24,
-     "x": "سوپ گوجه ریخته رو کراواتش.",
+     "x": "There is tomato soup on his tie.",
      "w": [
-      "گفته نشد",
-      "لکه داره، نه رنگ اشتباه",
+      "Nobody says this.",
+      "It is dirty. The colour is not wrong.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     }
    ]

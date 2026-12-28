@@ -192,18 +192,18 @@
      "q": "Why will the woman's pie be in the fruit group?",
      "o": [
       "The crust contains cheese",
-      "The filling is made with apples.",
+      "The filling is made with apples",
       "It is the smallest group",
       "The open group is already full"
      ],
      "a": 1,
      "e": 6,
-     "x": "گروه بر اساس مواد داخله، نه خمیر.",
+     "x": "The group depends on the filling, not the crust.",
      "w": [
-      "پنیر ربطی نداره: «it goes by the filling»",
+      "The cheese in the crust does not matter.",
       "",
-      "شلوغ‌ترینه، بیشتر از نصف",
-      "گفته نشد"
+      "It is the biggest group.",
+      "Nobody says this."
      ]
     },
     {
@@ -211,17 +211,17 @@
      "o": [
       "They are usually too much like Grandmother's",
       "They have never won the contest",
-      "They can do well because few people enter them.",
+      "They can do well because few people enter them",
       "They are the most common kind in the contest"
      ],
      "a": 2,
      "e": 8,
-     "x": "کمتر از چیزی که فکر می‌کنی. اگه خوب باشه یادشون می‌مونه.",
+     "x": "People are afraid of apple, so a good one is remembered.",
      "w": [
-      "دلیل ترس مردمه",
-      "گفته نشد",
+      "That is why people are afraid.",
+      "Nobody says this.",
       "",
-      "«Fewer than you'd think»"
+      "\"Fewer than you'd think.\""
      ]
     },
     {
@@ -234,12 +234,12 @@
      ],
      "a": 1,
      "e": 10,
-     "x": "سی امتیاز مال خمیره و زیرش خمیر می‌مونه.",
+     "x": "The crust is thirty points, and people forget it.",
      "w": [
-      "ده امتیاز داره، ولی نگفت فراموشش می‌کنن",
+      "It is ten points, but he does not say people forget it.",
       "",
-      "ظاهر وقتی برش خورده امتیاز داره",
-      "برعکس، همه حواسشون به اینه"
+      "The look counts when the pie is cut.",
+      "The opposite: everybody thinks about the filling."
      ]
     },
     {
@@ -248,15 +248,15 @@
       "They hold enough for two pies",
       "They are easier to clean",
       "They keep the crust from getting soggy",
-      "Good dishes were often lost."
+      "Good dishes were often lost"
      ],
      "a": 3,
      "e": 16,
-     "x": "ظرف‌های خوب اشتباهی با بقیه می‌رفت.",
+     "x": "Good dishes went home with the wrong person.",
      "w": [
-      "دو تا پای جدا لازمه",
-      "گفته نشد",
-      "خیس شدن خمیر موضوع دیگه‌ست",
+      "She needs two separate pies.",
+      "Nobody says this.",
+      "A soggy crust is a different problem.",
       ""
      ]
     },
@@ -266,34 +266,34 @@
       "She could watch the judging",
       "She has to be there for the prizes at one",
       "She must help to sell the slices",
-      "She could read the judges' opinions."
+      "She could read the judges' opinions"
      ],
      "a": 3,
      "e": 20,
-     "x": "نظر داورها ساعت یک گذاشته میشه.",
+     "x": "The judges' comments come out at one o'clock.",
      "w": [
-      "داوری بسته‌ست",
-      "جایزه‌ها ساعت سه‌ست",
-      "گفته نشد",
+      "The judging is closed.",
+      "The prizes are at three.",
+      "Nobody says this.",
       ""
      ]
     },
     {
      "q": "What does the man think of the name the woman gives?",
      "o": [
-      "He likes it very much.",
+      "He likes it very much",
       "He finds it awful",
       "He thinks she should change it",
       "He thinks it is too long"
      ],
      "a": 0,
      "e": 28,
-     "x": "یعنی عالیه، دست بهش نزن.",
+     "x": "\"I wouldn't change a thing\" means it is perfect.",
      "w": [
       "",
-      "«awful» رو زن درباره اسم پارسال گفت",
-      "«I wouldn't change a thing» یعنی عوضش نکن",
-      "گفته نشد"
+      "She said \"awful\" about last year's name.",
+      "He means do not change it.",
+      "Nobody says this."
      ]
     }
    ]

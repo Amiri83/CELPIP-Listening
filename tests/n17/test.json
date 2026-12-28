@@ -1,0 +1,202 @@
+{
+ "id": "n17",
+ "task": 4,
+ "hard": 1,
+ "title": "The smell on Cedar Street",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 80.8,
+   "lines": [
+    [
+     0,
+     "The fire department in Oakhurst has solved the case of a strange smell that forced sixty people out of their homes on Friday night.",
+     0.4,
+     8.27
+    ],
+    [
+     0,
+     "The first call came in at nine twenty, from a woman on Cedar Street who said that she could smell gas.",
+     8.71,
+     14.51
+    ],
+    [
+     0,
+     "Within half an hour, there had been fourteen more.",
+     14.97,
+     17.53
+    ],
+    [
+     0,
+     "Crews closed three blocks, turned off the gas, and moved residents to the community centre.",
+     18.02,
+     23.33
+    ],
+    [
+     0,
+     "But their equipment found nothing.",
+     23.79,
+     25.48
+    ],
+    [
+     0,
+     "Captain Leah Strand said that her team checked every basement twice.",
+     25.97,
+     29.77
+    ],
+    [
+     0,
+     "It was a firefighter from Malaysia who finally recognized the smell.",
+     30.06,
+     34.04
+    ],
+    [
+     0,
+     "He followed it to an apartment on the second floor, where he found a durian, a large tropical fruit that is famous for its taste, and even more famous for its smell.",
+     34.44,
+     44.21
+    ],
+    [
+     0,
+     "The owner, who had bought it for a birthday party, had left it on a warm heater and gone to work a night shift.",
+     44.61,
+     50.8
+    ],
+    [
+     0,
+     "When he came home at six in the morning, he found four firefighters standing around his kitchen table.",
+     51.12,
+     56.86
+    ],
+    [
+     0,
+     "Residents were allowed to return at about one thirty.",
+     57.29,
+     60.24
+    ],
+    [
+     0,
+     "Strand said that nobody should feel foolish for calling.",
+     60.5,
+     63.44
+    ],
+    [
+     0,
+     "A real gas leak can smell very much the same to someone who is not used to it, and she would rather come out for a fruit than be too late for a fire.",
+     63.71,
+     72.24
+    ],
+    [
+     0,
+     "There will be no fine.",
+     72.59,
+     73.78
+    ],
+    [
+     0,
+     "The owner has written a letter to all of his neighbours, and has promised that the next party will have a chocolate cake.",
+     74.08,
+     80.29
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Residents left their homes because",
+     "o": [
+      "they were going to a birthday party.",
+      "there was a fire on the second floor.",
+      "the heating had been turned off.",
+      "there might have been a gas leak."
+     ],
+     "a": 3,
+     "e": 1,
+     "x": "People smelled something like gas.",
+     "w": [
+      "The fruit was for a party.",
+      "There was no fire.",
+      "The gas was turned off for safety.",
+      ""
+     ]
+    },
+    {
+     "q": "The cause of the smell was identified by",
+     "o": [
+      "the woman who called first.",
+      "special equipment.",
+      "someone who already knew it.",
+      "the owner of the apartment."
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "He knew the fruit from his home country.",
+     "w": [
+      "She thought it was gas.",
+      "The equipment found nothing.",
+      "",
+      "He was at work."
+     ]
+    },
+    {
+     "q": "The smell became strong because the fruit had been",
+     "o": [
+      "left in a warm place.",
+      "kept for too long.",
+      "cut into pieces.",
+      "cooked for a party."
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "Heat made the smell stronger.",
+     "w": [
+      "",
+      "The report does not say it was old.",
+      "This is not in the report.",
+      "It was bought for a party, not cooked."
+     ]
+    },
+    {
+     "q": "The owner of the fruit",
+     "o": [
+      "was asleep in his apartment.",
+      "went to the community centre.",
+      "called the fire department.",
+      "was not at home at the time."
+     ],
+     "a": 3,
+     "e": 8,
+     "x": "He came home at six and found firefighters.",
+     "w": [
+      "He was working at night.",
+      "The other residents went there.",
+      "His neighbours called.",
+      ""
+     ]
+    },
+    {
+     "q": "Captain Strand's opinion is that people should",
+     "o": [
+      "avoid buying strong-smelling fruit.",
+      "call even if they are not certain.",
+      "learn to recognize the smell of gas.",
+      "pay a fine for calling by mistake."
+     ],
+     "a": 1,
+     "e": 11,
+     "x": "She prefers a false alarm to a fire.",
+     "w": [
+      "She does not say this.",
+      "",
+      "She says it is hard to tell them apart.",
+      "There will be no fine."
+     ]
+    }
+   ]
+  }
+ ]
+}

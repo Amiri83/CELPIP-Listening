@@ -1,0 +1,10 @@
+N What: clay pot keeps medicine cold
+N Who: 3 students, Wexley College, prize
+N 2 pots + wet sand, 8°
+N idea = very old #1
+N new: sensor → text "add water" #2
+N Osei: grandmother nurse, lost insulin #3
+N $19 each
+N Lund, prof: wanted solar ✗ now agrees #4
+N $40,000 → test 200 in north #5
+N company offer ✗

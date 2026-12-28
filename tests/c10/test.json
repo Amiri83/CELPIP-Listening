@@ -174,11 +174,11 @@
      ],
      "a": 3,
      "e": 4,
-     "x": "روی ۲۸ گذاشته بود. پذیرایی گرم میشه و سیستم خاموش میشه.",
+     "x": "At 28, the living room gets hot and the heat stops everywhere.",
      "w": [
-      "برعکس، کاملاً باز بود",
-      "صدای شب مال هوای تو لوله‌ست",
-      "پنجره باز نبود، فقط درز داره",
+      "The opposite: it was wide open.",
+      "The noise at night is air in the pipe.",
+      "There is a draft, but no window was open.",
       ""
      ]
     },
@@ -188,15 +188,15 @@
       "It would make the bedroom colder",
       "It would use more electricity",
       "It would freeze the pipes",
-      "It would make a noise."
+      "It would make a noise"
      ],
      "a": 3,
      "e": 8,
-     "x": "لوله‌ها تق‌تق می‌کنن و همسایه پایین زنگ می‌زنه.",
+     "x": "The pipes would bang, and the lady below would call.",
      "w": [
-      "برعکس، گرما به اتاق خواب می‌رسه",
-      "سیستم آب گرمه، نه برق",
-      "گفته نشد",
+      "The opposite: more heat would go to the bedroom.",
+      "It is hot water, not electricity.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -210,12 +210,12 @@
      ],
      "a": 2,
      "e": 10,
-     "x": "آب گرم ساعت‌ها طول می‌کشه تا تغییر کنه.",
+     "x": "Hot water needs many hours, so wait a day.",
      "w": [
-      "همین کار مردم رو دیوونه می‌کنه",
-      "گفته نشد",
+      "This is what makes people crazy.",
+      "Nobody says this.",
       "",
-      "گفت بیارش پایین"
+      "She tells him to turn it down."
      ]
     },
     {
@@ -223,35 +223,35 @@
      "o": [
       "There is a leak behind the wall",
       "The key has been lost",
-      "There is air inside the pipe.",
+      "There is air inside the pipe",
       "The water is too hot"
      ],
      "a": 2,
      "e": 12,
-     "x": "هوا تو لوله‌ست و باید با شیر کوچیک خالیش کرد.",
+     "x": "It is air in the pipe, and you let it out with the key.",
      "w": [
-      "گفته نشد",
-      "کلید رو الان بهش میده",
+      "Nobody says this.",
+      "She has a key for him.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     },
     {
      "q": "What does the woman say about electric heaters?",
      "o": [
-      "Only one should be used at a time.",
+      "Only one should be used at a time",
       "They are not allowed in the building",
       "They are included in the rent",
       "They must be plugged in near the kettle"
      ],
      "a": 0,
      "e": 18,
-     "x": "سیم‌کشی قدیمیه و برق کل طبقه می‌پره.",
+     "x": "One is fine. With two, the lights go out.",
      "w": [
       "",
-      "یکی مجازه",
-      "گرمایش مرکزی شامل اجاره‌ست",
-      "برعکس، کتری همون طرف نباشه"
+      "One is allowed.",
+      "The building's heat is included.",
+      "The opposite: not on the same side as the kettle."
      ]
     },
     {
@@ -264,12 +264,12 @@
      ],
      "a": 1,
      "e": 22,
-     "x": "پرده‌های ضخیم قهوه‌ای تا بهار.",
+     "x": "She has heavy brown curtains for him.",
      "w": [
-      "گفت پلاستیک نزن",
+      "She says not to use plastic.",
       "",
-      "بهار صاحب‌خونه عوضشون می‌کنه",
-      "از انبار پرده میاره"
+      "The new windows come in the spring.",
+      "She brings curtains from storage, not a heater."
      ]
     }
    ]

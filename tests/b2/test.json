@@ -125,19 +125,19 @@
     {
      "q": "What problem do the speakers have with the hotel?",
      "o": [
-      "There are not enough rooms for the group.",
+      "There are not enough rooms for the group",
       "The hotel is too far from the rink",
       "Some rooms cost more than expected",
       "The rooms were booked for the wrong day"
      ],
      "a": 0,
      "e": 2,
-     "x": "۲۲ والد و ۱۹ اتاق. دو تا اضافه پیدا شد، یکی هنوز کمه.",
+     "x": "There are 22 parents and only 19 rooms. The hotel can find two more, so one is missing.",
      "w": [
       "",
-      "خونه برادر شوهرش ده دقیقه فاصله داره",
-      "گرون شدن مال اتوبوسه",
-      "گفته نشد"
+      "His brother's house is ten minutes from the rink.",
+      "The bus became more expensive, not the hotel.",
+      "Nobody says this."
      ]
     },
     {
@@ -150,11 +150,11 @@
      ],
      "a": 3,
      "e": 5,
-     "x": "خودش و شوهرش پیش برادر شوهر می‌مونن.",
+     "x": "She and Tim will stay with his brother.",
      "w": [
-      "Sanjay فقط جعبه کمک‌های اولیه رو می‌گیره",
-      "پدربزرگ‌ها دلیل شلوغی‌ان",
-      "هتل خودش پیشنهاد داد",
+      "Sanjay only takes the first aid kit.",
+      "The grandparents are why there are so many people.",
+      "The hotel offered the rooms on another floor.",
       ""
      ]
     },
@@ -163,17 +163,17 @@
      "o": [
       "He has already spent the bottle drive money",
       "He does not believe the company's reason",
-      "He had told people that costs would not change.",
+      "He had told people that costs would not change",
       "He thinks eleven dollars is far too much"
      ],
      "a": 2,
      "e": 10,
-     "x": "«going back on my word» یعنی زیر قول زدن.",
+     "x": "\"Going back on my word\" means breaking a promise.",
      "w": [
-      "هنوز نگه داشته بود",
-      "«they say» گفت، ولی ناراحتیش از قولشه",
+      "He was saving that money.",
+      "He says \"they say\", but he is upset about his promise.",
       "",
-      "خودش هم گفت «No»، مبلغ زیاد نیست"
+      "He agrees that it is not a lot."
      ]
     },
     {
@@ -186,12 +186,12 @@
      ],
      "a": 0,
      "e": 15,
-     "x": "نظرش رو عوض کرد: تو خبرنامه، پایین صفحه.",
+     "x": "She changes her mind: put it in the newsletter, at the bottom.",
      "w": [
       "",
-      "دقیقاً گفت ایمیل جدا نفرست",
-      "اول گفت نگو، ولی بعد کوتاه اومد: بذار تو خبرنامه",
-      "بالای خبرنامه مال ساعت حرکته، نه قیمت"
+      "She says not to send a separate email.",
+      "She says this first, but then she changes her mind.",
+      "The top is for the six o'clock start."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 1,
      "e": 17,
-     "x": "ساعت شش صبح! این رو باید بالای خبرنامه بذاره.",
+     "x": "Six in the morning! That should be at the top.",
      "w": [
-      "دلیل زود رفتنه، نه نگرانی والدین",
+      "That is why they leave early.",
       "",
-      "گفت یه فصل دیگه دووم میارن",
-      "اتوبوس عوض نشده"
+      "She says the old ones are good for another season.",
+      "The bus is the same."
      ]
     }
    ]

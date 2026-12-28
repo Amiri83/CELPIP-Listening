@@ -168,18 +168,18 @@
      "q": "What does the man say about the way most people test mattresses?",
      "o": [
       "It works only for couples",
-      "It does not match how they sleep.",
+      "It does not match how they sleep",
       "It damages the mattresses in the store",
       "It takes much too long"
      ],
      "a": 1,
      "e": 2,
-     "x": "رو کمر می‌خوابن و سقف رو نگاه می‌کنن، نه مدلی که واقعاً می‌خوابن.",
+     "x": "People lie on their backs and look up, but they do not sleep that way.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "گفت کفش هم مهم نیست",
-      "سی ثانیه‌ست، کم هم هست"
+      "He says shoes are fine.",
+      "It takes only thirty seconds."
      ]
     },
     {
@@ -187,35 +187,35 @@
      "o": [
       "She thinks it is too old",
       "She finds it too firm",
-      "She gets too warm at night.",
+      "She gets too warm at night",
       "She wakes up with a sore back"
      ],
      "a": 2,
      "e": 9,
-     "x": "«That's my real complaint» یعنی اصل مشکلم اینه.",
+     "x": "\"That's my real complaint\" means her main problem: she gets hot.",
      "w": [
-      "چهارده سالشه، ولی شکایت اصلیش گرماست",
-      "گفته نشد",
+      "It is fourteen years old, but heat is her complaint.",
+      "Nobody says this.",
       "",
-      "این مشکل شوهرشه"
+      "Her husband wakes up sore."
      ]
     },
     {
      "q": "What does the man suggest about the gel mattress?",
      "o": [
-      "It does not work as well as claimed.",
+      "It does not work as well as claimed",
       "It is too expensive for most people",
       "It is more comfortable than wool",
       "It is the best one for the woman"
      ],
      "a": 0,
      "e": 10,
-     "x": "فقط یک ساعت خنک می‌مونه و خودش یکی داره.",
+     "x": "It stays cool for only about an hour.",
      "w": [
       "",
-      "قیمت نگفت",
-      "مقایسه نکرد",
-      "خودش منصرفش کرد"
+      "He does not give a price.",
+      "He does not compare them.",
+      "He tells her not to buy it."
      ]
     },
     {
@@ -228,11 +228,11 @@
      ],
      "a": 3,
      "e": 13,
-     "x": "پشم! فکر می‌کرد گرمه، ولی هوا ازش رد میشه.",
+     "x": "Wool! She thought it was too hot, but it lets the air through.",
      "w": [
-      "مال مدل دونیمه بود",
-      "ده سال، تعجب نکرد",
-      "گفته نشد",
+      "That is the one with two different halves.",
+      "It is ten years, and she is not surprised.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -240,18 +240,18 @@
      "q": "Why should customers wait three weeks before returning a mattress?",
      "o": [
       "They will get a larger refund",
-      "They need time to get used to it.",
+      "They need time to get used to it",
       "They have to pay for the pickup",
       "They must try it for a hundred nights"
      ],
      "a": 1,
      "e": 18,
-     "x": "بدن به قبلی عادت داره و اول اعتراض می‌کنه.",
+     "x": "The body is used to the old one, so it needs time.",
      "w": [
-      "هزینه حمل ۸۰ دلار ثابته",
+      "The pickup always costs $80.",
       "",
-      "همیشه هست، دلیل صبر نیست",
-      "صد شب مهلت کله"
+      "They always pay it. It is not the reason.",
+      "A hundred nights is the total time."
      ]
     },
     {
@@ -264,12 +264,12 @@
      ],
      "a": 0,
      "e": 20,
-     "x": "لکه، حتی کوچیک، گارانتی رو باطل می‌کنه.",
+     "x": "Even a small stain ends the guarantee.",
      "w": [
       "",
-      "خود سگ نه، لکه",
-      "دقیقاً برای همین گارانتی داره",
-      "گفت دو تا بگیر"
+      "The dog is not the problem. A stain is.",
+      "The guarantee is for problems like this.",
+      "He tells her to get two."
      ]
     }
    ]

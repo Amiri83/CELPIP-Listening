@@ -155,37 +155,37 @@
     {
      "q": "Why is the man interested in car-sharing?",
      "o": [
-      "He will soon be without a car.",
+      "He will soon be without a car",
       "He drives to work every day",
       "He wants to earn money from his car",
       "His mechanic recommended it"
      ],
      "a": 0,
      "e": 1,
-     "x": "ماشینش اوراقی شده و داره می‌فروشدش.",
+     "x": "He is selling his old car.",
      "w": [
       "",
-      "با قطار میره",
-      "گفته نشد",
-      "مکانیک ماشینش رو برای قطعات می‌خره"
+      "He takes the train.",
+      "Nobody says this.",
+      "The mechanic is buying the car for parts."
      ]
     },
     {
      "q": "Why does the woman recommend a white car for the appointments?",
      "o": [
-      "It will still be there when he returns.",
+      "It will still be there when he returns",
       "It is cheaper than a blue one",
       "It can be left anywhere in the zone",
       "It is the only kind that has insurance"
      ],
      "a": 0,
      "e": 6,
-     "x": "ماشین آبی رو اگه ول کنی، یکی دیگه می‌بردش.",
+     "x": "Another person can drive away in a blue one.",
      "w": [
       "",
-      "مقایسه قیمت نکرد",
-      "این ویژگی آبی‌هاست",
-      "بیمه برای هر دو هست"
+      "She does not compare the prices.",
+      "That is a blue car.",
+      "Both kinds have insurance."
      ]
     },
     {
@@ -198,12 +198,12 @@
      ],
      "a": 2,
      "e": 8,
-     "x": "یک بار ۳۵ دلار. «single payment» یعنی «one-time».",
+     "x": "\"One-time fee\" means one payment.",
      "w": [
-      "برای کم کردن مسئولیت بیمه‌ست، اختیاری",
-      "گفت یک‌باره و ماهانه نداره",
+      "A dollar is for extra insurance, if you want it.",
+      "She says there is no monthly charge.",
       "",
-      "سقف مسئولیت تصادفه، نه بیعانه"
+      "That is what you pay after an accident."
      ]
     },
     {
@@ -216,11 +216,11 @@
      ],
      "a": 3,
      "e": 14,
-     "x": "«the thing that catches people out isn't accidents. It's being late». جمله منفی تله‌ست.",
+     "x": "\"The thing that catches people out isn't accidents. It's being late.\" The \"not\" part is a trap.",
      "w": [
-      "داستان خودش بود",
-      "بنزین فقط زیر یک چهارم، تشویقی هم داره",
-      "گفت مشکل اصلی تصادف نیست",
+      "That is her own story.",
+      "If the tank is low, you get free minutes.",
+      "She says accidents are not the main problem.",
       ""
      ]
     },
@@ -234,30 +234,30 @@
      ],
      "a": 2,
      "e": 16,
-     "x": "از اول یک ساعت بیشتر رزرو کنه. اگه زود برگردونه، نصف باقی‌مونده رو میده.",
+     "x": "Doctors are often late, so book an extra hour.",
      "w": [
-      "«extra hour» به رزرو اضافه میشه، نه زودتر رفتن",
-      "فقط برای ویلچر",
+      "The extra hour is in the booking.",
+      "The van is for a wheelchair.",
       "",
-      "ممکنه، ولی نه اگه کسی بعدش رزرو کرده باشه"
+      "It works only if nobody has booked after you."
      ]
     },
     {
      "q": "What does the woman imply at the end?",
      "o": [
       "She checks people's parking records",
-      "She has had many parking tickets.",
+      "She has had many parking tickets",
       "She might lose her job",
       "She thinks the man will not be approved"
      ],
      "a": 1,
      "e": 22,
-     "x": "یعنی خودش کلی جریمه پارک داره.",
+     "x": "\"I'd have to fire myself\" means she has many parking tickets.",
      "w": [
-      "گفت پارکینگ حساب نمیشه",
+      "She says parking does not count.",
       "",
-      "شوخیه",
-      "برعکس"
+      "This is a joke.",
+      "The opposite: he will probably be approved."
      ]
     }
    ]

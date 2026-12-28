@@ -1,0 +1,202 @@
+{
+ "id": "n13",
+ "task": 4,
+ "hard": 1,
+ "title": "The quiet hour",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 82.3,
+   "lines": [
+    [
+     0,
+     "Supermarkets across the province are turning down the lights, and turning off the music, for one hour a week.",
+     0.4,
+     6.07
+    ],
+    [
+     0,
+     "The so-called quiet hour began at a single store in Harrow Point, where manager Keith Ballard noticed that one family always came in ten minutes before closing.",
+     6.43,
+     15.47
+    ],
+    [
+     0,
+     "He learned that their son, who has autism, found the noise and bright lights painful.",
+     15.72,
+     20.1
+    ],
+    [
+     0,
+     "Ballard decided to try something different on Tuesday evenings.",
+     20.43,
+     23.95
+    ],
+    [
+     0,
+     "During the hour, the music is off, there are no announcements, and staff stop filling the shelves.",
+     24.32,
+     29.08
+    ],
+    [
+     0,
+     "Even the beeping of the cash registers is turned down.",
+     29.42,
+     32.49
+    ],
+    [
+     0,
+     "He expected perhaps a dozen families.",
+     32.95,
+     35.51
+    ],
+    [
+     0,
+     "Instead, sales on Tuesday evenings have risen by almost a fifth.",
+     35.99,
+     40.04
+    ],
+    [
+     0,
+     "Ballard said that many of the customers are older people, nurses coming off a long shift, or simply people with a headache.",
+     40.38,
+     47.02
+    ],
+    [
+     0,
+     "Head office, which had not been told about the experiment, found out from a newspaper.",
+     47.45,
+     51.78
+    ],
+    [
+     0,
+     "Rather than ending it, the company has now asked all sixty-three of its stores to take part, beginning on the first of March.",
+     52.03,
+     58.84
+    ],
+    [
+     0,
+     "Not everything has gone smoothly.",
+     59.22,
+     61.44
+    ],
+    [
+     0,
+     "Some customers complained that it was hard to read price tags in the low light, so the lights are now dimmed by half, rather than two-thirds.",
+     61.8,
+     69.27
+    ],
+    [
+     0,
+     "Professor Alice Renn, who studies public spaces, says that the idea works because it costs nothing, and nobody has to explain why they are there.",
+     69.54,
+     78.01
+    ],
+    [
+     0,
+     "Two banks and a cinema have already asked Ballard for advice.",
+     78.45,
+     81.92
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Ballard got the idea from",
+     "o": [
+      "a family who shopped at his store.",
+      "a newspaper article.",
+      "a professor who studies public spaces.",
+      "a store in another province."
+     ],
+     "a": 0,
+     "e": 1,
+     "x": "He asked himself why they came so late.",
+     "w": [
+      "",
+      "Head office read about it in a newspaper.",
+      "She commented on it later.",
+      "It began at his own store."
+     ]
+    },
+    {
+     "q": "The number of people who use the quiet hour is",
+     "o": [
+      "highest among children.",
+      "limited to a dozen families.",
+      "higher than expected.",
+      "falling every week."
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "\"Instead\" shows the result was a surprise.",
+     "w": [
+      "Many are older people and nurses.",
+      "That is what he expected.",
+      "",
+      "Sales have gone up."
+     ]
+    },
+    {
+     "q": "When the company's head office learned about the project, it",
+     "o": [
+      "stopped it.",
+      "expanded it.",
+      "complained to a newspaper.",
+      "asked Ballard to leave."
+     ],
+     "a": 1,
+     "e": 10,
+     "x": "One store became sixty-three.",
+     "w": [
+      "\"Rather than ending it\" means it did not stop it.",
+      "",
+      "It found out from a newspaper.",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "Because of complaints, the stores now",
+     "o": [
+      "use larger price tags.",
+      "keep the lights a little brighter.",
+      "make the hour shorter.",
+      "play soft music."
+     ],
+     "a": 1,
+     "e": 12,
+     "x": "Half is less dark than two-thirds.",
+     "w": [
+      "The tags were hard to read, but the light was changed.",
+      "",
+      "It is still one hour.",
+      "The music is still off."
+     ]
+    },
+    {
+     "q": "Professor Renn thinks the idea is successful partly because it is",
+     "o": [
+      "supported by banks.",
+      "new.",
+      "free.",
+      "well advertised."
+     ],
+     "a": 2,
+     "e": 13,
+     "x": "She gives two reasons: no cost, and no need to explain.",
+     "w": [
+      "Two banks only asked for advice.",
+      "She does not say this.",
+      "",
+      "She does not say this."
+     ]
+    }
+   ]
+  }
+ ]
+}

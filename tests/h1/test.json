@@ -77,11 +77,11 @@
      ],
      "a": 3,
      "e": 3,
-     "x": "مشکل رنگ مبله، نه تحویل. اول جمله «I wouldn't call it an issue with the delivery» تله رو باطل می‌کنه.",
+     "x": "The colour is the problem, not the delivery. \"I wouldn't call it an issue with the delivery\" removes the first trap.",
      "w": [
-      "فروشنده فقط نمونه پارچه رو نشون داده بود، ازش شکایتی نداشت",
-      "گفت «right on time»",
-      "«delivery» رو شنیدی، ولی گفت راننده‌ها عالی بودن و سر وقت اومدن",
+      "The salesperson showed her a sample. She does not complain about him.",
+      "She says they came right on time.",
+      "The drivers were lovely and came on time.",
       ""
      ]
     },
@@ -95,12 +95,12 @@
      ],
      "a": 0,
      "e": 5,
-     "x": "می‌خواست مطمئن بشه تقصیر نور نیست. «rule out» یعنی رد کردن یک احتمال.",
+     "x": "She wanted to be sure the store lights were not the reason. \"Rule out\" means to show that something is not the cause.",
      "w": [
       "",
-      "کوسن الان تو ماشینه، ولی بالکن موضوع دیگه‌ایه",
-      "خواهرش هم دید، ولی دلیل بیرون بردن این نبود",
-      "حرفی از خیس بودن نبود"
+      "The cushion is in her car now, but that came later.",
+      "Her sister saw it too, but that was not the reason.",
+      "Nobody says it was wet."
      ]
     },
     {
@@ -109,15 +109,15 @@
       "It no longer sells that fabric",
       "Its lights should be replaced",
       "It rarely gets complaints like this",
-      "It may be responsible for the problem."
+      "It may be responsible for the problem"
      ],
      "a": 3,
      "e": 8,
-     "x": "«that's on us» یعنی تقصیر ماست. ولی شرطیه (If)، پس «may».",
+     "x": "\"That's on us\" means it is our fault. He says \"if\", so the store \"may\" be responsible.",
      "w": [
-      "فقط کد پارچه رو گفت، نگفت تموم شده",
-      "نور رو به عنوان دلیل احتمالی گفت، نه اینکه باید عوض بشه",
-      "برعکس: «We do hear that now and then»",
+      "He gives the fabric code. He does not say it is gone.",
+      "He mentions the lights as a possible reason, not as something to replace.",
+      "The opposite: \"We do hear that now and then.\"",
       ""
      ]
     }
@@ -192,18 +192,18 @@
      "q": "Why does the woman not want a refund?",
      "o": [
       "She would have to wait a week for it",
-      "She would have no place to sit.",
+      "She would have no place to sit",
       "She still likes the blue one better",
       "She has already given it to her nephew"
      ],
      "a": 1,
      "e": 3,
-     "x": "مبل قدیمی رو داده به خواهرزاده‌ش، پس اگه این رو پس بده مبلی نداره.",
+     "x": "She gave her old sofa to her nephew, so she would have nothing to sit on.",
      "w": [
-      "آخر هفته پول می‌رسید، ولی این دلیلش نبود",
+      "The money comes by the end of the week, but that is not her reason.",
       "",
-      "فقط قبول کرد موقتاً نگهش داره",
-      "مبل قدیمی رو داده، نه این یکی"
+      "She only agrees to keep it for now.",
+      "She gave away her old sofa, not this one."
      ]
     },
     {
@@ -216,12 +216,12 @@
      ],
      "a": 2,
      "e": 6,
-     "x": "«hang on to» یعنی نگه داشتن. فکر می‌کرد باید فوراً پسش بده.",
+     "x": "\"Hang on to\" means keep. She thought she had to return it right away.",
      "w": [
-      "گفت اگه شلوغ باشن شش هفته",
-      "سه هفته دیگه مهمون‌ها میان، مبل ۵ تا ۶ هفته طول می‌کشه",
+      "He says six weeks if they are busy.",
+      "Her guests come in three weeks. The sofa takes five or six.",
       "",
-      "روکش فقط باید روی مبل بمونه"
+      "She must keep the cover on. It is not a cost."
      ]
     },
     {
@@ -229,17 +229,17 @@
      "o": [
       "He would be hard to explain things to",
       "He prefers sitting in an armchair",
-      "He might spill something.",
+      "He might spill something",
       "He is not staying with them"
      ],
      "a": 2,
      "e": 9,
-     "x": "جواب حرف شراب ریختنه. با شوخی میگه اون همون آدمیه که میریزه.",
+     "x": "She is answering his comment about wine. She jokes that her father-in-law is that kind of guest.",
      "w": [
-      "«hard time explaining» درباره دفتر مرکزی بود",
-      "خودش می‌خواد اونجا بشوندش، نه اینکه اون دوست داشته باشه",
+      "\"A hard time explaining\" is about the head office.",
+      "She will put him there. She does not say he likes it.",
       "",
-      "جزو همون چهار مهمونه"
+      "He is one of the four guests."
      ]
     }
    ]
@@ -325,12 +325,12 @@
      ],
      "a": 0,
      "e": 2,
-     "x": "تکه‌ای از پارچه واقعی رو می‌فرسته که قبل از برش تأیید کنه.",
+     "x": "He will send a piece of the real fabric, so she can say yes or no before they cut it.",
      "w": [
       "",
-      "کارخونه همچین قولی کتبی نمیده",
-      "کارخونه پارچه پست می‌کنه، نه نامه",
-      "کوسن مال بخش اول بود"
+      "The factory will not promise the colour in writing.",
+      "The factory mails fabric, not a letter.",
+      "The cushion was in the first part."
      ]
     },
     {
@@ -343,12 +343,12 @@
      ],
      "a": 1,
      "e": 8,
-     "x": "«cut the fabric» با «work begins» جایگزین شده. شرط رو آخر جمله گفت.",
+     "x": "\"Cut the fabric\" becomes \"work begins\". The condition comes at the end of what he says.",
      "w": [
-      "شش هفته زمان ساخته",
+      "Six weeks is the time to make it.",
       "",
-      "بعد از برش پارچه دیگه دیره",
-      "ده روز زمان رسیدن نمونه‌ست"
+      "After they cut the fabric, it is too late.",
+      "Ten days is the time for the sample to arrive."
      ]
     }
    ]

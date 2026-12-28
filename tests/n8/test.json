@@ -1,0 +1,190 @@
+{
+ "id": "n8",
+ "task": 4,
+ "hard": 1,
+ "title": "The town that moved its clock",
+ "intro": "You will hear a news report.",
+ "who": [
+  "M"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 82.6,
+   "lines": [
+    [
+     0,
+     "For the past two weeks, people in the village of Sorrel Creek have been arriving late for everything, and it is not their fault.",
+     0.4,
+     7.27
+    ],
+    [
+     0,
+     "The village clock, which stands on top of the old bank, was taken down on the third of the month to be cleaned.",
+     7.77,
+     14.19
+    ],
+    [
+     0,
+     "In its place, workers put up a painted wooden copy, so that the tower would not look empty in tourists' photographs.",
+     14.61,
+     21.46
+    ],
+    [
+     0,
+     "The hands on the copy were painted at ten past ten.",
+     21.75,
+     25.53
+    ],
+    [
+     0,
+     "What nobody expected was how many people still depended on the real one.",
+     25.83,
+     30.82
+    ],
+    [
+     0,
+     "The bakery opened late twice, a bus driver missed his break, and a visiting couple sat in the square for an hour, waiting for a restaurant to open.",
+     31.27,
+     39.97
+    ],
+    [
+     0,
+     "Shop owner Agnes Doyle said that she has a phone and a watch, but that after forty years, her eyes simply go to the tower.",
+     40.27,
+     47.59
+    ],
+    [
+     0,
+     "The village had planned to leave the clock off for three months.",
+     47.88,
+     51.65
+    ],
+    [
+     0,
+     "After a crowded meeting on Thursday, it agreed to have the work done in stages, so that at least one of the four faces will be running at all times.",
+     52.11,
+     60.71
+    ],
+    [
+     0,
+     "The first will go back up on Saturday.",
+     60.97,
+     63.83
+    ],
+    [
+     0,
+     "The change will add about six thousand dollars to the cost, and most of that has already been raised by the bakery, which has been selling cookies shaped like clocks.",
+     64.3,
+     73.71
+    ],
+    [
+     0,
+     "As for the wooden copy, it will not go to waste.",
+     74.14,
+     77.53
+    ],
+    [
+     0,
+     "The village school has asked for it, to teach children to tell the time.",
+     77.92,
+     82.21
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The wooden clock was put up to",
+     "o": [
+      "teach children to tell the time.",
+      "improve the look of the tower.",
+      "warn people about the repairs.",
+      "show the correct time."
+     ],
+     "a": 1,
+     "e": 2,
+     "x": "It was for tourists' photographs.",
+     "w": [
+      "The school will use it later.",
+      "",
+      "This is not in the report.",
+      "The hands were only painted."
+     ]
+    },
+    {
+     "q": "The wooden clock caused problems because it",
+     "o": [
+      "fell down twice.",
+      "was ten minutes slow.",
+      "always showed the same time.",
+      "was too small to read."
+     ],
+     "a": 2,
+     "e": 3,
+     "x": "Painted hands do not move.",
+     "w": [
+      "The bakery opened late twice.",
+      "It showed ten past ten. It was not slow.",
+      "",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "Agnes Doyle looks at the tower",
+     "o": [
+      "because she has no watch.",
+      "to see if her bus is coming.",
+      "out of habit.",
+      "when tourists ask her the time."
+     ],
+     "a": 2,
+     "e": 6,
+     "x": "She does it without thinking.",
+     "w": [
+      "She has a phone and a watch.",
+      "The bus driver is another person.",
+      "",
+      "This is not in the report."
+     ]
+    },
+    {
+     "q": "After the meeting, the village decided to",
+     "o": [
+      "leave the clock off for three months.",
+      "repair one part of the clock at a time.",
+      "cancel the cleaning.",
+      "buy a new clock."
+     ],
+     "a": 1,
+     "e": 8,
+     "x": "\"In stages\" means step by step.",
+     "w": [
+      "That was the first plan.",
+      "",
+      "The work will continue.",
+      "The old one is being cleaned."
+     ]
+    },
+    {
+     "q": "Most of the extra cost will be covered by",
+     "o": [
+      "a group of tourists.",
+      "the old bank.",
+      "the village school.",
+      "the sale of cookies."
+     ],
+     "a": 3,
+     "e": 10,
+     "x": "The bakery sold clock-shaped cookies.",
+     "w": [
+      "Tourists only take photographs.",
+      "The clock stands on the bank building.",
+      "The school gets the wooden copy.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

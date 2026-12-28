@@ -146,15 +146,15 @@
       "It was in a book she read",
       "It is about a different house",
       "It is very well documented",
-      "It is probably not true."
+      "It is probably not true"
      ],
      "a": 3,
      "e": 2,
-     "x": "با شوخی میگه همه همین رو تعریف می‌کنن.",
+     "x": "She jokes that every house on that hill has this story.",
      "w": [
-      "کتاب مال یه خانم دیگه بود",
-      "گفت تو هر خونه‌ای همین داستان هست",
-      "نوزده ساله منتظر اولیه",
+      "The book was written by another woman.",
+      "She says it is told about every house.",
+      "She has waited nineteen years for the first captain.",
       ""
      ]
     },
@@ -164,15 +164,15 @@
       "They list people's phone numbers",
       "They explain how houses were built",
       "They show pictures of each street",
-      "They can be searched by address."
+      "They can be searched by address"
      ],
      "a": 3,
      "e": 4,
-     "x": "فقط آدرس رو داره و مرتب بر اساس خیابونه.",
+     "x": "He has only the address, and they are arranged by street.",
      "w": [
-      "شبیه دفتر تلفنن، ولی قبل از تلفن",
-      "مجوز ساخت این رو میگه",
-      "عکس‌ها جداست",
+      "They look like phone books, but they are older than phones.",
+      "The building permits show that.",
+      "The photographs are somewhere else.",
       ""
      ]
     },
@@ -186,12 +186,12 @@
      ],
      "a": 0,
      "e": 6,
-     "x": "شماره امروز با قبل از ۱۹۲۸ فرق داره.",
+     "x": "The house numbers changed in 1928.",
      "w": [
       "",
-      "مرحله بعده",
-      "۱۹۲۸ سال تغییر شماره‌هاست",
-      "«neighbours» شوخی درباره شماره اشتباهه"
+      "The permits are the next step.",
+      "1928 is when the numbers changed.",
+      "\"Neighbours\" is a joke about using the wrong number."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 0,
      "e": 12,
-     "x": "رژه، آتیش‌سوزی یا سیل، و خونه تو پس‌زمینه‌ست.",
+     "x": "People took pictures of parades, fires and floods, and the house may be behind them.",
      "w": [
       "",
-      "مجوزها عکس ندارن",
-      "گفت زیر آدرس نگرد",
-      "شوخیه"
+      "The permits have no photographs.",
+      "She says not to look under his address.",
+      "The captain is a joke."
      ]
     },
     {
@@ -222,12 +222,12 @@
      ],
      "a": 1,
      "e": 14,
-     "x": "ساعت چهار دیگه چیزی از زیرزمین نمیارن، پس اول درخواست.",
+     "x": "After four they do not bring anything up, so he should ask first.",
      "w": [
-      "کپی روز بعد آماده میشه",
+      "Copies are ready the next day.",
       "",
-      "قهوه ممنوعه",
-      "وقتی منتظره بخونه"
+      "Coffee is not allowed inside.",
+      "He reads them while he waits."
      ]
     },
     {
@@ -240,12 +240,12 @@
      ],
      "a": 2,
      "e": 19,
-     "x": "مدارک خرید خونه آدرسش رو داره.",
+     "x": "The papers from the house show his address.",
      "w": [
-      "گفته نشد",
-      "گفته نشد",
+      "Nobody says this.",
+      "Nobody says this.",
       "",
-      "مشاور فقط داستان رو تعریف کرده بود"
+      "The agent only told him the story."
      ]
     }
    ]

@@ -1,0 +1,190 @@
+{
+ "id": "n15",
+ "task": 4,
+ "hard": 1,
+ "title": "The marathon mix-up",
+ "intro": "You will hear a news report.",
+ "who": [
+  "W"
+ ],
+ "names": [
+  "Reporter"
+ ],
+ "secs": [
+  {
+   "dur": 77.8,
+   "lines": [
+    [
+     0,
+     "Organizers of the Brentwood Half Marathon have apologized, after more than three hundred runners were sent the wrong way on Sunday, and ended up running six kilometres too far.",
+     0.4,
+     10.32
+    ],
+    [
+     0,
+     "The race started on time, at eight, in cool and sunny weather.",
+     10.76,
+     14.04
+    ],
+    [
+     0,
+     "The trouble began at the ninth kilometre, where the course turns left at a small park.",
+     14.52,
+     18.98
+    ],
+    [
+     0,
+     "According to race director Paul Henning, the volunteer who was supposed to stand there had been moved to a water station, and an arrow on the road had been covered by a delivery van.",
+     19.38,
+     29.49
+    ],
+    [
+     0,
+     "The leaders went straight ahead, and everybody behind them followed.",
+     29.88,
+     33.48
+    ],
+    [
+     0,
+     "The first person to realize the mistake was not a runner, but a dog walker, who recognized her brother and asked him why he was going to the airport.",
+     33.82,
+     42.23
+    ],
+    [
+     0,
+     "By the time a police officer turned the group around, some had covered twenty-seven kilometres, instead of twenty-one.",
+     42.68,
+     48.72
+    ],
+    [
+     0,
+     "Runners at the back of the race, who were slower to reach the park, were sent the right way.",
+     49.08,
+     53.41
+    ],
+    [
+     0,
+     "As a result, the winner was Gail Forsyth, a fifty-eight-year-old dentist who was running her first race.",
+     53.78,
+     59.31
+    ],
+    [
+     0,
+     "She said that she had never been so surprised, and offered to give the medal back.",
+     59.77,
+     63.97
+    ],
+    [
+     0,
+     "Henning said that she would keep it.",
+     64.24,
+     66.23
+    ],
+    [
+     0,
+     "All of the runners who went off course will get free entry next year, and a certificate for the longest half marathon in the country.",
+     66.63,
+     73.5
+    ],
+    [
+     0,
+     "Next time, he added, there will be two volunteers at every turn.",
+     73.87,
+     77.44
+    ]
+   ],
+   "qs": [
+    {
+     "q": "The runners went the wrong way partly because",
+     "o": [
+      "a vehicle was hiding a sign.",
+      "the weather was poor.",
+      "the race started late.",
+      "the park was closed."
+     ],
+     "a": 0,
+     "e": 3,
+     "x": "There were two reasons: no volunteer, and a hidden arrow.",
+     "w": [
+      "",
+      "It was cool and sunny.",
+      "It started on time.",
+      "The course turns at the park."
+     ]
+    },
+    {
+     "q": "The mistake was first noticed by",
+     "o": [
+      "the race director.",
+      "a person who was not in the race.",
+      "the leader of the race.",
+      "a police officer."
+     ],
+     "a": 1,
+     "e": 5,
+     "x": "She saw her brother going to the airport.",
+     "w": [
+      "He explained it afterwards.",
+      "",
+      "The leaders made the mistake.",
+      "The officer turned them around later."
+     ]
+    },
+    {
+     "q": "The slower runners",
+     "o": [
+      "ran twenty-seven kilometres.",
+      "stopped at a water station.",
+      "did not finish the race.",
+      "followed the correct course."
+     ],
+     "a": 3,
+     "e": 7,
+     "x": "They got to the park later, after the problem was fixed.",
+     "w": [
+      "The faster ones did.",
+      "This is not in the report.",
+      "One of them won.",
+      ""
+     ]
+    },
+    {
+     "q": "Gail Forsyth won because",
+     "o": [
+      "faster runners had gone off course.",
+      "she knew the way to the park.",
+      "she had trained for many years.",
+      "the first winner gave the medal back."
+     ],
+     "a": 0,
+     "e": 8,
+     "x": "The fast runners lost time on the wrong road.",
+     "w": [
+      "",
+      "This is not in the report.",
+      "It was her first race.",
+      "She offered to give it back."
+     ]
+    },
+    {
+     "q": "The runners who ran too far will",
+     "o": [
+      "be given medals.",
+      "volunteer at the next race.",
+      "not have to pay for next year's race.",
+      "get their money back."
+     ],
+     "a": 2,
+     "e": 11,
+     "x": "Free entry means they do not pay.",
+     "w": [
+      "They get a certificate.",
+      "There will be more volunteers, but not these runners.",
+      "",
+      "They get free entry, not a refund."
+     ]
+    }
+   ]
+  }
+ ]
+}

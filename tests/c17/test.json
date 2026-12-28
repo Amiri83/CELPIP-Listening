@@ -156,54 +156,54 @@
      "q": "Why does the woman advise against the bowl?",
      "o": [
       "It would break too easily",
-      "The fish would not survive in it.",
+      "The fish would not survive in it",
       "It costs more than a tank",
       "It is too heavy for a child"
      ],
      "a": 1,
      "e": 4,
-     "x": "ماهی قرمز بزرگ میشه و کثیف‌کاره، تو تنگ زود می‌میره.",
+     "x": "A goldfish grows large and makes a mess, so a bowl kills it.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "مخزن گرون‌تره",
-      "گفته نشد"
+      "The tank costs more.",
+      "Nobody says this."
      ]
     },
     {
      "q": "What surprises the man?",
      "o": [
-      "A larger tank is easier to look after.",
+      "A larger tank is easier to look after",
       "A goldfish can grow as long as a hand",
       "The striped fish are cheaper",
       "A tank does not need a filter"
      ],
      "a": 0,
      "e": 7,
-     "x": "هر چی آب بیشتر، مشکل‌ها کندتر پیش میان.",
+     "x": "More water means that problems come more slowly.",
      "w": [
       "",
-      "شنید، ولی تعجبش درباره مخزن بود",
-      "گفته نشد",
-      "فیلتر لازمه"
+      "He hears this, but he is surprised about the tank.",
+      "Nobody says this.",
+      "The tank needs a filter."
      ]
     },
     {
      "q": "Why must they wait two weeks before adding fish?",
      "o": [
-      "The filter has to become ready.",
+      "The filter has to become ready",
       "The plants must grow first",
       "The water must warm up",
       "The store has to order the fish"
      ],
      "a": 0,
      "e": 10,
-     "x": "باکتری مفید باید تو فیلتر رشد کنه.",
+     "x": "Good bacteria must grow in the filter first.",
      "w": [
       "",
-      "گیاه برای سرگرم کردن بچه‌ست",
-      "گفته نشد",
-      "گفته نشد"
+      "The plants are for the boy to choose.",
+      "Nobody says this.",
+      "Nobody says this."
      ]
     },
     {
@@ -216,11 +216,11 @@
      ],
      "a": 3,
      "e": 14,
-     "x": "هر روز فقط سهم همون روز، که زیادی غذا نده.",
+     "x": "Each day has only a little food, so he can't give too much.",
      "w": [
-      "تمیز کردن هفتگیه",
-      "گفته نشد",
-      "جعبه قرصه، ولی برای غذای ماهی",
+      "Cleaning is once a week.",
+      "Nobody says this.",
+      "It is a pill box, but it is for fish food.",
       ""
      ]
     },
@@ -234,12 +234,12 @@
      ],
      "a": 2,
      "e": 16,
-     "x": "با آب قدیمی سطل، که باکتری‌ها نمیرن.",
+     "x": "Use the old water, so the good bacteria stay alive.",
      "w": [
-      "هر هفته یک‌پنجم آب عوض میشه",
-      "گفت هیچ وقت",
+      "Every week you change a fifth of the water.",
+      "She says never to do this.",
       "",
-      "قطره برای از بین بردن کلره"
+      "The drops remove chlorine."
      ]
     },
     {
@@ -252,12 +252,12 @@
      ],
      "a": 2,
      "e": 22,
-     "x": "آب رو مجانی آزمایش می‌کنه.",
+     "x": "She tests the water for free.",
      "w": [
-      "گفته نشد",
-      "شوخی کرد که قبل از تموم شدنش می‌فهمه",
+      "Nobody says this.",
+      "She jokes that she knows the answer before the end.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     }
    ]

@@ -156,18 +156,18 @@
      "q": "How did the woman find out about the problem?",
      "o": [
       "She noticed it when it rained",
-      "She tested the tent on purpose.",
+      "She tested the tent on purpose",
       "She was told by a neighbour",
       "She got wet on a previous trip"
      ],
      "a": 1,
      "e": 0,
-     "x": "عمداً روش آب گرفت که ببینه.",
+     "x": "She used the hose to check it.",
      "w": [
-      "با شلنگ آب ریخت، بارون نبود",
+      "It was water from the hose, not rain.",
       "",
-      "Marty فقط ممکن بود چادر قرض بده",
-      "نه، تو حیاط امتحان کرد"
+      "Marty is only a person who could lend a tent.",
+      "It happened in the yard, not on a trip."
      ]
     },
     {
@@ -175,17 +175,17 @@
      "o": [
       "The owner needs it for a trip that weekend",
       "The owner's tent is scratched",
-      "The owner would complain about any damage.",
+      "The owner would complain about any damage",
       "The owner lives too far away"
      ],
      "a": 2,
      "e": 4,
-     "x": "یک سال به خاطر یه خراش غر زد.",
+     "x": "He complained about a scratch for a year.",
      "w": [
-      "گفته نشد",
-      "خراش مال یخدونه",
+      "Nobody says this.",
+      "The scratch was on the cooler.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     },
     {
@@ -198,12 +198,12 @@
      ],
      "a": 2,
      "e": 10,
-     "x": "دخترش شانزده ساله شده و دیگه مجوز می‌خواد.",
+     "x": "She is sixteen now, so she needs a licence.",
      "w": [
-      "فردا ظهر، می‌دونه",
-      "زن گفت و اون حساب کرد",
+      "He knows they leave tomorrow at noon.",
+      "He plans his time around it.",
       "",
-      "قانون رو تقریباً درست می‌دونه، سن رو یادش رفته"
+      "He knows the rule, but he forgot her age."
      ]
     },
     {
@@ -216,11 +216,11 @@
      ],
      "a": 3,
      "e": 14,
-     "x": "پارسال اول گذاشت و رفت زیر همه چی. «Tent goes in last».",
+     "x": "Last year he put the tent in first, and it was under everything.",
      "w": [
-      "دقیقاً اشتباه پارسال",
-      "یه اشاره به اشتباه قبلیشه",
-      "پارسال تو تاریکی گیر افتادن",
+      "That was exactly last year's mistake.",
+      "The spare tire is an old mistake of his.",
+      "Last year they arrived in the dark.",
       ""
      ]
     },
@@ -228,18 +228,18 @@
      "q": "What does the woman mean by mentioning the spare tire?",
      "o": [
       "They will not need to take one on this trip",
-      "He has been wrong about such things before.",
+      "He has been wrong about such things before",
       "The car needs to be repaired",
       "He should buy one at the store"
      ],
      "a": 1,
      "e": 18,
-     "x": "یعنی اون دفعه هم گفتی لازم نمیشه و لازم شد.",
+     "x": "He said they would not need it, and he was wrong.",
      "w": [
-      "برعکس",
+      "The opposite: they did need it.",
       "",
-      "گفته نشد",
-      "گفته نشد"
+      "Nobody says this.",
+      "Nobody says this."
      ]
     }
    ]

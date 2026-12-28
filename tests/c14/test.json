@@ -150,12 +150,12 @@
      ],
      "a": 2,
      "e": 2,
-     "x": "کوره رو فقط خود معلم روشن می‌کنه.",
+     "x": "Only the teacher turns on the kiln.",
      "w": [
-      "قفسه چپ برای کارهای خیسه",
-      "گفته نشد",
+      "The left shelf is for their wet pieces.",
+      "Nobody says this.",
       "",
-      "هر ساعتی می‌تونن بیان"
+      "Members can come at any time."
      ]
     },
     {
@@ -168,12 +168,12 @@
      ],
      "a": 1,
      "e": 7,
-     "x": "چپ خیس، راست آماده.",
+     "x": "Left is wet, and right is ready.",
      "w": [
-      "«orphans» تو جعبه عقبن",
+      "Pieces with no name are in a box at the back.",
       "",
-      "این راسته",
-      "گفته نشد"
+      "That is the right-hand shelf.",
+      "Nobody says this."
      ]
     },
     {
@@ -186,12 +186,12 @@
      ],
      "a": 0,
      "e": 6,
-     "x": "اگه سرد باشه هنوز نم داره.",
+     "x": "Hold it to your cheek. If it is cold, it is still damp.",
      "w": [
       "",
-      "صورتی بعد از پخت اوله",
-      "خودش باید تشخیص بده",
-      "حداقل یک هفته، ولی باید چک کنه"
+      "It is pink after the first firing.",
+      "She must decide this herself.",
+      "A week is the minimum, but she must check."
      ]
     },
     {
@@ -204,11 +204,11 @@
      ],
      "a": 3,
      "e": 12,
-     "x": "«foot» یعنی کف ظرف. لعابش به قفسه می‌چسبه.",
+     "x": "The \"foot\" is the bottom. Glaze there sticks to the shelf.",
      "w": [
-      "۲۲ دلار",
-      "گفت، ولی جریمه نداره",
-      "چکش رو معلم استفاده می‌کنه",
+      "A second bag costs $22.",
+      "He asks for initials, but there is no fine.",
+      "The teacher uses the hammer.",
       ""
      ]
     },
@@ -222,12 +222,12 @@
      ],
      "a": 0,
      "e": 16,
-     "x": "گلی که پخته نشده دوباره استفاده میشه.",
+     "x": "Clay that was never fired can be used again.",
      "w": [
       "",
-      "بعد از پخت قابل استفاده نیست",
-      "اون تو تشت‌هاست",
-      "فقط گفت قاطی نشن"
+      "After firing, it can't be used again.",
+      "That goes in the tubs.",
+      "He only says not to mix them."
      ]
     },
     {
@@ -235,17 +235,17 @@
      "o": [
       "She is only free in the mornings",
       "She wants to talk to the teacher alone",
-      "She feels shy about her work.",
+      "She feels shy about her work",
       "She needs to concentrate"
      ],
      "a": 2,
      "e": 19,
-     "x": "نمی‌خواد فعلاً کسی کارش رو ببینه.",
+     "x": "She does not want people to see her work yet.",
      "w": [
-      "گفته نشد",
-      "گفته نشد",
+      "Nobody says this.",
+      "Nobody says this.",
       "",
-      "منطقیه، ولی گفت نمی‌خوام کسی ببینه"
+      "It sounds logical, but she says she does not want to be seen."
      ]
     }
    ]

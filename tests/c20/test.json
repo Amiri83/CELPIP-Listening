@@ -182,15 +182,15 @@
       "He heard that the daughter had broken it",
       "He wants to know if the room is bright",
       "It might let in cold air",
-      "It must be usable in an emergency."
+      "It must be usable in an emergency"
      ],
      "a": 3,
      "e": 6,
-     "x": "برای فرار از آتیش، طبق قانون.",
+     "x": "In a fire, a person must be able to get out.",
      "w": [
-      "فقط ازش بیرون می‌رفته",
-      "منطقیه، ولی موضوع قانونه",
-      "گفته نشد",
+      "Her daughter only climbed out of it.",
+      "It sounds logical, but the question is about the law.",
+      "Nobody says this.",
       ""
      ]
     },
@@ -204,66 +204,66 @@
      ],
      "a": 2,
      "e": 8,
-     "x": "قبلش، وگرنه خسارت نمیدن.",
+     "x": "Before, not after, or they will not pay.",
      "w": [
-      "گفت حق بیمه کمی بالا میره",
-      "اون موقع دیگه دیره",
+      "The insurance goes up a little, not the rent.",
+      "Then it is too late.",
       "",
-      "گفته نشد"
+      "Nobody says this."
      ]
     },
     {
      "q": "Why does the man suggest a lower rent?",
      "o": [
       "The law does not allow a higher one",
-      "She would have more people to choose from.",
+      "She would have more people to choose from",
       "She would find a tenant more quickly",
       "Her suite is not as nice as the neighbour's"
      ],
      "a": 1,
      "e": 12,
-     "x": "سی نفر به جای سه نفر.",
+     "x": "Thirty people to choose from, not three.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "منطقیه، ولی گفت حق انتخاب مهمه",
-      "گفت میشه ۱۵۰۰ گرفت"
+      "It sounds logical, but he talks about choice.",
+      "He says she could get $1,500."
      ]
     },
     {
      "q": "Why should the woman speak to an earlier landlord?",
      "o": [
       "The present one is not allowed to answer",
-      "The present one might not be honest.",
+      "The present one might not be honest",
       "The earlier one still has the pictures",
       "The earlier one knows the tenant better"
      ],
      "a": 1,
      "e": 18,
-     "x": "صاحب‌خونه فعلی ممکنه تعریف کنه که از شرش خلاص شه.",
+     "x": "The present landlord may lie, because he wants the tenant to leave.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "عکس‌ها مال روز اول خودشه",
-      "مقایسه نکرد"
+      "The pictures are for her own first day.",
+      "He does not compare them."
      ]
     },
     {
      "q": "What does the man advise about the woman's early bedtime?",
      "o": [
-      "She should mention it in the advertisement.",
+      "She should mention it in the advertisement",
       "She should choose a tenant with a cat",
       "She should ask tenants what time they sleep",
       "She should not tell anyone about it"
      ],
      "a": 0,
      "e": 24,
-     "x": "تماس کمتر، ولی آدم‌های مناسب‌تر.",
+     "x": "Fewer calls, but the right people.",
      "w": [
       "",
-      "گربه موضوع جداست",
-      "گفت خودت رک بنویس",
-      "برعکس"
+      "The cat is a different topic.",
+      "She should write it herself.",
+      "The opposite."
      ]
     },
     {
@@ -276,11 +276,11 @@
      ],
      "a": 3,
      "e": 26,
-     "x": "شش ماه، بعد میشه تمدیدش کرد.",
+     "x": "Six months first. It is easy to make it longer.",
      "w": [
-      "گفت این کار رو نکن",
-      "گفته نشد",
-      "«You can't make it shorter»",
+      "He says not to do this.",
+      "Nobody says this.",
+      "\"You can't make it shorter.\"",
       ""
      ]
     }

@@ -156,30 +156,30 @@
      ],
      "a": 0,
      "e": 2,
-     "x": "خواهرش اجرا داره.",
+     "x": "His sister's band is playing.",
      "w": [
       "",
-      "عروسی مراسم مشتری‌هاست تو رستوران",
-      "امتحان مال زنه",
-      "گروه اصلی رو حتی نمی‌شناسه"
+      "The wedding party is for customers.",
+      "The woman has the exam.",
+      "He has never heard of the main band."
      ]
     },
     {
      "q": "What does the man imply about his sister?",
      "o": [
       "She asked him to bring friends",
-      "She was angry with him in the past.",
+      "She was angry with him in the past",
       "She is a very well-known singer",
       "She performs at the restaurant"
      ],
      "a": 1,
      "e": 6,
-     "x": "«I heard about it» یعنی کل تابستون سرزنشم کرد که نرفتم.",
+     "x": "\"I heard about it all summer\" means she complained for months.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "گروهش فقط برنامه رو شروع می‌کنه",
-      "اجرا تو Orpheum هست"
+      "Her band only opens the show.",
+      "They play at the Orpheum."
      ]
     },
     {
@@ -187,17 +187,17 @@
      "o": [
       "The man will work until nine thirty",
       "The man will come back after the main band has played",
-      "The woman will replace him for part of the evening.",
+      "The woman will replace him for part of the evening",
       "The woman will work his entire shift"
      ],
      "a": 2,
      "e": 11,
-     "x": "از شش و نیم تا نه جاش میاد.",
+     "x": "She works from 6:30 until 9.",
      "w": [
-      "نه و نیم وقت رسیدن زن به خونه‌ست",
-      "قبل از گروه اصلی برمی‌گرده",
+      "9:30 is when she can be home.",
+      "He comes back before the main band.",
       "",
-      "درخواست اول بود، ولی امتحان داره"
+      "That was his first request, but she has an exam."
      ]
     },
     {
@@ -210,12 +210,12 @@
      ],
      "a": 1,
      "e": 17,
-     "x": "«I'd rather» یعنی ترجیح میدم. فقط دوشنبه.",
+     "x": "\"I'd rather you took Monday\" means she prefers Monday.",
      "w": [
-      "پیشنهاد مرد بود، ولی گفت دوشنبه رو ترجیح میدم",
+      "He offers this, but she says no.",
       "",
-      "پیشنهاد اول مرد بود",
-      "گفت تو اتوبوس می‌خونم"
+      "That was his first offer.",
+      "She will study on the bus."
      ]
     },
     {
@@ -228,11 +228,11 @@
      ],
      "a": 3,
      "e": 17,
-     "x": "«clear it with» یعنی اجازه گرفتن از.",
+     "x": "\"Clear it with\" means get permission from.",
      "w": [
-      "ساعت رو می‌دونه",
-      "بعداً، شب کنسرت",
-      "گفته نشد",
+      "He knows the time already.",
+      "He will do that on Friday.",
+      "Nobody says this.",
       ""
      ]
     }

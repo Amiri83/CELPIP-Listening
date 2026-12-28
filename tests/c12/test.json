@@ -143,19 +143,19 @@
     {
      "q": "What confused the man about the location?",
      "o": [
-      "He thought it was a separate building.",
+      "He thought it was a separate building",
       "He had the wrong letters",
       "He was looking on the wrong campus",
       "He was given an old map"
      ],
      "a": 0,
      "e": 2,
-     "x": "MC2 یعنی طبقه دوم زیرزمین MC، نه ساختمون دوم.",
+     "x": "M C two is the second level down, not a second building.",
      "w": [
       "",
-      "حروف درسته",
-      "گفته نشد",
-      "گفته نشد، فقط تابلو رو برداشتن"
+      "The letters are right.",
+      "Nobody says this.",
+      "Somebody took the sign. The map is not the problem."
      ]
     },
     {
@@ -168,12 +168,12 @@
      ],
      "a": 1,
      "e": 6,
-     "x": "خط قرمز رو ول کن و مستقیم برو.",
+     "x": "The line goes left, but he must go straight on.",
      "w": [
-      "آبی میره خوابگاه",
+      "Blue goes to the residences.",
       "",
-      "خط میره چپ، ولی «you don't»",
-      "از بین دو تا ساختمون رد بشه"
+      "The line goes left, \"but you don't\".",
+      "He walks between two buildings."
      ]
     },
     {
@@ -181,17 +181,17 @@
      "o": [
       "It needs a different code",
       "It is only for trucks",
-      "It does not lead to the lower floors.",
+      "It does not lead to the lower floors",
       "It is always locked at one o'clock"
      ],
      "a": 2,
      "e": 8,
-     "x": "از در جلو فقط میشه رفت بالا.",
+     "x": "From the front door you can only go up.",
      "w": [
-      "گفته نشد",
-      "کامیون‌ها از رمپ میرن",
+      "Nobody says this.",
+      "The trucks use the ramp.",
       "",
-      "در آزمایشگاه ۱:۰۵ قفل میشه"
+      "The lab door locks at 1:05."
      ]
     },
     {
@@ -204,12 +204,12 @@
      ],
      "a": 0,
      "e": 12,
-     "x": "شماره کمد، ولی برعکس.",
+     "x": "It is his locker number, backwards.",
      "w": [
       "",
-      "هفت مال تلفن دیواریه",
-      "فقط اگه کد کار نکرد",
-      "کد جدا نفرستادن"
+      "Seven is for the phone on the wall.",
+      "That is only if the code does not work.",
+      "They sent only a locker number."
      ]
     },
     {
@@ -222,12 +222,12 @@
      ],
      "a": 1,
      "e": 14,
-     "x": "امروز قرض میدن، بعدش ۱۴ دلار.",
+     "x": "They lend glasses only once. Then he must buy them for $14.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "کفشش خوبه",
-      "اونجا هست"
+      "His shoes are fine.",
+      "The coats are there."
      ]
     },
     {
@@ -235,17 +235,17 @@
      "o": [
       "He will have to wait outside for the next lab",
       "He can still enter if he explains",
-      "He may lose his place in the course.",
+      "He may lose his place in the course",
       "He will have to use the phone on the wall"
      ],
      "a": 2,
      "e": 16,
-     "x": "در ۱:۰۵ قفل میشه و جاش رو میدن به یکی دیگه.",
+     "x": "The door locks at 1:05, and his place goes to another student.",
      "w": [
-      "بدتر از این",
-      "گفت فرقی نمی‌کنه از کجا اومدی",
+      "It is worse than waiting.",
+      "She says it does not matter how far you have come.",
       "",
-      "برای کد خرابه"
+      "The phone is for a problem with the code."
      ]
     }
    ]

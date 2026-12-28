@@ -143,19 +143,19 @@
     {
      "q": "Why did the man get lost?",
      "o": [
-      "The directions left something out.",
+      "The directions left something out",
       "He was reading an old map",
       "He was looking for the wrong house number",
       "He forgot which way to turn"
      ],
      "a": 0,
      "e": 6,
-     "x": "یه چراغ جدید هست که زن یادش رفته بود بگه.",
+     "x": "She forgot to tell him about the new lights.",
      "w": [
       "",
-      "گفته نشد",
-      "شماره عجیبه، ولی هنوز به خیابون نرسیده",
-      "همون‌طور که گفته بود پیچید چپ"
+      "Nobody says this.",
+      "The numbers are strange, but he is not on her street yet.",
+      "He turned left, as she said."
      ]
     },
     {
@@ -168,12 +168,12 @@
      ],
      "a": 2,
      "e": 10,
-     "x": "«right, not left»: هر دو جهت رو می‌شنوی.",
+     "x": "\"Right there, not left\": you hear both directions.",
      "w": [
-      "پارک تو حیاط خونه‌ست",
-      "این رو جلوی قبرستون باید انجام بده",
+      "He parks in her driveway.",
+      "He does this at the church, not at the fence.",
       "",
-      "چپ به بزرگراه برمی‌گرده"
+      "Left goes back to the highway."
      ]
     },
     {
@@ -186,30 +186,30 @@
      ],
      "a": 0,
      "e": 12,
-     "x": "در آبی. شماره‌ها گیج‌کننده‌ان.",
+     "x": "The door is blue now. The numbers are confusing.",
      "w": [
       "",
-      "گفت بیست و نه وجود نداره",
-      "قبلاً سبز بود، یکشنبه آبی شد",
-      "کلیسا دورتره"
+      "There is no number 29.",
+      "It was green until Sunday.",
+      "The church is further away."
      ]
     },
     {
      "q": "What does the woman suggest about the plant?",
      "o": [
       "She thinks it should go in the garden",
-      "She does not mind that it is damaged.",
+      "She does not mind that it is damaged",
       "She is surprised that he remembered it",
       "She would have preferred more wine"
      ],
      "a": 1,
      "e": 18,
-     "x": "«It was standing up when I left» یعنی الان افتاده. زن میگه خوب میشه.",
+     "x": "\"It was standing up when I left\" means it has fallen over. She says it will be fine.",
      "w": [
-      "گفته نشد",
+      "Nobody says this.",
       "",
-      "گفته نشد",
-      "گفته نشد"
+      "Nobody says this.",
+      "Nobody says this."
      ]
     },
     {
@@ -217,17 +217,17 @@
      "o": [
       "His phone was not working",
       "He did not want to interrupt dinner",
-      "He hoped to manage without help.",
+      "He hoped to manage without help",
       "He thought he was early"
      ],
      "a": 2,
      "e": 19,
-     "x": "می‌خواست خودش پیدا کنه.",
+     "x": "He wanted to find it by himself.",
      "w": [
-      "الان داره زنگ می‌زنه",
-      "منطقیه، ولی دلیلش غرورش بود",
+      "He is calling now.",
+      "It sounds logical, but he was too proud to call.",
       "",
-      "از شش و نیم دور می‌زنه"
+      "He has been driving around since 6:30."
      ]
     }
    ]
